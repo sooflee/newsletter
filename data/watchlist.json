@@ -1,0 +1,110 @@
+[
+  {
+    "trend": "The brittle stack",
+    "why_exponential": "1Password disclosed that an attacker used an employee's GitHub account to push malicious code to its backend, Hex.pm ran commands on six registry servers through a decoder flaw, and CrowdStrike agreed to buy Zscaler for about $44 billion.",
+    "watch": "Watch package-signing key rotation, GitHub account compromise, outage minutes across cloud and DNS providers, and cyber-insurance rates.",
+    "expressions": "AWS, Azure, Cloudflare, CrowdStrike, Zscaler, JPMorgan.",
+    "bsig_ref": "",
+    "status": "watch (operational risk)",
+    "new": true
+  },
+  {
+    "trend": "The judicial turn",
+    "why_exponential": "A federal judge found ABC likely to win its retaliation claim against the FCC, a Brooklyn jury convicted Huawei on 10 of 12 counts, and Utah moved to drop its Kalshi charges after the company left the state.",
+    "watch": "Watch the FCC's December 2 compliance report, Kalshi's December 4 hearing, Huawei's appeal, and whether courts or regulators move first.",
+    "expressions": "Kalshi, Polymarket, Apple, Meta, the ICC and the ICJ.",
+    "bsig_ref": "",
+    "status": "watch (law)",
+    "new": true
+  },
+  {
+    "trend": "The answer economy",
+    "why_exponential": "A randomized experiment reported in November found Google's AI Overviews cut clicks to outside websites by about 40 percent on queries that trigger them, BugMeNot closed, and publishers are describing referral collapse as AI systems consume the open web and return fewer clicks.",
+    "watch": "Watch referral traffic from Google, AI Overview citation rates, crawl-to-referral ratios, publisher closures and paywall conversion.",
+    "expressions": "Google, OpenAI, Perplexity, Cloudflare and news publishers.",
+    "bsig_ref": "",
+    "status": "watch (attention)",
+    "new": true
+  },
+  {
+    "trend": "AI datacenter power demand",
+    "why_exponential": "The Better Data Center Project estimates that 87 percent of Anthropic's power will come from gas and 11 percent from coal in 2028, on 15 gigawatts of contracted compute, while Belgian authorities ordered Google to halt a data-centre build over missing permits on November 27.",
+    "watch": "Watch permit challenges, the gap between contracted capacity and capacity that is actually energized, and whether the next buildout clears local planning.",
+    "expressions": "Constellation, Vistra, Cameco, and other power and nuclear operators.",
+    "bsig_ref": "AE-1 / AE-2 / AE-3",
+    "status": "active regime",
+    "new": false
+  },
+  {
+    "trend": "Open weights close the gap by compression",
+    "why_exponential": "Kimi K3.1 Pro shipped 2.8 trillion parameters of open weights under a custom licence, and Inkling 2 Mini put a 26.4 billion parameter model in about 20 gigabytes under Apache 2.0, with its GGUF repository passing 4.86 million downloads by December 2.",
+    "watch": "China approved DeepSeek and MiniMax to deploy models overseas under its export registration. Watch whether the licence, not the weights, becomes the constraint.",
+    "expressions": "Consumer GPUs, Apple silicon, and the open-weight download curve.",
+    "bsig_ref": "",
+    "status": "watch (compression)",
+    "new": false
+  },
+  {
+    "trend": "Inference costs reverse toward custom silicon",
+    "why_exponential": "DeepSeek shipped DeepInfer, its own inference framework, and SK Hynix shelved the US IPO of its Solidigm memory unit, so the serving stack and the memory supply are consolidating around fewer vendors.",
+    "watch": "CoreWeave carries about $50 billion of debt and its bonds yielded close to 15 percent in October. Watch whether memory and serving capacity get cheaper or more concentrated.",
+    "expressions": "AMD, Marvell, Broadcom, Samsung, and SK Hynix.",
+    "bsig_ref": "AS-B",
+    "status": "active regime",
+    "new": false
+  },
+  {
+    "trend": "Sovereign GPU scramble",
+    "why_exponential": "The Commerce Department added Megaspeed and six affiliates to the Entity List on November 23, and Nvidia halted server shipments to Malaysia, Singapore, Thailand and Indonesia as the remote-access rule took hold.",
+    "watch": "The Treasury's proposed outbound investment rule would add capital to the export-control list. Watch the comment period and whether allied funds follow.",
+    "expressions": "Nvidia, national AI programmes, and state-commissioned open models.",
+    "bsig_ref": "AS-C",
+    "status": "event-driven",
+    "new": false
+  },
+  {
+    "trend": "Crypto leverage & dry powder",
+    "why_exponential": "Bitcoin fell 13.85 percent to $58,798.98 in issue 23, then failed $60,000 again in issue 24, closing at $59,866 despite a 5.6 percent equity week.",
+    "watch": "Watch funding rates and whether crypto keeps trading with the AI complex.",
+    "expressions": "Bitcoin, Ether, and Coinbase.",
+    "bsig_ref": "1E-1 / 1E-2",
+    "status": "active",
+    "new": false
+  },
+  {
+    "trend": "Resource-scarcity chains",
+    "why_exponential": "China's September rare-earth magnet exports hit a record 6,165 tonnes while dysprosium exports fell to 360 kilograms, so the squeeze is in the inputs, not the finished goods.",
+    "watch": "China's suspension of its October 2025 export package now runs to January 10, 2027. The April 2025 licences on seven heavy rare earths remain in force, so watch the waiver paperwork.",
+    "expressions": "Rare-earth miners, magnet makers, and defense suppliers.",
+    "bsig_ref": "AH-1 / AH-2",
+    "status": "active",
+    "new": false
+  },
+  {
+    "trend": "Device attestation as a gatekeeper",
+    "why_exponential": "Around a dozen banking apps began specifically permitting GrapheneOS, a small crack in the attestation wall.",
+    "watch": "Watch whether more banks follow and whether Google's Play Integrity rules tighten.",
+    "expressions": "GrapheneOS, Google Play Integrity, and age-verification law.",
+    "bsig_ref": "",
+    "status": "watch (digital rights)",
+    "new": false
+  },
+  {
+    "trend": "AI's off-balance-sheet financing",
+    "why_exponential": "SpaceX and Tesla were reported to be negotiating a $3.5 trillion all-stock merger on November 24, while CoreWeave carries about $50 billion of debt with bonds near 15 percent.",
+    "watch": "Musk says debt markets have shut out companies without revenue outside AI data centers and that more than 200 neoclouds face 'death and consolidation'. Watch the next data-center lease and the first neocloud restructuring.",
+    "expressions": "Oracle, Meta, CoreWeave, data-center debt vehicles, and Nvidia.",
+    "bsig_ref": "",
+    "status": "watch (financing)",
+    "new": false
+  },
+  {
+    "trend": "Rare earths and the magnet bottleneck",
+    "why_exponential": "China holds about 91 percent of rare-earth refining and 94 percent of sintered magnet output, and its September magnet exports hit a record while dysprosium exports nearly stopped.",
+    "watch": "China's suspension now runs to January 10, 2027, after the November 9 notice, and the April 2025 controls on seven heavy rare earths remain in force. The Pentagon's full-chain magnet rule starts January 1, 2027.",
+    "expressions": "MP Materials, Lynas, magnet makers, and defense suppliers.",
+    "bsig_ref": "",
+    "status": "watch (materials)",
+    "new": false
+  }
+]

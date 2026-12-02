@@ -7,97 +7,121 @@ reporting, and tracks how those regimes change over time.
 
 - **Public archive:** https://www.bwang.io/newsletter/
 - **Design reference:** bwang.io/elekid · accent `#1a7f4b`
+- **Architecture and data flow:** [ARCHITECTURE.md](ARCHITECTURE.md)
+- **Editorial rules and runbook:** [`.claude/skills/current-regime/`](.claude/skills/current-regime/)
+
+## Repository layout
+
+```text
+src/current_regime/   Python package (sources, state, renderers, validation)
+data/                 issue state, regime definitions, glossary, watchlist
+ledger/               one human-readable ledger file per issue
+docs/                 generated public archive (GitHub Pages)
+ops/                  weekly launchd job and driver
+integrations/         Google Apps Script sign-up endpoint
+notes/                next-issue seed notes
+scripts/              small shell helpers
+tests/                unit and golden-render tests
+```
+
+From issue 24 on, the rendered issue has **two sections**: the big regime
+changes (AI, the deep-dive, geopolitics, markets) and the smaller stories
+(undercurrent, commodities, the wildcard, briefs, and a tracking appendix). An
+issue object sets `"layout": "two_section"`; older issues keep the three-act
+layout.
 
 ## How an issue is made
 
-The full curation and organization process lives in the skill at
-[`.claude/skills/current-regime/SKILL.md`](.claude/skills/current-regime/SKILL.md).
-In short, each week:
+The full process is in
+[`.claude/skills/current-regime/PLAYBOOK.md`](.claude/skills/current-regime/PLAYBOOK.md).
+The short version:
 
-1. `python3 sources.py` — pull HN (by points), world and regional reporting,
-   GitHub trending, prediction markets, AI analysis and the briefs sweep.
-2. `python3 momentum.py <monday> <sunday>` — classify the week's HN top 100 and
-   record regime momentum.
-3. `../ekans` `daily_check.py` — refresh the market regime (optional).
-4. Choose the live regimes; write a direct headline, a didactic paragraph, and a
-   verifiable implication for each. Verify all claims against primary reporting.
-5. Append the issue to `regime_state.json` and `the-current-regime.md`.
-6. `python3 build_site.py` — rebuild the archive in `docs/`.
-7. `send_regime_email.py` — send over Gmail SMTP (`GMAIL_APP_PASSWORD`).
-8. Commit and push.
+```sh
+make fetch                  # HN, world/regional reporting, markets, briefs
+make deepdive N=25          # the rotating deep-dive feeds
+make coverage               # coverage debt + next wildcard shortlist
+make momentum MON=2026-11-30 SUN=2026-12-06
+```
+
+Then write one issue object in `data/issues/NN.json` and its ledger in
+`ledger/NN.md`, run the checks, and build:
+
+```sh
+make check                  # validate + render docs/
+make test                   # unit and render tests
+make preview                # email preview to the owner only
+```
+
+The site and email both render from the same issue object. `layout.py` owns the
+section order, so the two outputs cannot drift apart.
 
 House style: didactic and flowing, no em-dashes, plain language, no internal
 jargon or code names in reader-facing text.
 
-## Scheduling
-
-A cloud routine (`trig_01PARqr7swfpBeKGnBSzPGuE`) runs the curation weekly.
-Manage it at https://claude.ai/code/routines/trig_01PARqr7swfpBeKGnBSzPGuE.
-Delivery is currently manual via `send_regime_email.py`.
-
-## Sign-ups and delivery
-
-Subscribers are managed with plain Gmail — no third-party provider.
-
-- The site's **Join email list** box posts directly to a Google Apps Script
-  web app, which appends the address to a Google Sheet (no mail client). Deploy
-  steps are in `apps_script.gs`; paste the deployment URL into `apps_script_url.txt`
-  and run `build_site.py`. `sync_subscribers.py` pulls the Sheet into
-  `subscribers.txt` (run weekly, before sending). Until the URL is set, the box
-  falls back to a `subscribe` mailto.
-- `signups.py` reads `subscribe` / `unsubscribe` mail over IMAP and updates
-  `subscribers.txt` (gitignored; it holds addresses and stays local).
-- `add_subscriber.py` adds/removes addresses by hand:
-  `python3 add_subscriber.py alice@example.com` (or no args to type them in,
-  `--list` to view, `--remove` to drop).
-- `send_regime_email.py` sends the latest issue to everyone in `subscribers.txt`
-  (BCC-style via `to_addrs`, with a `List-Unsubscribe` header). `--test` sends only
-  to the owner; `--dry-run` sends nothing.
-
-## Weekly automation (launchd)
-
-`run_weekly.sh` ingests sign-ups, generates the issue with Claude (headless),
-builds the archive, pushes, and sends a **preview to the owner only**. It never
-emails subscribers. Publishing to the list is a deliberate manual step after you
-review the preview: `GMAIL_APP_PASSWORD=... python3 send_regime_email.py`.
-
-(The cloud routine is disabled; the local job is the only scheduled run.)
-
-One-time setup:
+## Tests
 
 ```sh
-# 1. store the Gmail app password in the Keychain (not in any file)
-security add-generic-password -s the-current-regime -a gmail -w 'YOUR_APP_PASSWORD'
+make test
+```
 
-# 2. install the weekly job (Mondays 8am local)
-cp com.bwang.currentregime.weekly.plist ~/Library/LaunchAgents/
+The tests cover the split-state loader, the validator, the two-section order,
+chart integrity and the no-em-dash reader-text rule. GitHub Actions runs the same
+checks on every push and pull request.
+
+## Scheduling
+
+The local launchd job runs Mondays at 8am and lives in `ops/`:
+
+```sh
+cp ops/com.bwang.currentregime.weekly.plist ~/Library/LaunchAgents/
 launchctl load ~/Library/LaunchAgents/com.bwang.currentregime.weekly.plist
+```
 
-# run it once by hand to test:
-./run_weekly.sh            # preview to owner
-AUTO_SEND=1 ./run_weekly.sh  # publish to subscribers
+`ops/run_weekly.sh` ingests sign-ups, generates the issue with Claude (headless),
+builds the archive, pushes, and sends a **preview to the owner only**. It never
+emails subscribers. Publishing to the list is a deliberate manual step after you
+review the preview:
+
+```sh
+make preview
+make send
 ```
 
 Logs go to `weekly.log`.
 
+## Sign-ups and delivery
+
+Subscribers are managed with plain Gmail, with no third-party provider.
+
+- The site's **Join email list** box posts to a Google Apps Script web app, which
+  appends the address to a Google Sheet. The script and deployment URL live in
+  `integrations/google_sheets/`. `sync_subscribers.py` pulls the Sheet into
+  `subscribers.txt`.
+- `signups.py` reads `subscribe` / `unsubscribe` mail over IMAP and updates
+  `subscribers.txt` (gitignored; it holds addresses and stays local).
+- `add_subscriber.py` adds or removes addresses by hand.
+- `send_regime_email.py` sends the latest issue to everyone in `subscribers.txt`
+  (BCC-style via `to_addrs`, with a `List-Unsubscribe` header). `--test` sends
+  only to the owner; `--dry-run` sends nothing.
+
+The Gmail app password is read from the macOS Keychain, never from a file:
+
+```sh
+security add-generic-password -s the-current-regime -a gmail -w 'YOUR_APP_PASSWORD'
+```
+
 ## Local preview
 
 ```sh
-python3 sources.py            # this week across all sources
-python3 classify.py --dry-run # regime classification, nothing written
-python3 regime_engine.py      # the week-over-week diff + watchlist
-./fetch_hn.sh                 # raw HN query (last 7 days, >150 points)
+make build
+python3 -m http.server 8000 --directory docs
+open http://localhost:8000/issues/24.html
 ```
 
-## Files
+## Generated archive
 
-| Path | Purpose |
-|---|---|
-| `sources.py` | feed fetchers: HN, world and regional reporting, markets, AI analysis, deep-dive and briefs |
-| `classify.py` | daily news to regime classifier |
-| `coverage.py` | coverage-debt ledger: which regions and topics past issues starved; WARNs and next wildcard shortlist |
-| `regime_state.json` | regime definitions, per-issue state, watchlist |
-| `regime_engine.py` | week-over-week diff + rendered blocks |
-| `send_regime_email.py` | assembles + sends the issue |
-| `build_site.py` | renders the public archive into `docs/` |
-| `the-current-regime.md` | running ledger of every issue |
+`docs/` is the GitHub Pages output. It is generated by `make build`; do not
+hand-edit it. A `pages.yml` workflow also builds the site into `site/` and
+deploys it through GitHub Pages. To remove generated HTML from git, set the
+repository's **Settings → Pages → Source** to **GitHub Actions** and delete
+`docs/` from the branch. Until then, `docs/` remains the live deployment.

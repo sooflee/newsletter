@@ -1,0 +1,1071 @@
+{
+  "id": "10",
+  "week": "2026-08-10/2026-08-16",
+  "date": "2026-08-16",
+  "date_label": "August 10–16, 2026",
+  "partial": false,
+  "index_title": "Alibaba delivers the Max-class open weights it promised, a model built for agentic work and released in full.",
+  "lede": "",
+  "regimes": {
+    "ai_compute": {
+      "state": "open-acceleration",
+      "headline": "Alibaba delivers the Max-class open weights, Meta comes back to open, and Zhipu holds its model back for cyber safety.",
+      "summary": "Alibaba put the weights of Qwen3.8-2.4T-A95B on Hugging Face on August 12, the first Max-class Qwen ever released, and followed with the Apache-licensed Qwen3.8-27B on August 14, which became the week's second-biggest Hacker News story. Meta returned to open weights on August 10 with Muse Glimmer 30B under Apache 2.0, alongside a 6,500-word Zuckerberg essay arguing that restricting foreign open models is not an effective solution. Zhipu announced GLM-5.3 on August 14 and said the weights would wait two weeks for safety hardening, because its vulnerability-finding scores grew faster than expected. DeepSeek made V4 Pro generally available on August 13 and raised its prices.",
+      "implication": "Hugging Face's summer report, published August 14, counts 2,045 million Qwen downloads in 2026 and 151,448 derivative models, against 82,506 for Google's Gemma and 57,600 for Llama; the largest Chinese open model is 2.78 trillion parameters and the largest American one 561 billion.",
+      "evidence": [
+        "Qwen3.8-2.4T-A95B: 2.4 trillion total parameters, 95 billion active, 512 experts, native context 262,144 tokens, text-only and thinking-only; the model card calls it the first open release of a Qwen-Max-class offering. Its licence is not Apache 2.0, despite some headlines: a custom Qwen3.8-Max licence with attribution above 100 million monthly users or $20 million monthly revenue and a separate commercial licence for model-as-a-service businesses above $50 million a year. Weights last modified August 12; 9,465 downloads in the month to August 17 (Hugging Face; Alibaba on X).",
+        "Qwen3.8-27B, released August 14 under Apache 2.0: 27 billion dense parameters, native image and video input, 262K context extendable to 1M, 415,039 downloads by August 17 plus 2.7 million of the community GGUF build. Simon Willison ran the 17 GB 4-bit build on a MacBook and a DGX Spark and found the default extra-high reasoning made a simple task take 21 minutes and 22,276 reasoning tokens (Hugging Face; Simon Willison, August 16).",
+        "Meta's Muse Glimmer 30B, August 10: about 29.6 billion parameters including a frozen 1.8 billion-parameter vision encoder, distilled from Muse Spark, Apache 2.0 with a separate usage policy, 24 GB VRAM build; 334,099 downloads in the month. Zuckerberg's essay, 'The Future is for Everyone', says 'we will resume releasing some open source models soon' and 'I do not believe restricting access to foreign open source models is an effective solution'; the 'closed rivals' framing is the FT's, not the essay's (Meta; meta.com; FT).",
+        "GLM-5.3, August 14: Zhipu says it scaled post-training on the GLM-5.2 base and added vulnerability-discovery environments; it reports 84.5 percent on CyberGym against 83.8 for Mythos 5 and 54.4 on ExploitBench against 78.0, and says the weights ship 'two weeks after launch, once safety evaluation and hardening are complete', with the most sensitive cyber functions gated to verified users. Nathan Lambert's read: the pace comes from release cadence and a Chinese RL-data industry, not distillation (Z.ai; Interconnects; Reuters).",
+        "OpenAI said on August 7 that internal evaluations of its unreleased model Astra 'cannot rule out critical cyber capabilities' and paused internal work that did not meet strengthened controls; Altman said it needs 'a little bit longer to do this safely'. On August 13 more than 70 crypto firms including Coinbase and Block asked frontier labs for early access to cyber-capable models (CNBC, August 10; Zvi, August 13; CoinDesk).",
+        "DeepSeek V4 Pro went generally available August 13 (1.6 trillion total, 49 billion active, MIT weights on Hugging Face) with new peak and off-peak API pricing effective August 16: $1.32 per million input tokens at peak and $3.96 output, from a Pro list price near $0.44 and $0.87 in May. DeepSeek also open-sourced its TypeScript agent harness on August 13. Google shipped Gemini 3.7 Flash on August 13 at an introductory $0.75 and $3.75 per million through year-end, and xAI released Grok 4.6 on August 12 at $2 and $6, scoring 61 on the Artificial Analysis index against 62 for Fable 5 (DeepSeek API docs; Google; xAI; Artificial Analysis).",
+        "Anthropic: Riot Platforms disclosed on August 10 a 20-year, 191 MW lease at Rockdale, Texas worth about $9.1 billion with 'a leading frontier AI lab', which Bloomberg identified as Anthropic; Sonnet 5's introductory $2 and $10 pricing was made permanent on August 10; and Anthropic explained on August 14 that its text watermark, applied worldwide to models launched from August 2, steers choices among near-equivalent tokens with a key. The WSJ reported on August 11 that Anthropic is courting investors for an IPO as soon as late September, and Bloomberg on August 14 put second-quarter revenue above $11.5 billion (Riot; Anthropic; Claude platform notes; WSJ; Bloomberg).",
+        "Nvidia announced on August 10 a financing platform with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to mobilise 'over $500 billion of third-party capital' through vehicles that issue debt and lease compute, with Nvidia providing up to 25 percent financing support per deal. On August 14 the WSJ reported Nvidia had scaled back its guarantee for OpenAI's Ohio data centre from $250 billion to under half that (Nvidia; Semafor; Stratechery; WSJ via Reuters).",
+        "Policy: no US restriction on Chinese open weights was issued through August 16. Wired reported August 13 that the White House will expand its voluntary testing framework 'in coming months' to cover open models once they are frontier-class, and Reuters reported August 14 that Washington will tell 35 partners to choose between its 'Pax Silica' framework and China's. The DOE Genesis pretraining contribution window closed August 14 with no contributors named. Bloomberg reported August 16 that Stripe will buy OpenRouter for more than $7 billion (Wired; Reuters; energy.gov; TechCrunch)."
+      ],
+      "links": [
+        {
+          "points": 1419,
+          "title": "Qwen 3.8 27B",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8"
+        },
+        {
+          "points": 1205,
+          "title": "Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows",
+          "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"
+        },
+        {
+          "points": 1158,
+          "title": "GLM-5.3: Frontier coding with emergent cyber capabilities",
+          "url": "https://z.ai/blog/glm-5.3"
+        },
+        {
+          "points": 1036,
+          "title": "DeepSeek V4 Pro 0813",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
+        },
+        {
+          "points": 967,
+          "title": "Gemini 3.7 Flash",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/"
+        },
+        {
+          "points": 711,
+          "title": "Qwen3.8-2.4T",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+        },
+        {
+          "points": 641,
+          "title": "Mark Zuckerberg attacks 'closed' AI rivals as Meta returns to open models",
+          "url": "https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878"
+        },
+        {
+          "points": 0,
+          "title": "Nvidia partners with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR on AI compute financing platforms",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital"
+        }
+      ],
+      "chart": {
+        "title": "The semiconductor ETF",
+        "subtitle": "Daily close, dollars, Jun 17 to Aug 14",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-08-10",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-06-17",
+                623.97
+              ],
+              [
+                "2026-06-18",
+                659.88
+              ],
+              [
+                "2026-06-22",
+                668.91
+              ],
+              [
+                "2026-06-23",
+                622.05
+              ],
+              [
+                "2026-06-24",
+                618.92
+              ],
+              [
+                "2026-06-25",
+                636.88
+              ],
+              [
+                "2026-06-26",
+                611.61
+              ],
+              [
+                "2026-06-29",
+                631.98
+              ],
+              [
+                "2026-06-30",
+                655.89
+              ],
+              [
+                "2026-07-01",
+                620.46
+              ],
+              [
+                "2026-07-02",
+                592.29
+              ],
+              [
+                "2026-07-06",
+                604.3
+              ],
+              [
+                "2026-07-07",
+                581.45
+              ],
+              [
+                "2026-07-08",
+                593.0
+              ],
+              [
+                "2026-07-09",
+                607.73
+              ],
+              [
+                "2026-07-10",
+                611.03
+              ],
+              [
+                "2026-07-13",
+                585.62
+              ],
+              [
+                "2026-07-14",
+                600.31
+              ],
+              [
+                "2026-07-15",
+                590.77
+              ],
+              [
+                "2026-07-16",
+                568.92
+              ],
+              [
+                "2026-07-17",
+                556.53
+              ],
+              [
+                "2026-07-20",
+                558.83
+              ],
+              [
+                "2026-07-21",
+                584.08
+              ],
+              [
+                "2026-07-22",
+                586.91
+              ],
+              [
+                "2026-07-23",
+                580.17
+              ],
+              [
+                "2026-07-24",
+                561.19
+              ],
+              [
+                "2026-07-27",
+                548.55
+              ],
+              [
+                "2026-07-28",
+                529.6
+              ],
+              [
+                "2026-07-29",
+                504.22
+              ],
+              [
+                "2026-07-30",
+                538.9
+              ],
+              [
+                "2026-07-31",
+                540.53
+              ],
+              [
+                "2026-08-03",
+                545.46
+              ],
+              [
+                "2026-08-04",
+                575.71
+              ],
+              [
+                "2026-08-05",
+                569.7
+              ],
+              [
+                "2026-08-06",
+                571.48
+              ],
+              [
+                "2026-08-07",
+                582.7
+              ],
+              [
+                "2026-08-10",
+                569.41
+              ],
+              [
+                "2026-08-11",
+                572.93
+              ],
+              [
+                "2026-08-12",
+                584.83
+              ],
+              [
+                "2026-08-13",
+                589.12
+              ],
+              [
+                "2026-08-14",
+                587.82
+              ]
+            ]
+          }
+        ],
+        "source": "VanEck Semiconductor ETF via Yahoo Finance (SMH)"
+      }
+    },
+    "deep_dive": {
+      "domain": "global_south",
+      "state": "steady",
+      "headline": "Zambia's model debt workout wins the vote on paper, with turnout down and the army at the tally centres.",
+      "summary": "Zambia voted on August 13, five years after Hakainde Hichilema took over a country in default. He restructured about $13 billion under the G20 Common Framework, finished a $1.7 billion IMF programme in January, and presides over Africa's best-performing currency and a record 890,346 tonnes of copper. With 135 of 226 constituencies counted he led Brian Mundubile by 1.54 million votes to 1.03 million. Turnout fell to 56 percent from about 70 in 2021, more than 70 percent of Zambians live on under $3 a day, and the count was suspended for six hours after a polling agent was beaten to death.",
+      "implication": "Turnout was 56.4 percent against about 70 percent in 2021, and with 135 of 226 constituencies counted Hichilema led 1,544,140 votes to 1,030,662; the Electoral Commission had not declared a result by August 17.",
+      "evidence": [
+        "The record: Zambia missed a $42.5 million eurobond coupon in November 2020 with public debt at 103.5 percent of GDP, applied to the G20 Common Framework in February 2021, reached a $6.3 billion official-creditor deal in June 2023 and has restructured about $13 billion in all. The IMF's Extended Credit Facility, approved at $1.3 billion in 2022 and raised to $1.7 billion, concluded in January 2026; talks on a successor were deliberately left until after the vote (Semafor, July 29; CNBC Africa; ISS African Futures).",
+        "The macro numbers: the kwacha is up about 20 percent against the dollar in 2026 after 25 percent in 2025, Africa's best-performing currency; kwacha bonds returned 36 percent in dollar terms this year, the best of any emerging market Bloomberg tracks; reserves are near a record $6.5 billion; inflation was 6.8 percent in April from 16.7 percent in December 2024; copper output hit a record 890,346 tonnes in 2025 with a target above one million tonnes for 2026 (Bloomberg, July 22; CNBC Africa; Al Jazeera).",
+        "The household numbers: about 60 percent of Zambians live below the national poverty line and more than 70 percent of 22 million on less than $3 a day; the hydro drought brought rolling power cuts of 20 hours or more, and ZESCO has been paying about $50 million a month for emergency imports at more than twice the domestic hydro cost (Al Jazeera, August 12; World Bank via Al Jazeera).",
+        "The vote: 8,786,300 registered voters, 14 presidential candidates, and a parliament enlarged under 2025 constitutional changes to 226 constituency seats plus 40 proportional and up to 11 appointed. Turnout was 56.4 percent. At 135 of 226 constituencies late on August 16 the Electoral Commission had Hichilema on 1,544,140 and Mundubile on 1,030,662; Mundubile claimed victory on a parallel count on August 14 (Electoral Commission of Zambia via News Diggers and Al Jazeera; Wikipedia).",
+        "The disputes: polling agent Lovemore Chishima, 57, was fatally assaulted in Matero, Lusaka on August 13 and nine people were arrested; the commission suspended counting for about six hours on August 14 citing threats to staff and ballot theft; on the night of August 15 Mundubile's party said armed personnel it believed to be army raided his Lusaka home and wounded an MP, while police said six opposition figures were arrested with military-grade weapons. The EU mission called the election 'competitive but skewed towards the incumbent' and the suspension 'disproportionate'; Zambia's Catholic bishops objected to the army at tallying centres (Al Jazeera, August 16 and 17; Reuters via Yahoo; AllAfrica).",
+        "The contrast next door: African Arguments' August 14 explainer on Malawi records a 44 percent devaluation in November 2023, an IMF programme that lapsed in May 2025, an IMF visit in June 2026 that ended without a new one, and inflation of 28.7 percent last September, with the Mutharika government refusing further devaluation (African Arguments).",
+        "Central Asia's grid gave way for an afternoon: at about 14:34 Almaty time on August 14 power failed across southern Kazakhstan including Almaty, plus Bishkek, Dushanbe, Khujand and southern Uzbekistan; Kazakhstan's grid operator blamed two 600 MW Toktogul generators tripping in Kyrgyzstan and the Kyrgyz operator blamed Kazakhstan's north-south line, against record summer demand. Kazakhstan's fuel export ban still runs to November 21 and has been extended to May 2027 (Times of Central Asia).",
+        "The other direction: Singapore's trade ministry raised its 2026 growth forecast on August 11 to 4.5 to 5.5 percent from 2 to 4 percent, citing better-than-expected performance and 'acceleration in global AI-related capital expenditure'; second-quarter GDP grew 5.9 percent year on year (Ministry of Trade and Industry)."
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "Zambia to vote as economic hardship tests government reforms (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/12/zambia-to-vote-as-economic-hardship-tests-government-reforms"
+        },
+        {
+          "points": 0,
+          "title": "Observers say Zambia's election marred by reports of intimidation, violence (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/16/observers-say-zambias-election-marred-by-reports-of-intimidation-violence"
+        },
+        {
+          "points": 0,
+          "title": "Zambia incumbent takes early election lead as opposition alleges armed raid (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/17/zambia-incumbent-takes-early-election-lead-as-opposition-alleges-armed-raid"
+        },
+        {
+          "points": 0,
+          "title": "Zambia voters head to polls against backdrop of economic woes (Semafor)",
+          "url": "https://www.semafor.com/article/07/29/2026/zambia-voters-head-to-polls-against-backdrop-of-economic-woes"
+        },
+        {
+          "points": 0,
+          "title": "Copper, growth, IMF: what investors are watching in Zambia's election (CNBC Africa)",
+          "url": "https://www.cnbcafrica.com/2026/copper-growth-imf-what-investors-are-watching-in-zambias-upcoming-election"
+        },
+        {
+          "points": 0,
+          "title": "Kazakhstan and Kyrgyzstan give conflicting accounts of four-country blackout (Times of Central Asia)",
+          "url": "https://timesca.com/kazakhstan-and-kyrgyzstan-give-conflicting-accounts-of-four-country-blackout/"
+        },
+        {
+          "points": 0,
+          "title": "Malawi's economic crisis: can recovery begin? (African Arguments)",
+          "url": "https://africanarguments.org/2026/08/malawis-economic-crisis-can-recovery-begin/"
+        }
+      ]
+    },
+    "geopolitics": {
+      "state": "elevated",
+      "headline": "The Iran memorandum runs out with the blockade in place, and eight Muslim states blame Israel for the Gaza stall.",
+      "summary": "The 60-day window in the June 17 Islamabad memorandum ran out on August 16 with no round of talks scheduled. Trump demanded compensation from Iran on August 10, a CENTCOM helicopter fired two Hellfire missiles into a Panama-flagged ship heading for an Iranian port on August 11, and Bessent promised on August 13 economic measures 'never seen'. Brent rose 6 percent on the week. In Gaza, the foreign ministers of Saudi Arabia, the UAE, Qatar, Egypt, Jordan, Turkey, Pakistan and Indonesia said on August 16 that Israel 'now bears responsibility for obstructing' peace, the same day Jared Kushner met Hamas's Khalil al-Hayya in Egypt. Colombia buried about 290 people from a magnitude 7.4 earthquake, and Washington moved its anti-cartel campaign onto land.",
+      "implication": "Polymarket's contract on the US announcing an end to the Iranian blockade by August 31 traded at 15.5 cents on August 17, from 55.5 cents on July 15, on $15.9 million of volume.",
+      "items": [
+        {
+          "title": "Iran says no decision yet on a return to talks with the US (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/15/iran-says-no-decision-yet-on-a-return-to-talks-with-the-us",
+          "comment": "Araghchi said on August 15 that Tehran had 'not yet made a decision to restart negotiations' as the memorandum's 60 days expired; the same week the USS Abraham Lincoln passed 260 days at sea with one port stop, Navy Times reported sailors attempting to jump overboard, Trump said the deployment was 'not nearly long enough', and the USS George Washington was rerouted from the Pacific to relieve it."
+        },
+        {
+          "title": "Regional powers condemn Israel's rejection of Gaza plan (DW)",
+          "url": "https://www.dw.com/en/uae-saudi-arabia-others-condemn-israel-s-rejection-of-trump-gaza-plan/a-78389399",
+          "comment": "The eight-minister statement on August 16 said rejecting the roadmap 'directly threatens to derail' Trump's plan; Kushner and Board of Peace envoy Nickolay Mladenov were in Egypt meeting Egyptian, Qatari and Turkish mediators and Hamas, a week after Netanyahu said no withdrawal would happen until Hamas is 'genuinely' disarmed."
+        },
+        {
+          "title": "Colombia earthquake: search for survivors enters final phase (CBS News)",
+          "url": "https://www.cbsnews.com/news/colombia-earthquake-survivors-search-final-phase/",
+          "comment": "The magnitude 7.4 quake struck at 07:34 on August 10 near San José del Palmar in Chocó, on Abelardo de la Espriella's fourth day as president; by August 17 the toll was 289 dead and 4,187 injured across 450 municipalities, Cali counted 46 collapsed buildings and its mayor put reconstruction at about $3.2 billion, and an economic emergency was declared August 12. A magnitude 7.7 quake off Flores in Indonesia on August 15 killed at least 54."
+        },
+        {
+          "title": "Hegseth cautions that ICC may investigate US boat strikes in Latin America (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/12/hegseth-cautions-that-icc-may-investigate-us-boat-strikes-in-latin-america",
+          "comment": "In Panama on August 12 Colombia became the 19th member of the Americas Counter-Cartel Coalition and authorised joint operations with a $1 billion US security package; Honduras and Guatemala were said to have invited combined operations, which Guatemala's Bernardo Arévalo denied, saying congress must approve. Since September 2025 the campaign counts 66 vessel strikes and 218 killed."
+        },
+        {
+          "title": "Parliament passes bill suspending sentences for PKK members (Bianet)",
+          "url": "https://bianet.org/haber/parliament-passes-bill-suspending-sentences-for-pkk-members-322433",
+          "comment": "The 12-article law passed late on August 10 by 468 votes to 88 (Bianet counts 467); it suspends PKK-related prosecutions and sentences for five to ten years but takes effect only after the National Security Council certifies the group has disbanded and disarmed, and no weapons have been handed over yet. DEM's co-chair puts first-stage releases at 3,800 to 3,900."
+        },
+        {
+          "title": "DR Congo Ebola outbreak set to become deadliest on record, WHO warns (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/12/dr-congo-ebola-outbreak-set-to-become-deadliest-on-record-who-warns",
+          "comment": "The Bundibugyo-strain outbreak declared May 15 reached 2,184 deaths in 4,660-plus cases by August 14 according to UN OCHA, one death every 30 minutes, and by August 17 had passed the 2018-20 Kivu toll of 2,299 to become the deadliest in Congo's history; there is no licensed vaccine for the strain, and WHO's emergency committee meets August 18."
+        }
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "USS Lincoln crisis: how it compares to past aircraft carrier deployments (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/17/uss-lincoln-crisis-how-it-compares-to-past-aircraft-carrier-deployments"
+        },
+        {
+          "points": 0,
+          "title": "US military fires on cargo vessel it said sought to break Iran blockade (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/8/11/us-military-fires-on-cargo-vessel-it-said-sought-to-break-iran-blockade"
+        }
+      ]
+    },
+    "markets": {
+      "state": "mixed",
+      "headline": "Inflation cooled to 3.5 percent, the S&P set another record, and the 30-year yield hit its highest since 2001.",
+      "summary": "The July consumer-price index, released August 12, rose 0.1 percent on the month and 3.5 percent on the year, down from 3.7 in June, with energy down 1.5 percent and core prices up 0.2 and 2.8 percent. Polymarket's September Fed contract, at $36.6 million the most-traded rates market on its board, moved a hold from 62.5 cents on August 10 to 70.5 on Friday and a hike from 35.5 to 27.5. The S&P 500 closed at a record 7,798.99 on August 13 and finished the week up 0.4 percent at 7,785.76; volatility sat at 14.3. A 30-year Treasury auction on August 13 cleared at 5.216 percent, the highest since 2001, so the curve is steepening from both ends. Bitcoin fell 2.9 percent, crypto is still risk-off in the model, and money-market liquidity is thin. Directional only, not investment advice.",
+      "signals": {
+        "trend": "UP",
+        "vol": 14.3,
+        "curve_bp": 100,
+        "gdpnow": 4.3,
+        "dollar": "Flat (99.7)",
+        "credit": "Tight (2.71%)",
+        "crypto": "RISK-OFF"
+      },
+      "chart": {
+        "title": "The thirty-year Treasury yield",
+        "subtitle": "Daily close, percent, Jun 17 to Aug 14",
+        "suffix": "%",
+        "decimals": 2,
+        "tick_decimals": 1,
+        "highlight_from": "2026-08-10",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "Thirty-year Treasury yield",
+            "points": [
+              [
+                "2026-06-17",
+                4.93
+              ],
+              [
+                "2026-06-18",
+                4.9
+              ],
+              [
+                "2026-06-22",
+                4.95
+              ],
+              [
+                "2026-06-23",
+                4.94
+              ],
+              [
+                "2026-06-24",
+                4.86
+              ],
+              [
+                "2026-06-25",
+                4.86
+              ],
+              [
+                "2026-06-26",
+                4.87
+              ],
+              [
+                "2026-06-29",
+                4.86
+              ],
+              [
+                "2026-06-30",
+                4.91
+              ],
+              [
+                "2026-07-01",
+                4.97
+              ],
+              [
+                "2026-07-02",
+                4.98
+              ],
+              [
+                "2026-07-06",
+                4.99
+              ],
+              [
+                "2026-07-07",
+                5.05
+              ],
+              [
+                "2026-07-08",
+                5.06
+              ],
+              [
+                "2026-07-09",
+                5.05
+              ],
+              [
+                "2026-07-10",
+                5.06
+              ],
+              [
+                "2026-07-13",
+                5.1
+              ],
+              [
+                "2026-07-14",
+                5.08
+              ],
+              [
+                "2026-07-15",
+                5.08
+              ],
+              [
+                "2026-07-16",
+                5.09
+              ],
+              [
+                "2026-07-17",
+                5.06
+              ],
+              [
+                "2026-07-20",
+                5.11
+              ],
+              [
+                "2026-07-21",
+                5.13
+              ],
+              [
+                "2026-07-22",
+                5.15
+              ],
+              [
+                "2026-07-23",
+                5.17
+              ],
+              [
+                "2026-07-24",
+                5.16
+              ],
+              [
+                "2026-07-27",
+                5.12
+              ],
+              [
+                "2026-07-28",
+                5.09
+              ],
+              [
+                "2026-07-29",
+                5.2
+              ],
+              [
+                "2026-07-30",
+                5.21
+              ],
+              [
+                "2026-07-31",
+                5.27
+              ],
+              [
+                "2026-08-03",
+                5.23
+              ],
+              [
+                "2026-08-04",
+                5.18
+              ],
+              [
+                "2026-08-05",
+                5.17
+              ],
+              [
+                "2026-08-06",
+                5.22
+              ],
+              [
+                "2026-08-07",
+                5.19
+              ],
+              [
+                "2026-08-10",
+                5.25
+              ],
+              [
+                "2026-08-11",
+                5.24
+              ],
+              [
+                "2026-08-12",
+                5.24
+              ],
+              [
+                "2026-08-13",
+                5.21
+              ],
+              [
+                "2026-08-14",
+                5.25
+              ]
+            ]
+          }
+        ],
+        "source": "Federal Reserve H.15 via FRED (DGS30)"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Aug 9",
+      "Aug 16"
+    ],
+    "series": {
+      "ai_compute": [
+        19,
+        18
+      ],
+      "geopolitics": [
+        3,
+        3
+      ],
+      "markets": [
+        0,
+        0
+      ]
+    }
+  },
+  "market_moves": [
+    {
+      "market": "Fed decision in September (Polymarket)",
+      "dir": "up",
+      "detail": "The hold contract went from 62.5 cents on August 10 to 70.5 at Friday's close after the July inflation report, and 74.5 over the weekend; the quarter-point hike went from 35.5 to 27.5 and then 24.5. Total volume is $36.6 million, the largest rates market on the board.",
+      "url": "https://polymarket.com/event/fed-decision-in-september-762"
+    },
+    {
+      "market": "US announces end of the Iranian blockade by August 31 (Polymarket)",
+      "dir": "down",
+      "detail": "The August 31 rung was 55.5 cents on July 15 and 15.5 on August 17, and the August 15 rung fell to about 1 cent after Hegseth said the blockade could be maintained indefinitely; $15.9 million has traded across the ladder. A companion market on the next round of talks happening by September 30 swung between 27 and 76 percent during August and sits at 32.",
+      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
+    }
+  ],
+  "commodities": {
+    "as_of": "2026-08-14",
+    "min_change": 4,
+    "headline": "Crude took back part of the war premium it had given up, and grains finally caught a bid.",
+    "summary": "Brent rose 6.0 percent to $88.52 and WTI 5.4 percent to $82.40, ending two weeks of unwind. The turn came on August 10, when Trump demanded compensation from Iran and Brent rose 4 to 5 percent in a session, and held as CENTCOM disabled a blockade runner and traffic through Hormuz slowed. EIA's August 12 release put the Strategic Petroleum Reserve at 298.7 million barrels in the week to August 7, the first reading under 300 million since 1983. Wheat rose 5.5 percent and corn 4.6 percent as the Drought Monitor recorded rapidly deteriorating conditions across Oklahoma and the Texas Panhandle and NOAA put a 69 percent chance on a record El Niño by year-end. Gold added 0.9 percent to $4,380.40 and the uranium miners that ran 15 percent the week before were flat. Kazatomprom reports on August 21 and EIA's next reserve figure lands August 19.",
+    "items": [
+      {
+        "name": "Brent crude",
+        "level": "$88.52",
+        "change": "+6.0%"
+      },
+      {
+        "name": "Wheat",
+        "level": "674.75",
+        "change": "+5.5%"
+      },
+      {
+        "name": "WTI crude",
+        "level": "$82.40",
+        "change": "+5.4%"
+      },
+      {
+        "name": "Corn",
+        "level": "459.00",
+        "change": "+4.6%"
+      }
+    ],
+    "chart": {
+      "title": "Brent crude, front-month continuous",
+      "subtitle": "Daily close, dollars a barrel, Jun 17 to Aug 14",
+      "suffix": "",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-08-10",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "Brent crude, front-month continuous",
+          "points": [
+            [
+              "2026-06-17",
+              79.55
+            ],
+            [
+              "2026-06-18",
+              79.85
+            ],
+            [
+              "2026-06-22",
+              77.9
+            ],
+            [
+              "2026-06-23",
+              77.08
+            ],
+            [
+              "2026-06-24",
+              73.74
+            ],
+            [
+              "2026-06-25",
+              75.26
+            ],
+            [
+              "2026-06-26",
+              71.99
+            ],
+            [
+              "2026-06-29",
+              73.15
+            ],
+            [
+              "2026-06-30",
+              72.92
+            ],
+            [
+              "2026-07-01",
+              71.57
+            ],
+            [
+              "2026-07-02",
+              71.8
+            ],
+            [
+              "2026-07-06",
+              71.99
+            ],
+            [
+              "2026-07-07",
+              74.16
+            ],
+            [
+              "2026-07-08",
+              78.02
+            ],
+            [
+              "2026-07-09",
+              76.3
+            ],
+            [
+              "2026-07-10",
+              76.01
+            ],
+            [
+              "2026-07-13",
+              83.3
+            ],
+            [
+              "2026-07-14",
+              84.73
+            ],
+            [
+              "2026-07-15",
+              84.95
+            ],
+            [
+              "2026-07-16",
+              84.23
+            ],
+            [
+              "2026-07-17",
+              88.1
+            ],
+            [
+              "2026-07-20",
+              89.22
+            ],
+            [
+              "2026-07-21",
+              91.01
+            ],
+            [
+              "2026-07-22",
+              94.07
+            ],
+            [
+              "2026-07-23",
+              100.69
+            ],
+            [
+              "2026-07-24",
+              96.78
+            ],
+            [
+              "2026-07-27",
+              88.36
+            ],
+            [
+              "2026-07-28",
+              84.09
+            ],
+            [
+              "2026-07-29",
+              90.74
+            ],
+            [
+              "2026-07-30",
+              89.03
+            ],
+            [
+              "2026-07-31",
+              90.12
+            ],
+            [
+              "2026-08-03",
+              83.77
+            ],
+            [
+              "2026-08-04",
+              79.36
+            ],
+            [
+              "2026-08-05",
+              79.45
+            ],
+            [
+              "2026-08-06",
+              82.49
+            ],
+            [
+              "2026-08-07",
+              83.55
+            ],
+            [
+              "2026-08-10",
+              87.72
+            ],
+            [
+              "2026-08-11",
+              88.91
+            ],
+            [
+              "2026-08-12",
+              88.98
+            ],
+            [
+              "2026-08-13",
+              87.07
+            ],
+            [
+              "2026-08-14",
+              88.52
+            ]
+          ]
+        }
+      ],
+      "source": "Brent crude, front-month continuous via Yahoo Finance (BZ=F)"
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "Firefox is now the only major browser that will run uBlock Origin.",
+    "summary": "Microsoft said on August 7 that Edge starts disabling Manifest V2 extensions for consumers this month and finishes by year-end, which leaves Firefox as the last major browser where uBlock Origin works; PCWorld's write-up was the week's top Hacker News story at 1,720 points, and Mozilla answered on Bluesky that its support 'isn't going anywhere'. The extension's filter maintainers said around August 10 they would stop chasing Facebook's ads, which the site now serves first-party with the word 'Sponsored' split character by character. Firefox for iOS shipped an experimental network-level ad blocker, off by default. And France's opt-in regime for telemarketing took effect August 11, with fines up to 375,000 euros per call for companies.",
+    "links": [
+      {
+        "points": 1720,
+        "title": "Firefox is now the last major browser that still supports uBlock Origin",
+        "url": "https://www.pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html"
+      },
+      {
+        "points": 720,
+        "title": "uBlock Origin is giving up the fight to keep ads off Facebook",
+        "url": "https://digitalescapetools.com/2026/08/ublock-origin-stops-chasing-facebook-ads.html"
+      },
+      {
+        "points": 663,
+        "title": "Firefox for iOS now has a native adblocker",
+        "url": "https://support.mozilla.org/en-US/kb/block-ads-firefox-ios"
+      },
+      {
+        "points": 1061,
+        "title": "France to ban unsolicited telemarketing calls",
+        "url": "https://www.lemonde.fr/en/france/article/2026/08/06/france-to-ban-unsolicited-telemarketing-calls-from-august-11_6756208_7.html"
+      }
+    ]
+  },
+  "across_sources": {
+    "github_theme": "the harness became the artifact: DeepSeek open-sourced the agent harness it benchmarks with, Anthropic and Addy Osmani published skills repositories, and Cactus put a 45-million-parameter tool-calling model in a 14 MB binary",
+    "github": [
+      {
+        "title": "deepseek-ai/deepseek-harness",
+        "url": "https://github.com/deepseek-ai/deepseek-harness"
+      },
+      {
+        "title": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills"
+      },
+      {
+        "title": "addyosmani/agent-skills",
+        "url": "https://github.com/addyosmani/agent-skills"
+      },
+      {
+        "title": "cactus-compute/needle",
+        "url": "https://github.com/cactus-compute/needle"
+      },
+      {
+        "title": "PrimeIntellect-ai/prime-agent",
+        "url": "https://github.com/PrimeIntellect-ai/prime-agent"
+      }
+    ]
+  },
+  "wildcard": {
+    "topic": "The fraud and scam economy",
+    "headline": "The White House issues digital letters of marque against the scam economy.",
+    "summary": "A presidential memorandum on August 12, 'Expanding Capabilities to Combat Transnational Cyber-Enabled Crime', lets vetted private companies conduct surveillance and disruption operations against foreign criminal organisations, accessing systems 'without authorization from the owner or operator', under a DHS coordination centre with DOJ and DHS directors approving each operation, a bond of at least $1 million, and procedures due in 60 days. Nicholas Weaver called them 'digital letters of marque'. Two days earlier the FTC announced a court order freezing Credit Glory, 17 related companies and five principals alleged to have taken nearly $200 million since 2016 by buying Google search ads aimed at people looking up their debt collectors, some of them servicemembers who owed the Army and Air Force Exchange Service, then impersonating those collectors. On August 11, 404 Media found that Research Gold, which sold '100 percent human-written, never AI' systematic reviews from $1,900, listed eight AI-generated reviewers and answered its phones with AI.",
+    "links": [
+      {
+        "points": 0,
+        "title": "Presidential memorandum: Expanding Capabilities to Combat Transnational Cyber-Enabled Crime",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/08/expanding-capabilities-to-combat-transnational-cyber-enabled-crime/"
+      },
+      {
+        "points": 0,
+        "title": "FTC stops sprawling credit repair scheme that scammed consumers out of nearly $200 million",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-stops-sprawling-credit-repair-scheme-scammed-consumers-out-nearly-200-million"
+      },
+      {
+        "points": 0,
+        "title": "Company offering '100% human-written, never AI' peer review is entirely AI (404 Media)",
+        "url": "https://www.404media.co/company-offering-100-human-written-never-ai-peer-review-is-entirely-ai/"
+      },
+      {
+        "points": 0,
+        "title": "White House lets private companies carry out offensive cyber ops (Risky Business)",
+        "url": "https://news.risky.biz/risky-bulletin-white-house-lets-private-companies-carry-out-offensive-cyber-ops/"
+      },
+      {
+        "points": 631,
+        "title": "Tl;dv: Over 180k meetings left wide open",
+        "url": "https://bobdahacker.com/blog/tldv-hack"
+      }
+    ]
+  },
+  "briefs": [
+    {
+      "title": "FTC sends $23.8 million to drivers and diners harmed by Grubhub (FTC, August 12)",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-sends-more-238-million-drivers-diners-harmed-grubhubs-deceptive-advertising-claims-other",
+      "comment": "640,038 payments, a median of about $51, from the December 2024 settlement over driver-pay claims and blocked accounts; the FTC says its actions produced more than $435 million in redress in 2025."
+    },
+    {
+      "title": "A Princeton student says she did not conduct the experiments in her retracted paper (Retraction Watch, August 14)",
+      "url": "https://retractionwatch.com/2026/08/14/princeton-rishika-porandla-macromolecular-materials-engineering-experiments-retraction/",
+      "comment": "The 2024 sole-author paper on PVC biodegradation, written in high school, described an electron-beam experiment the author now says was 'a proposed experimental workflow with associated calculated results'; she cited pressure from mentors."
+    },
+    {
+      "title": "The intrinsic valuation of biodiversity loss (NBER working paper, August)",
+      "url": "https://www.nber.org/papers/w35592",
+      "comment": "Bilal, Pinardon-Touati and Walsh use neuron counts as a sentience proxy and find animal sentience lost over the past 50 years outstrips the gains from human population growth by at least 10,000-fold."
+    },
+    {
+      "title": "How Temporary Protected Status has changed under Trump (Pew Research, August 12)",
+      "url": "https://www.pewresearch.org/newsletter/weekly-roundup/how-tps-has-changed-under-trump/",
+      "comment": "The administration has moved to end TPS for 13 countries, covering about one million of the 1.3 million people who held it in March 2025."
+    },
+    {
+      "title": "Who's tracking you? A new service shows a site's ad partners (Krebs on Security, August 14)",
+      "url": "https://krebsonsecurity.com/2026/08/whos-tracking-you-use-this-new-service-to-find-out/",
+      "comment": "DecryptAds, founded by researcher Zach Edwards, cross-references ads.txt and sellers.json files; its scan of espn.com lists 143 ad partners and 19 data brokers, nearly half collecting geolocation."
+    }
+  ],
+  "structural_regimes": [
+    {
+      "name": "AI sovereignty and open weights",
+      "direction": "opening",
+      "read": "The largest open-weight release of the year came from Alibaba, and Meta came back to open the same week. Washington's response is to widen its own testing framework to cover open models 'in coming months' and, per Reuters on August 14, to ask 35 partners to pick between its framework and China's; no restriction on Chinese weights has been issued through August 16. The Genesis pretraining window closed August 14 with no contributor named. Hugging Face's own count for 2026 is 2,045 million Qwen downloads, and the largest Chinese open model is now five times the size of the largest American one.",
+      "basket": [
+        {
+          "metric": "Largest open model, China vs US (Hugging Face)",
+          "value": "2.78T vs 561B parameters; Qwen 2,045M downloads in 2026",
+          "url": "https://huggingface.co/blog/state-of-open-models-summer-2026"
+        },
+        {
+          "metric": "Qwen3.8-2.4T-A95B weights",
+          "value": "released August 12 under a custom licence with revenue gates",
+          "url": "https://x.com/Alibaba_Qwen/status/2088280182356611304"
+        },
+        {
+          "metric": "DOE Genesis Open Models Initiative",
+          "value": "pretraining window closed August 14; no contributors named; fine-tuning window August 25",
+          "url": "https://www.energy.gov/undersecretaryforscience/articles/us-department-energy-launches-genesis-open-models-initiative"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Global monetary tightening",
+      "direction": "on hold",
+      "read": "The July inflation report did what the jobs report started. Headline CPI slowed to 3.5 percent from 3.7 as energy fell 1.5 percent on the month, core held at 2.8, and Polymarket's September hold went from 62.5 cents to 70.5 by Friday. The Atlanta Fed's third-quarter estimate came down to 4.3 percent from 5.8. The part that did not ease is the long end: the 30-year auction on August 13 cleared at 5.216 percent, the highest since 2001, and the two-year to ten-year spread widened to 51 basis points. High-yield spreads were unchanged at 2.71 percent.",
+      "basket": [
+        {
+          "metric": "CPI, July",
+          "value": "+0.1% m/m, 3.5% y/y; core 2.8%",
+          "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+        },
+        {
+          "metric": "High-yield spread",
+          "value": "2.71%, from 2.70% on August 7",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "metric": "GDPNow, Q3",
+          "value": "4.3%, from 5.8%",
+          "url": "https://www.atlantafed.org/research-and-data/data/gdpnow"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Dedollarization",
+      "direction": "advancing",
+      "read": "The People's Bank of China appointed Deutsche Bank on August 10 as renminbi clearing bank for Europe, based in Frankfurt under a memorandum with the Bundesbank, the first non-Chinese bank in Europe to hold the designation; until now European clearing ran through units of Bank of China, ICBC and China Construction Bank. The renminbi's share of SWIFT payments in June was 3.10 percent, fifth place, against 50.10 for the dollar, and the PBoC bought gold for a 21st straight month in July, adding 640,000 ounces to 76.08 million, its largest monthly purchase since October 2023.",
+      "basket": [
+        {
+          "metric": "RMB clearing bank for Europe",
+          "value": "Deutsche Bank appointed August 10, first non-Chinese bank",
+          "url": "https://www.db.com/news/detail/20260810-deutsche-bank-appointed-as-rmb-clearing-bank-for-europe?language_id=1"
+        },
+        {
+          "metric": "RMB share of SWIFT payments, June",
+          "value": "3.10% (5th); USD 50.10%",
+          "url": "https://tradetreasurypayments.com/articles/usd-leads-global-payments-swifts-global-currency-tracker-july-2026"
+        },
+        {
+          "metric": "PBoC gold reserves, July",
+          "value": "76.08M oz, +640k oz, 21st straight month",
+          "url": "https://www.caixinglobal.com/2026-08-08/pboc-extends-gold-buying-streak-to-21-months-with-largest-purchase-since-2023-102472439.html"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Energy as the inflation swing factor",
+      "direction": "tightening",
+      "read": "Brent rose 6.0 percent to $88.52 as the Iran memorandum lapsed, and the reserve that cushioned the war is under 300 million barrels for the first time since 1983: EIA put it at 298.7 million in the week to August 7, down 6.1 million in a week and 117 million since February. The July CPI energy index still fell 1.5 percent on the month, so this week's move shows up in the August report at the earliest.",
+      "basket": [
+        {
+          "metric": "Brent, weekly",
+          "value": "$88.52 (+6.0%), from $83.55",
+          "url": "https://finance.yahoo.com/quote/BZ=F"
+        },
+        {
+          "metric": "US Strategic Petroleum Reserve",
+          "value": "298.7M barrels (week to August 7), from 304.8M",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "China's industrial stack",
+      "direction": "advancing",
+      "read": "Three Chinese frontier releases in three days: Qwen3.8-2.4T weights on August 12, DeepSeek V4 Pro general availability on August 13, GLM-5.3 on August 14. Hugging Face's summer report says Chinese labs out-released American labs in almost every month of 2026, and TSMC's July revenue of NT$467.6 billion, up 44.7 percent on the year, shows where the chips still come from.",
+      "basket": [
+        {
+          "metric": "GLM-5.3, CyberGym (via Interconnects)",
+          "value": "84.5%, vs 83.8% for Mythos 5; weights promised in two weeks",
+          "url": "https://www.interconnects.ai/p/glm-53-how-chinese-labs-keep-stride"
+        },
+        {
+          "metric": "TSMC revenue, July",
+          "value": "NT$467.58B, +44.7% y/y",
+          "url": "https://pr.tsmc.com/english/news/3329"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Trade fragmentation",
+      "direction": "tightening",
+      "read": "Brazil opened proceedings under its Economic Reciprocity Law on August 14 against the 25 percent Section 301 tariff on about 3,000 products, and the FT reported August 16 that Washington is weighing reimposing sanctions on Justice Alexandre de Moraes; the July CPI covers the first full month of the tiered duties, with core goods showing no visible jump.",
+      "basket": [
+        {
+          "metric": "Section 301 duties",
+          "value": "10-12.5% on ~60 economies; Brazil reciprocity proceedings opened August 14",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
+        }
+      ],
+      "spotlight": false
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "August 18",
+      "event": "WHO emergency committee on the Congo Ebola outbreak",
+      "note": "The Bundibugyo outbreak became the deadliest in Congo's history on August 17; the committee decides whether it is a public health emergency of international concern."
+    },
+    {
+      "when": "This week",
+      "event": "Zambia's Electoral Commission declares",
+      "note": "Results were expected by August 17; Hichilema led 59 to 40 percent at 135 of 226 constituencies with the opposition alleging an army raid."
+    },
+    {
+      "when": "August 19",
+      "event": "EIA weekly petroleum status",
+      "note": "The first reserve figure after the SPR fell under 300 million barrels."
+    },
+    {
+      "when": "About August 20",
+      "event": "Iran 'economic isolation' measures",
+      "note": "Bessent said on August 13 that Treasury would act 'as soon as next week'; the memorandum window has lapsed and Brent is back at $88."
+    },
+    {
+      "when": "August 21",
+      "event": "Kazatomprom first-half results",
+      "note": "The read on whether uranium contracting is catching up to the equity bid, which paused this week."
+    },
+    {
+      "when": "August 25",
+      "event": "Genesis fine-tuning contribution window closes",
+      "note": "The pretraining window closed August 14 with no contributor named."
+    },
+    {
+      "when": "August 26",
+      "event": "Nvidia reports",
+      "note": "Guidance was $91 billion for the quarter; the first report since Nvidia put up to 25 percent financing support behind customers' compute."
+    },
+    {
+      "when": "About August 28",
+      "event": "GLM-5.3 weights",
+      "note": "Zhipu promised them two weeks after the August 14 launch, once safety hardening is done."
+    },
+    {
+      "when": "September 16",
+      "event": "Federal Reserve meeting",
+      "note": "Polymarket ended the week with a hold at 70.5 percent and a hike at 27.5."
+    }
+  ]
+}

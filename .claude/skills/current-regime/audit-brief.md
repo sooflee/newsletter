@@ -1,8 +1,8 @@
 # Audit brief template (one auditor per lane group)
 
 Dump the auditor's sections of the draft issue to a scratch file first, e.g.
-`python3 -c "import json;i=json.load(open('regime_state.json'))['issues'][-1];print(json.dumps({k:i[k] for k in ['wildcard','briefs','undercurrent']},indent=1,ensure_ascii=False))" > $S/audit_misc.json`
-and include `python3 validate_issue.py --quotes` output for those sections.
+`PYTHONPATH=src python3 -c "import json; from current_regime import state; i=state.last_issue(); print(json.dumps({k:i[k] for k in ['wildcard','briefs','undercurrent']}, indent=1, ensure_ascii=False))" > $S/audit_misc.json`
+and include `PYTHONPATH=src python3 -m current_regime.validate_issue --quotes` output for those sections.
 
 Lane groups: (1) AI & compute + GitHub line + AI watchlist cards; (2) geopolitics + trade
 radar + watch_next; (3) markets + commodities + market_moves + monetary/energy radar + chart;

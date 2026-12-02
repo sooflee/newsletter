@@ -1,0 +1,20 @@
+{
+  "id": "00",
+  "week": "2026-06-01/2026-06-07",
+  "date": "2026-06-12",
+  "partial": true,
+  "note": "Pre-launch baseline. Only the bsig market regime is captured (from regime.html as of 2026-06-12); editorial regimes begin at issue 001.",
+  "regimes": {
+    "markets": {
+      "state": "mixed",
+      "signals": {
+        "trend": "UP",
+        "vol": 0.91,
+        "curve_bp": 84,
+        "gdpnow": 3.3,
+        "liquidity": "CONTRACTING",
+        "crypto": "RISK-OFF"
+      }
+    }
+  }
+}

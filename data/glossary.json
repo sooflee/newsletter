@@ -1,0 +1,278 @@
+[
+  {
+    "terms": [
+      "basis points",
+      "basis point"
+    ],
+    "note": "A basis point is one hundredth of a percentage point, so 26 basis points is 0.26 percentage points."
+  },
+  {
+    "terms": [
+      "high-yield spread"
+    ],
+    "note": "The extra yield investors demand to hold riskier 'junk' corporate bonds instead of Treasuries. It widens when lenders get nervous, so a spread that barely moves means credit markets are calm."
+  },
+  {
+    "terms": [
+      "five-year breakeven",
+      "breakeven"
+    ],
+    "note": "The gap between ordinary and inflation-protected Treasury yields, read as the market's expected average inflation over that period."
+  },
+  {
+    "terms": [
+      "front month"
+    ],
+    "note": "The futures contract closest to expiry, the usual stand-in for a commodity's current price."
+  },
+  {
+    "terms": [
+      "Polymarket"
+    ],
+    "note": "A prediction market whose contracts pay $1 if an event happens. A price of 80 cents means traders put the chance at roughly 80 percent."
+  },
+  {
+    "terms": [
+      "UTC daily closes"
+    ],
+    "note": "The last price recorded before midnight Coordinated Universal Time each day, so every day is measured at the same moment."
+  },
+  {
+    "terms": [
+      "core prices",
+      "core CPI",
+      "core inflation",
+      "Core inflation"
+    ],
+    "note": "Consumer prices excluding food and energy, which swing the most. Central banks treat it as the steadier read on underlying inflation."
+  },
+  {
+    "terms": [
+      "producer prices",
+      "producer-price",
+      "PPI"
+    ],
+    "note": "The producer price index measures what businesses receive for goods and services, often an early signal for consumer prices."
+  },
+  {
+    "terms": [
+      "GDPNow"
+    ],
+    "note": "The Atlanta Fed's running estimate of the current quarter's GDP growth, updated as new data arrives."
+  },
+  {
+    "terms": [
+      "two-year Treasury yield",
+      "two-year yield"
+    ],
+    "note": "The interest rate on two-year US government debt. It moves closely with what markets expect the Fed to do."
+  },
+  {
+    "terms": [
+      "spot ETFs"
+    ],
+    "note": "Exchange-traded funds that hold actual bitcoin, giving investors exposure through an ordinary brokerage account."
+  },
+  {
+    "terms": [
+      "ECB",
+      "European Central Bank"
+    ],
+    "note": "The European Central Bank, which sets interest rates for the countries that use the euro."
+  },
+  {
+    "terms": [
+      "deposit rate"
+    ],
+    "note": "The rate the ECB pays banks on overnight deposits, its main policy rate."
+  },
+  {
+    "terms": [
+      "cloture vote"
+    ],
+    "note": "A Senate vote to end debate and move ahead. It needs 60 votes, which is how a filibuster is overcome."
+  },
+  {
+    "terms": [
+      "Hormuz"
+    ],
+    "note": "The Strait of Hormuz, between Iran and Oman. Before the war about a fifth of the world's oil passed through it, by the US Energy Information Administration's count."
+  },
+  {
+    "terms": [
+      "Bab al-Mandeb"
+    ],
+    "note": "The strait between Yemen and Djibouti at the southern end of the Red Sea, on the shipping route between the Suez Canal and the Indian Ocean."
+  },
+  {
+    "terms": [
+      "Houthis"
+    ],
+    "note": "The Iran-aligned movement that controls northern Yemen, including the capital Sanaa, and has fought a Saudi-led coalition since 2015."
+  },
+  {
+    "terms": [
+      "OPEC+"
+    ],
+    "note": "OPEC plus allied producers such as Russia, which coordinate oil output targets."
+  },
+  {
+    "terms": [
+      "IEA"
+    ],
+    "note": "The International Energy Agency, a Paris-based body that publishes a monthly Oil Market Report."
+  },
+  {
+    "terms": [
+      "Kpler"
+    ],
+    "note": "A commodity-data firm that tracks tankers using satellite and ship-transponder data."
+  },
+  {
+    "terms": [
+      "Central Command"
+    ],
+    "note": "US Central Command, the military command responsible for the Middle East."
+  },
+  {
+    "terms": [
+      "El Niño"
+    ],
+    "note": "A periodic warming of the tropical Pacific that shifts weather worldwide, typically bringing drought to Indonesia and Australia and suppressing Atlantic hurricanes."
+  },
+  {
+    "terms": [
+      "Niño-3.4"
+    ],
+    "note": "A patch of the central equatorial Pacific whose sea-surface temperature anomaly is the standard gauge of El Niño strength."
+  },
+  {
+    "terms": [
+      "Copernicus"
+    ],
+    "note": "The EU's Earth-observation programme, whose climate service publishes a monthly global temperature bulletin."
+  },
+  {
+    "terms": [
+      "Drought Monitor"
+    ],
+    "note": "The weekly US Drought Monitor map, produced by the University of Nebraska-Lincoln with NOAA and the US Department of Agriculture."
+  },
+  {
+    "terms": [
+      "open weights",
+      "open-weight"
+    ],
+    "note": "Models whose trained parameters are published for anyone to download and run, even if the training data and code are not."
+  },
+  {
+    "terms": [
+      "output tokens"
+    ],
+    "note": "Tokens are the word pieces a model reads and writes. Providers charge separately for input and for the output a model generates."
+  },
+  {
+    "terms": [
+      "OpenRouter"
+    ],
+    "note": "A service that routes requests to many AI models through one API and lists each model's price per million tokens."
+  },
+  {
+    "terms": [
+      "Hugging Face"
+    ],
+    "note": "The main hub where AI models and datasets are published and downloaded."
+  },
+  {
+    "terms": [
+      "Millennium Prize"
+    ],
+    "note": "Seven problems named by the Clay Mathematics Institute in 2000, each carrying a $1 million prize. Only the Poincaré conjecture has been confirmed solved."
+  },
+  {
+    "terms": [
+      "Fields Medalists"
+    ],
+    "note": "Winners of the Fields Medal, awarded every four years to up to four mathematicians under 40 and often called mathematics' highest honour."
+  },
+  {
+    "terms": [
+      "Lean-checked"
+    ],
+    "note": "Lean is a language for writing proofs that a computer checks step by step, so a Lean-checked proof is verified by machine. People still have to confirm the formal statement matches the problem."
+  },
+  {
+    "terms": [
+      "ACR"
+    ],
+    "note": "Automatic content recognition: software in smart TVs that identifies what is on screen to build viewing profiles for advertising."
+  },
+  {
+    "terms": [
+      "Private Cloud Compute"
+    ],
+    "note": "Apple's server system for AI requests too large for the device, which Apple says processes data without keeping it."
+  },
+  {
+    "terms": [
+      "national security law"
+    ],
+    "note": "The law Beijing imposed on Hong Kong in 2020, criminalising secession, subversion, terrorism and collusion with foreign forces."
+  },
+  {
+    "terms": [
+      "2016 arbitral award"
+    ],
+    "note": "The 2016 ruling by a tribunal under the UN Convention on the Law of the Sea that rejected most of China's South China Sea claims. China does not recognise it."
+  },
+  {
+    "terms": [
+      "CLARITY Act"
+    ],
+    "note": "A US bill setting rules for crypto markets, including how oversight divides between the SEC and the CFTC."
+  },
+  {
+    "terms": [
+      "Hacker News"
+    ],
+    "note": "A technology news site run by Y Combinator where readers vote stories up. This issue counts the week's top 100 stories."
+  },
+  {
+    "terms": [
+      "Summary of Economic Projections",
+      "the projections",
+      "projections"
+    ],
+    "note": "The forecasts each Federal Reserve policymaker submits four times a year for growth, unemployment, inflation and the interest rate they think appropriate. The median of the rate forecasts is often called the dot plot."
+  },
+  {
+    "terms": [
+      "target range"
+    ],
+    "note": "The Federal Reserve sets a quarter-point band rather than a single number for the overnight rate banks charge each other, and steers the market rate into that band."
+  },
+  {
+    "terms": [
+      "Kalshi"
+    ],
+    "note": "A US prediction-market exchange regulated by the Commodity Futures Trading Commission. Its contracts settle at a dollar, so a price of 50 cents means traders put the chance at roughly 50 percent."
+  },
+  {
+    "terms": [
+      "constitutional majority"
+    ],
+    "note": "The share of a parliament, usually two thirds, needed to amend the constitution without votes from any other party."
+  },
+  {
+    "terms": [
+      "cloture"
+    ],
+    "note": "The US Senate procedure for ending debate, which needs sixty votes. Failing it usually stops a bill without anyone voting on the bill itself."
+  },
+  {
+    "terms": [
+      "temporary state administration"
+    ],
+    "note": "A Russian mechanism, used by presidential decree since 2023, that transfers control of a foreign-owned company to a state-appointed manager while leaving formal ownership untouched."
+  }
+]

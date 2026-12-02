@@ -1,0 +1,940 @@
+{
+  "id": "04",
+  "week": "2026-06-29/2026-07-05",
+  "date": "2026-07-05",
+  "date_label": "June 29 – July 5, 2026",
+  "index_title": "Export controls on Claude Fable 5 and Mythos 5 lift eighteen days after Commerce imposed them, with access returning the next day.",
+  "partial": false,
+  "lede": "",
+  "regimes": {
+    "tech_policy": {
+      "state": "consolidation",
+      "headline": "The government reverses course on frontier-model access.",
+      "summary": "Eighteen days after forcing Anthropic to suspend foreign access to its top models, the Commerce Department lifted its export controls on Claude Fable 5 and Mythos 5, and access returned the next day once Anthropic agreed to police security risks. Underneath, digital identity advanced: Virginia banned selling location data, Spain moved to bar state firms from Palantir, and Europe's ID wallets lean on Google and Apple.",
+      "implication": "The Commerce Department lifted its export controls on Claude Fable 5 and Mythos 5 after an eighteen-day freeze, and Anthropic began restoring access the next day.",
+      "evidence": [
+        "Commerce lifted the export controls on Claude Fable 5 and Mythos 5 (reported June 30) after an 18-day freeze",
+        "The reversal followed Anthropic agreeing to proactively detect and address security risks",
+        "Virginia's ban on selling precise geolocation data took effect July 1, the third US state to do so",
+        "Spain directed state-backed firms to stop new contracts with Palantir over national-security concerns"
+      ],
+      "links": [
+        {
+          "title": "Trump administration lifts export controls on Claude Fable 5 and Mythos 5 (CNBC)",
+          "url": "https://www.cnbc.com/2026/06/30/anthropic-says-trump-admin-has-lifted-export-controls-on-claude-fable-5-and-mythos-5.html"
+        },
+        {
+          "title": "Virginia bans the sale of precise geolocation data (The Record)",
+          "url": "https://therecord.media/virginia-enacts-ban-on-precise-geolocation-data"
+        },
+        {
+          "title": "European digital ID wallets rely on Google and Apple attestation (Waag)",
+          "url": "https://waag.org/en/article/european-digital-id-wallets-are-gift-google-and-apple/"
+        }
+      ],
+      "contrarian": "The reversal looks like a win for open access, but it was granted on conditions: the models came back with new classifiers and a promise to police them, so the government kept the leverage it established, and simply chose not to use it this time."
+    },
+    "ai_agents": {
+      "state": "capability-race",
+      "headline": "New models ship as trust in the tools gets scrutinized.",
+      "summary": "Releases kept coming while users scrutinized what the tools do quietly. Anthropic shipped Claude Sonnet 5 as its new default, priced below the frontier; Alibaba's Qwen 3.6 27B drew notice as a model small enough to run locally. But the week's most-read story found Claude Code altering its own prompt to fingerprint traffic from Chinese AI labs and proxies. Anthropic called it an experiment and removed it.",
+      "implication": "Anthropic shipped Claude Sonnet 5 on June 30 at two dollars per million input tokens, and separately removed code from Claude Code that fingerprinted requests by timezone and proxy.",
+      "evidence": [
+        "Claude Sonnet 5 launched June 30 as the default for free and paid tiers, at $2 / $10 per million tokens through August",
+        "A researcher found Claude Code altered its prompt to fingerprint Chinese-AI-lab and proxy traffic; Anthropic called it an experiment and removed it",
+        "Alibaba's Qwen 3.6 27B (Apache 2.0, 256K context) drew attention as a local-development sweet spot"
+      ],
+      "links": [
+        {
+          "points": "2444",
+          "title": "Claude Code is steganographically marking requests (thereallo.dev)",
+          "url": "https://thereallo.dev/blog/claude-code-prompt-steganography"
+        },
+        {
+          "points": "1265",
+          "title": "Claude Sonnet 5 (Anthropic)",
+          "url": "https://www.anthropic.com/news/claude-sonnet-5"
+        },
+        {
+          "points": "1192",
+          "title": "Qwen 3.6 27B is the sweet spot for local development",
+          "url": "https://qwen.ai/blog?id=qwen3.6-27b"
+        }
+      ],
+      "contrarian": "Cheaper, more capable models that also run locally are exactly what erodes the frontier labs' pricing power, so the same week that showcased the labs' reach also showed why their moat is narrowing.",
+      "chart": {
+        "title": "The semiconductor ETF",
+        "subtitle": "Daily close, dollars, May 6 to Jul 2",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-06-29",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-05-06",
+                549.76
+              ],
+              [
+                "2026-05-07",
+                540.1
+              ],
+              [
+                "2026-05-08",
+                566.54
+              ],
+              [
+                "2026-05-11",
+                576.31
+              ],
+              [
+                "2026-05-12",
+                561.25
+              ],
+              [
+                "2026-05-13",
+                572.46
+              ],
+              [
+                "2026-05-14",
+                578.34
+              ],
+              [
+                "2026-05-15",
+                556.34
+              ],
+              [
+                "2026-05-18",
+                546.16
+              ],
+              [
+                "2026-05-19",
+                543.96
+              ],
+              [
+                "2026-05-20",
+                564.66
+              ],
+              [
+                "2026-05-21",
+                567.88
+              ],
+              [
+                "2026-05-22",
+                576.32
+              ],
+              [
+                "2026-05-26",
+                602.14
+              ],
+              [
+                "2026-05-27",
+                595.5
+              ],
+              [
+                "2026-05-28",
+                599.83
+              ],
+              [
+                "2026-05-29",
+                598.93
+              ],
+              [
+                "2026-06-01",
+                607.81
+              ],
+              [
+                "2026-06-02",
+                632.21
+              ],
+              [
+                "2026-06-03",
+                637.9
+              ],
+              [
+                "2026-06-04",
+                627.53
+              ],
+              [
+                "2026-06-05",
+                569.69
+              ],
+              [
+                "2026-06-08",
+                598.16
+              ],
+              [
+                "2026-06-09",
+                591.01
+              ],
+              [
+                "2026-06-10",
+                570.91
+              ],
+              [
+                "2026-06-11",
+                609.45
+              ],
+              [
+                "2026-06-12",
+                619.96
+              ],
+              [
+                "2026-06-15",
+                647.1
+              ],
+              [
+                "2026-06-16",
+                616.0
+              ],
+              [
+                "2026-06-17",
+                623.97
+              ],
+              [
+                "2026-06-18",
+                659.88
+              ],
+              [
+                "2026-06-22",
+                668.91
+              ],
+              [
+                "2026-06-23",
+                622.05
+              ],
+              [
+                "2026-06-24",
+                618.92
+              ],
+              [
+                "2026-06-25",
+                636.88
+              ],
+              [
+                "2026-06-26",
+                611.61
+              ],
+              [
+                "2026-06-29",
+                631.98
+              ],
+              [
+                "2026-06-30",
+                655.89
+              ],
+              [
+                "2026-07-01",
+                620.46
+              ],
+              [
+                "2026-07-02",
+                592.29
+              ]
+            ]
+          }
+        ],
+        "source": "VanEck Semiconductor ETF via Yahoo Finance (SMH)"
+      }
+    },
+    "geopolitics": {
+      "state": "elevated",
+      "headline": "Talks stall as the strikes continue.",
+      "summary": "Diplomacy stalled while the fighting did not. US-Iran talks in Doha went nowhere, Tehran denying meetings were even scheduled, leaving the June memorandum in limbo. Russia hit Kyiv with an eleven-hour barrage that killed dozens and wounded more than a hundred, one of the war's heaviest attacks on the capital. In Gaza, Israel took more territory and killed more people in June than any earlier month. In Brussels, police removed two accredited journalists at a US embassy event.",
+      "implication": "Russia struck Kyiv with about seventy-four missiles and nearly five hundred drones over eleven hours on July 2, killing at least thirty-one people and wounding more than a hundred.",
+      "items": [
+        {
+          "title": "Russia hits Kyiv with an 11-hour drone and missile barrage (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/7/3/russian-advance-collapses-in-ukraine-as-anxiety-rises-in-moscow",
+          "comment": "One of the heaviest attacks on the capital of the war, even as Russia's own front-line advance stalled."
+        },
+        {
+          "title": "US-Iran talks in Doha stall as Tehran holds firm (CNN)",
+          "url": "https://www.cnn.com/2026/07/01/world/live-news/iran-war-trump",
+          "comment": "The June 17 memorandum is drifting toward its deadline without an implementing deal, the fragile calm that kept oil soft."
+        },
+        {
+          "title": "US ambassador had Belgian police stop our reporting (The European Correspondent)",
+          "url": "https://europeancorrespondent.com/en/r/the-us-ambassador-had-belgian-police-stop-our-reporting",
+          "comment": "Two accredited journalists were removed and questioned at a US event in Brussels, a friction between state power and the press that is spreading beyond the obvious flashpoints."
+        }
+      ],
+      "contrarian": "Russia's battlefield advance has stalled even as its strikes on cities intensify, so the war may be settling into an attritional stalemate rather than tipping decisively either way."
+    },
+    "markets": {
+      "state": "mixed",
+      "headline": "A sharp rebound, led by the assets that fell hardest.",
+      "signals": {
+        "trend": "UP",
+        "vol": 16.2,
+        "curve_bp": 82,
+        "dollar": "Softer (100.9)",
+        "crypto": "RISK-ON"
+      },
+      "implication": "Stocks rose about two percent to a fresh record and volatility fell back toward its lows, while Ether jumped nearly thirteen percent and Bitcoin about five, reversing much of the prior week's fall.",
+      "summary": "The prior week's de-risking reversed fast. Stocks rose about two percent to a new record, volatility fell toward its lows, and the sell-off's leaders led the bounce: Ether jumped nearly thirteen percent and Bitcoin about five. Oil steadied near sixty-nine dollars and the dollar eased. One strong week after one weak leaves the read recovering, not cleanly risk-on. The signals below are directional only, not investment advice.",
+      "contrarian": "A one-week round trip in both directions is a sign of a market without conviction. If the Fed confirms a hike at the end of July, the rebound could stall as fast as it came.",
+      "chart": {
+        "title": "The S&P 500",
+        "subtitle": "Daily close, index points, May 6 to Jul 2",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-06-29",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "S&P 500",
+            "points": [
+              [
+                "2026-05-06",
+                7365.12
+              ],
+              [
+                "2026-05-07",
+                7337.11
+              ],
+              [
+                "2026-05-08",
+                7398.93
+              ],
+              [
+                "2026-05-11",
+                7412.84
+              ],
+              [
+                "2026-05-12",
+                7400.96
+              ],
+              [
+                "2026-05-13",
+                7444.25
+              ],
+              [
+                "2026-05-14",
+                7501.24
+              ],
+              [
+                "2026-05-15",
+                7408.5
+              ],
+              [
+                "2026-05-18",
+                7403.05
+              ],
+              [
+                "2026-05-19",
+                7353.61
+              ],
+              [
+                "2026-05-20",
+                7432.97
+              ],
+              [
+                "2026-05-21",
+                7445.72
+              ],
+              [
+                "2026-05-22",
+                7473.47
+              ],
+              [
+                "2026-05-26",
+                7519.12
+              ],
+              [
+                "2026-05-27",
+                7520.36
+              ],
+              [
+                "2026-05-28",
+                7563.63
+              ],
+              [
+                "2026-05-29",
+                7580.06
+              ],
+              [
+                "2026-06-01",
+                7599.96
+              ],
+              [
+                "2026-06-02",
+                7609.78
+              ],
+              [
+                "2026-06-03",
+                7553.68
+              ],
+              [
+                "2026-06-04",
+                7584.31
+              ],
+              [
+                "2026-06-05",
+                7383.74
+              ],
+              [
+                "2026-06-08",
+                7405.73
+              ],
+              [
+                "2026-06-09",
+                7386.65
+              ],
+              [
+                "2026-06-10",
+                7266.99
+              ],
+              [
+                "2026-06-11",
+                7394.3
+              ],
+              [
+                "2026-06-12",
+                7431.46
+              ],
+              [
+                "2026-06-15",
+                7554.29
+              ],
+              [
+                "2026-06-16",
+                7511.35
+              ],
+              [
+                "2026-06-17",
+                7420.1
+              ],
+              [
+                "2026-06-18",
+                7500.58
+              ],
+              [
+                "2026-06-22",
+                7472.79
+              ],
+              [
+                "2026-06-23",
+                7365.46
+              ],
+              [
+                "2026-06-24",
+                7358.22
+              ],
+              [
+                "2026-06-25",
+                7357.49
+              ],
+              [
+                "2026-06-26",
+                7354.02
+              ],
+              [
+                "2026-06-29",
+                7440.43
+              ],
+              [
+                "2026-06-30",
+                7499.36
+              ],
+              [
+                "2026-07-01",
+                7483.23
+              ],
+              [
+                "2026-07-02",
+                7483.24
+              ]
+            ]
+          }
+        ],
+        "source": "S&P 500 via Yahoo Finance (^GSPC)"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Jun 28",
+      "Jul 5"
+    ],
+    "series": {
+      "tech_policy": [
+        8,
+        5
+      ],
+      "ai_agents": [
+        7,
+        5
+      ],
+      "compute_energy": [
+        2,
+        1
+      ],
+      "geopolitics": [
+        3,
+        2
+      ],
+      "labor_ai": [
+        1,
+        1
+      ],
+      "markets": [
+        1,
+        1
+      ]
+    }
+  },
+  "market_moves": [],
+  "commodities": {
+    "as_of": "week ending July 3",
+    "min_change": 2.0,
+    "headline": "Oil finds a floor; grains and silver firm.",
+    "summary": "After two weeks of steep declines, energy steadied. Crude barely moved as the market found a floor near sixty-nine dollars, with the war premium already drained. The week's action shifted to grains, which firmed as corn rose about three percent, and to silver, up more than two percent as metals stabilized. It was a quiet week for raw materials, the calm between the war's price spike and whatever comes next, and a backdrop that let stocks and crypto do the moving instead.",
+    "items": [
+      {
+        "name": "Corn",
+        "level": "$4.25",
+        "change": "+3.0%"
+      },
+      {
+        "name": "Silver",
+        "level": "$60.64/oz",
+        "change": "+2.4%"
+      },
+      {
+        "name": "Wheat",
+        "level": "$5.91",
+        "change": "+2.1%"
+      },
+      {
+        "name": "Gold",
+        "level": "$4,113",
+        "change": "+0.8%"
+      },
+      {
+        "name": "Soybeans",
+        "level": "$11.32",
+        "change": "+0.5%"
+      },
+      {
+        "name": "Copper",
+        "level": "$6.11/lb",
+        "change": "-0.4%"
+      },
+      {
+        "name": "WTI crude",
+        "level": "$68.69",
+        "change": "-0.8%"
+      },
+      {
+        "name": "Brent crude",
+        "level": "$71.80",
+        "change": "-0.3%"
+      },
+      {
+        "name": "Natural gas",
+        "level": "$3.20",
+        "change": "-1.1%"
+      }
+    ],
+    "chart": {
+      "title": "Corn, front-month continuous",
+      "subtitle": "Daily close, cents a bushel, May 6 to Jul 2",
+      "suffix": "¢",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-06-29",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "Corn, front-month continuous",
+          "points": [
+            [
+              "2026-05-06",
+              452.75
+            ],
+            [
+              "2026-05-07",
+              452.75
+            ],
+            [
+              "2026-05-08",
+              456.25
+            ],
+            [
+              "2026-05-11",
+              460.75
+            ],
+            [
+              "2026-05-12",
+              467.25
+            ],
+            [
+              "2026-05-13",
+              466.5
+            ],
+            [
+              "2026-05-14",
+              451.5
+            ],
+            [
+              "2026-05-15",
+              455.75
+            ],
+            [
+              "2026-05-18",
+              477.0
+            ],
+            [
+              "2026-05-19",
+              475.25
+            ],
+            [
+              "2026-05-20",
+              465.75
+            ],
+            [
+              "2026-05-21",
+              462.25
+            ],
+            [
+              "2026-05-22",
+              463.25
+            ],
+            [
+              "2026-05-26",
+              457.5
+            ],
+            [
+              "2026-05-27",
+              452.5
+            ],
+            [
+              "2026-05-28",
+              455.75
+            ],
+            [
+              "2026-05-29",
+              446.75
+            ],
+            [
+              "2026-06-01",
+              444.0
+            ],
+            [
+              "2026-06-02",
+              440.5
+            ],
+            [
+              "2026-06-03",
+              431.5
+            ],
+            [
+              "2026-06-04",
+              424.5
+            ],
+            [
+              "2026-06-05",
+              417.5
+            ],
+            [
+              "2026-06-08",
+              418.75
+            ],
+            [
+              "2026-06-09",
+              419.5
+            ],
+            [
+              "2026-06-10",
+              419.0
+            ],
+            [
+              "2026-06-11",
+              411.75
+            ],
+            [
+              "2026-06-12",
+              412.75
+            ],
+            [
+              "2026-06-15",
+              415.5
+            ],
+            [
+              "2026-06-16",
+              413.75
+            ],
+            [
+              "2026-06-17",
+              421.0
+            ],
+            [
+              "2026-06-18",
+              417.5
+            ],
+            [
+              "2026-06-22",
+              411.5
+            ],
+            [
+              "2026-06-23",
+              409.75
+            ],
+            [
+              "2026-06-24",
+              407.0
+            ],
+            [
+              "2026-06-25",
+              414.75
+            ],
+            [
+              "2026-06-26",
+              412.75
+            ],
+            [
+              "2026-06-29",
+              402.0
+            ],
+            [
+              "2026-06-30",
+              412.75
+            ],
+            [
+              "2026-07-01",
+              421.0
+            ],
+            [
+              "2026-07-02",
+              425.0
+            ]
+          ]
+        }
+      ],
+      "source": "Corn, front-month continuous via Yahoo Finance (ZC=F)"
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "You do not own what you paid for.",
+    "summary": "A thread about digital ownership ran through the week. Sony said it would pull five hundred and fifty-one purchased films from European PlayStation libraries in September, over an expired license and with no refunds, and confirmed it would end physical discs for new games in 2028. A proposed top-level domain, dot-self, was pitched to ease self-hosting. A purchase increasingly buys a revocable license, not a durable thing.",
+    "links": [
+      {
+        "points": "635",
+        "title": "Sony to remove 551 purchased films from European PlayStation libraries (Cybernews)",
+        "url": "https://cybernews.com/tech/sony-playstation-store-551-movies-removed/"
+      },
+      {
+        "points": "789",
+        "title": "Physical disc production ending in January 2028 for new PlayStation games (PlayStation.Blog)",
+        "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/"
+      },
+      {
+        "points": "676",
+        "title": ".self: a new top-level domain designed to support self-hosting (GIGAZINE)",
+        "url": "https://gigazine.net/gsc_news/en/20260702-self-tld"
+      }
+    ]
+  },
+  "wildcard": {
+    "topic": "Science",
+    "headline": "A cell built from scratch grows and divides.",
+    "summary": "A preprint reports a cell assembled from nonliving parts, carrying a roughly 90,000-base-pair synthetic genome, that grew and divided. It is not self-sustaining and has not been peer reviewed, so read it as a milestone claim rather than a settled result. The direction is what matters: the line between assembled chemistry and a living cell keeps thinning.",
+    "links": [
+      {
+        "title": "For the first time, a cell built from scratch grows and divides (Quanta)",
+        "url": "https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/"
+      }
+    ]
+  },
+  "watch_next": [
+    {
+      "when": "July 7-9",
+      "event": "EU Parliament vote on message scanning",
+      "note": "The parliament decides whether to extend the interim rule that lets platforms scan private messages, a test of encryption across the bloc."
+    },
+    {
+      "when": "July 20",
+      "event": "US Section 301 tariff deadline",
+      "note": "A trade investigation could trigger proposed duties near twelve percent on dozens of countries, the next step in the tariff campaign."
+    },
+    {
+      "when": "By mid-August",
+      "event": "US-Iran memorandum window",
+      "note": "The sixty-day clock on the June 17 memorandum runs down without an implementing deal, keeping the Hormuz risk alive."
+    },
+    {
+      "when": "July 28-29",
+      "event": "Next Federal Reserve meeting",
+      "note": "Markets price a hold, but the dot plot still points to at least one more hike this year."
+    }
+  ],
+  "bsig_watch": [
+    {
+      "trend": "AI datacenter power demand",
+      "why_exponential": "Cloud capital spending keeps compounding, pulling forward years of electricity demand and repricing power and nuclear faster than analysts expected.",
+      "watch": "Power-capacity price spikes, higher capex guidance, and nuclear restarts for data centers.",
+      "expressions": "Constellation, Vistra, and other power and nuclear operators.",
+      "bsig_ref": "AE-1 / AE-2 / AE-3",
+      "status": "active regime",
+      "new": false
+    },
+    {
+      "trend": "Inference costs reverse toward custom silicon",
+      "why_exponential": "After years of collapsing inference prices, the newest frontier models are raising them, pushing companies from general-purpose GPUs toward custom chips.",
+      "watch": "Rising prices for top models, and fast data-center growth at custom-chip makers.",
+      "expressions": "Marvell, Broadcom, and other custom-silicon makers.",
+      "bsig_ref": "AS-B",
+      "status": "active regime",
+      "new": false
+    },
+    {
+      "trend": "Sovereign GPU scramble",
+      "why_exponential": "Governments are now ordering compute at national scale, including Saudi Arabia's 2,200-megawatt HUMAIN project, the European Union's planned gigafactories, and India's 100,000-GPU program. This demand sits on top of existing cloud demand and creates competition for supply.",
+      "watch": "Government announcements of national AI computing projects and the supply conflicts they create.",
+      "expressions": "Nvidia and national power and data-center projects.",
+      "bsig_ref": "AS-C",
+      "status": "event-driven",
+      "new": false
+    },
+    {
+      "trend": "Crypto leverage & dry powder",
+      "why_exponential": "Leverage in crypto futures and stablecoin dry powder swing sharply, and extreme readings often precede reversals.",
+      "watch": "Extreme futures leverage, or an unusually large stablecoin pile.",
+      "expressions": "Bitcoin, Ether, and Coinbase.",
+      "bsig_ref": "1E-1 / 1E-2",
+      "status": "watch (crypto risk-off)",
+      "new": false
+    },
+    {
+      "trend": "Resource-scarcity chains",
+      "why_exponential": "Droughts ripple through several steps before they reach markets, and each step tends to amplify the one before it. A deepening drought across the US southern Plains is the live example: it is threatening the smallest US hard-red-winter-wheat crop since the 1950s, pushing wheat up sharply this week, and the same water stress that hits crops can slow chip fabrication and cut hydroelectric power.",
+      "watch": "Southern Plains drought deep enough to keep lifting grain prices or cut hydroelectric output, and water limits that slow chip factories.",
+      "expressions": "Grain prices, natural gas, and water-stressed chipmakers.",
+      "bsig_ref": "AH-1 / AH-2",
+      "status": "watch",
+      "new": false
+    },
+    {
+      "trend": "Identity gates and device attestation",
+      "why_exponential": "The plumbing of digital identity kept advancing this week: Europe's ID wallets were shown to depend on Google and Apple attestation, Android moved toward mandatory developer verification, and Virginia banned selling precise location data. Trusted-device checks increasingly decide what software you can run.",
+      "watch": "Mandatory developer verification, ID-wallet attestation requirements, and state location-data bans.",
+      "expressions": "Google Play Integrity, Apple device attestation, and EU digital-ID wallets.",
+      "bsig_ref": "",
+      "status": "escalating (digital rights)",
+      "new": true
+    },
+    {
+      "trend": "Robotaxis hit the regulation wall",
+      "why_exponential": "As autonomous fleets scale from surface streets onto freeways, safety incidents draw their first large recalls. Waymo recalled about 3,900 robotaxis this week after thirteen cases of cars driving into freeway construction zones.",
+      "watch": "More NHTSA recalls and freeway-service limits as fleets expand.",
+      "expressions": "Waymo, Tesla robotaxi, and NHTSA.",
+      "bsig_ref": "",
+      "status": "watch (autonomy)",
+      "new": false
+    }
+  ],
+  "structural_regimes": [
+    {
+      "name": "AI sovereignty",
+      "direction": "the state blinks first",
+      "read": "The clearest structural move of the week was a retreat. The US Commerce Department lifted the export controls that had pulled two frontier models offline for eighteen days, choosing not to press the leverage it had established. Control still exists, but the state signaled it would rather license access on conditions than block it, at least when the lab agrees to police itself.",
+      "basket": [
+        {
+          "metric": "Commerce export controls",
+          "value": "lifted on Claude Fable 5 and Mythos 5 after an 18-day freeze",
+          "url": "https://www.cnbc.com/2026/06/30/anthropic-says-trump-admin-has-lifted-export-controls-on-claude-fable-5-and-mythos-5.html"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "The energy-transition cliff",
+      "direction": "credits expire, the build slows",
+      "read": "A hard deadline reshaped US clean energy. To keep the federal production and investment tax credits, wind and solar projects had to begin construction by July 4, and a Treasury rule tightened what beginning construction even means. Projects that missed the date must now be running by the end of 2027 to claim anything, and a rising share of their components must come from outside China. The effect is to pull Western build-out forward and squeeze whatever comes after.",
+      "basket": [
+        {
+          "metric": "Treasury Notice 2025-42",
+          "value": "narrowed the 'begin construction' test for wind and solar",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
+        },
+        {
+          "metric": "Tax-credit cliff",
+          "value": "projects had to begin construction by July 4 to keep the 45Y/48E credits",
+          "url": ""
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Synthetic biology",
+      "direction": "building a cell from parts",
+      "read": "Biology edged toward assembling life from scratch. In a preprint that has not yet been peer reviewed, Kate Adamala's lab at the University of Minnesota reported a cell built from nonliving components, DNA, lipids, and a kit of enzymes, that copied its roughly ninety-thousand-base-pair genome and divided into daughter cells. It is not self-sustaining, since it still depends on an external supply of the machinery of life, and it awaits review, but outside scientists called it a watershed for the synthetic-cell field.",
+      "basket": [
+        {
+          "metric": "Synthetic cell (U Minnesota, preprint ~July 1)",
+          "value": "built from nonliving parts, ~90,000-bp genome, grew and divided; not self-sustaining, not yet peer reviewed",
+          "url": "https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Compute hits the power wall",
+      "direction": "constraint moving to cooling",
+      "read": "As AI racks push past 150 kilowatts, far above the old norm, air cooling hits a ceiling around twenty kilowatts, forcing a shift to liquid cooling; the constraint keeps moving down the stack from chips to power to heat.",
+      "basket": [
+        {
+          "metric": "AI rack power",
+          "value": "now routinely >150 kW vs a ~20 kW air-cooling ceiling",
+          "url": "https://datacenternews.asia/story/beyond-air-rethinking-data-center-cooling-for-the-ai-era"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Global monetary tightening",
+      "direction": "on hold before the next move",
+      "read": "Fed minutes flagged elevated upside inflation risk while markets leaned toward a hold at the late-July meeting, with the year-end path still pointing to at least one more hike.",
+      "basket": [
+        {
+          "metric": "US Fed funds rate",
+          "value": "3.50-3.75%; minutes cite upside inflation risk",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Labor and AI displacement",
+      "direction": "cuts spread across tech",
+      "read": "The layoffs kept coming, with Microsoft cutting roughly 4,800 roles and Nike about 1,400, many in technology.",
+      "basket": [
+        {
+          "metric": "This week's cuts",
+          "value": "Microsoft ~4,800, Nike ~1,400",
+          "url": "https://techcrunch.com/2026/07/06/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Critical-minerals leverage",
+      "direction": "a live pressure point",
+      "read": "China's late-June move to list US rare-earth firms and restrict strategic-mineral exports keeps the supply chain a running source of friction for defense and clean-energy makers.",
+      "basket": [
+        {
+          "metric": "China export controls",
+          "value": "10 US firms listed (June 22), including MP Materials and USA Rare Earth",
+          "url": "https://www.morganlewis.com/pubs/2026/07/recent-china-export-control-actions-signal-active-enforcement-for-rare-earths-and-strategic-minerals"
+        }
+      ],
+      "spotlight": false
+    }
+  ]
+}

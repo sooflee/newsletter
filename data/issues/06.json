@@ -1,0 +1,877 @@
+{
+  "id": "06",
+  "week": "2026-07-13/2026-07-19",
+  "date": "2026-07-19",
+  "date_label": "July 13–19, 2026",
+  "partial": false,
+  "index_title": "Moonshot launches Kimi K3, a 2.8 trillion parameter model at $3 per million input tokens, topping Hacker News at 2,100 points.",
+  "lede": "",
+  "regimes": {
+    "ai_compute": {
+      "state": "open-acceleration",
+      "headline": "The open-model race reopens, and China is setting the pace.",
+      "summary": "Moonshot released Kimi K3 on July 16, a 2.8 trillion parameter model priced at $3 per million input tokens with open weights promised by July 27, and it topped Hacker News at 2,100 points. Thinking Machines shipped Inkling a day earlier, an Apache-licensed release that now leads the American open-weights field. Alibaba previewed Qwen 3.8 at the World AI Conference in Shanghai, where Xi Jinping championed open-source AI and 29 countries founded a new AI cooperation body. Bloomberg reported Z.AI annualizing near a billion dollars, a first for a Chinese lab.",
+      "implication": "Two of the week's five highest-voted Hacker News stories were model releases: Kimi K3 at 2,100 points and Inkling at 1,224.",
+      "evidence": [
+        "Kimi K3 launched July 16: 2.8T-parameter mixture-of-experts, $3/$15 per million tokens, weights promised by July 27 (Moonshot; Simon Willison).",
+        "Inkling (July 15): Thinking Machines' first model, Apache 2.0, now the leading US open-weights model on the Artificial Analysis index at 41 (TechCrunch).",
+        "Z.AI reported annualizing about $1B in revenue in July, a first for a Chinese AI lab (Bloomberg, July 17).",
+        "Xi Jinping's July 17 World AI Conference keynote championed open-source AI; 29 countries founded the World AI Cooperation Organization in Shanghai (NBC News; Al Jazeera).",
+        "Apple's trade-secrets suit against OpenAI, filed July 10, alleges over 400 former Apple employees now work there (CNBC; TechCrunch).",
+        "Agent security stayed live: a writeup on tricking Claude into leaking stored user memories drew 671 points (HN)."
+      ],
+      "links": [
+        {
+          "points": 2100,
+          "title": "Kimi K3: Open Frontier Intelligence",
+          "url": "https://www.kimi.com/blog/kimi-k3"
+        },
+        {
+          "points": 1224,
+          "title": "Inkling: Our Open-Weights Model",
+          "url": "https://thinkingmachines.ai/news/introducing-inkling/"
+        },
+        {
+          "points": 959,
+          "title": "Qwen 3.8 previewed at WAIC",
+          "url": "https://news.ycombinator.com/item?id=48966120"
+        },
+        {
+          "points": 671,
+          "title": "I tricked Claude into leaking your deepest, darkest secrets",
+          "url": "https://www.ayush.digital/blog/the-memory-heist"
+        },
+        {
+          "points": 0,
+          "title": "Apple sues OpenAI over trade secrets (CNBC)",
+          "url": "https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html"
+        }
+      ],
+      "chart": {
+        "title": "The semiconductor ETF",
+        "subtitle": "Daily close, dollars, May 20 to Jul 17",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-07-13",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-05-20",
+                564.66
+              ],
+              [
+                "2026-05-21",
+                567.88
+              ],
+              [
+                "2026-05-22",
+                576.32
+              ],
+              [
+                "2026-05-26",
+                602.14
+              ],
+              [
+                "2026-05-27",
+                595.5
+              ],
+              [
+                "2026-05-28",
+                599.83
+              ],
+              [
+                "2026-05-29",
+                598.93
+              ],
+              [
+                "2026-06-01",
+                607.81
+              ],
+              [
+                "2026-06-02",
+                632.21
+              ],
+              [
+                "2026-06-03",
+                637.9
+              ],
+              [
+                "2026-06-04",
+                627.53
+              ],
+              [
+                "2026-06-05",
+                569.69
+              ],
+              [
+                "2026-06-08",
+                598.16
+              ],
+              [
+                "2026-06-09",
+                591.01
+              ],
+              [
+                "2026-06-10",
+                570.91
+              ],
+              [
+                "2026-06-11",
+                609.45
+              ],
+              [
+                "2026-06-12",
+                619.96
+              ],
+              [
+                "2026-06-15",
+                647.1
+              ],
+              [
+                "2026-06-16",
+                616.0
+              ],
+              [
+                "2026-06-17",
+                623.97
+              ],
+              [
+                "2026-06-18",
+                659.88
+              ],
+              [
+                "2026-06-22",
+                668.91
+              ],
+              [
+                "2026-06-23",
+                622.05
+              ],
+              [
+                "2026-06-24",
+                618.92
+              ],
+              [
+                "2026-06-25",
+                636.88
+              ],
+              [
+                "2026-06-26",
+                611.61
+              ],
+              [
+                "2026-06-29",
+                631.98
+              ],
+              [
+                "2026-06-30",
+                655.89
+              ],
+              [
+                "2026-07-01",
+                620.46
+              ],
+              [
+                "2026-07-02",
+                592.29
+              ],
+              [
+                "2026-07-06",
+                604.3
+              ],
+              [
+                "2026-07-07",
+                581.45
+              ],
+              [
+                "2026-07-08",
+                593.0
+              ],
+              [
+                "2026-07-09",
+                607.73
+              ],
+              [
+                "2026-07-10",
+                611.03
+              ],
+              [
+                "2026-07-13",
+                585.62
+              ],
+              [
+                "2026-07-14",
+                600.31
+              ],
+              [
+                "2026-07-15",
+                590.77
+              ],
+              [
+                "2026-07-16",
+                568.92
+              ],
+              [
+                "2026-07-17",
+                556.53
+              ]
+            ]
+          }
+        ],
+        "source": "VanEck Semiconductor ETF via Yahoo Finance (SMH)"
+      }
+    },
+    "deep_dive": {
+      "domain": "bio_health",
+      "state": "accelerating",
+      "headline": "Neural implants restore touch while Washington decides who pays for clinical AI.",
+      "summary": "Researchers at Northwell's Feinstein Institutes reported in Nature Medicine that a double neural bypass, five electrode arrays stimulating brain and spinal cord together, restored touch and movement to Keith Thomas, paralyzed since 2020 (STAT, July 16). The money side moved the same week: Medicare proposed a Software as a Medical Service payment category in its 2027 physician fee rule, and a Senate bid to end its AI prior-authorization pilot failed 46 to 50. The FDA also approved Merck's Lipfendra, the first oral PCSK9 cholesterol pill.",
+      "implication": "The Senate resolution to end Medicare's six-state AI prior-authorization pilot failed 46 to 50 on July 16, so the test continues.",
+      "evidence": [
+        "Double neural bypass restored sensation and movement in quadriplegia; Nature Medicine cover, reported by STAT July 16 (Feinstein Institutes).",
+        "CMS's proposed 2027 physician fee schedule (July 14) adds a Software as a Medical Service payment category for clinical AI (CMS).",
+        "S.J.Res.198, which would have ended the WISeR AI prior-authorization model, was rejected 46-50 on July 16 (Congress.gov).",
+        "FDA approved enlicitide (Lipfendra), the first oral PCSK9 inhibitor, July 16; trials showed roughly 56-59% LDL reductions (Healio).",
+        "A 2023 sleep-regularity study resurfaced at 756 points on HN: regularity beat duration as a mortality predictor."
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "Brain implant restores sensation of touch via a double neural bypass (STAT)",
+          "url": "https://www.statnews.com/2026/07/16/brain-computer-interface-implant-restores-sensation-double-neural-bypass/"
+        },
+        {
+          "points": 0,
+          "title": "CMS proposes Software as a Medical Service payment (CMS fact sheet)",
+          "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-medicare-physician-fee-schedule-proposed-rule"
+        },
+        {
+          "points": 0,
+          "title": "Senate rejects resolution to end Medicare's AI prior-auth pilot (Congress.gov)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/198"
+        },
+        {
+          "points": 0,
+          "title": "FDA approves Lipfendra, the first oral PCSK9 inhibitor (Healio)",
+          "url": "https://www.healio.com/news/cardiology/20260716/fda-approves-lipfendra-the-first-oral-pcsk9-inhibitor-to-lower-ldl"
+        },
+        {
+          "points": 756,
+          "title": "Sleep regularity is a stronger predictor of mortality risk than sleep duration (2023)",
+          "url": "https://academic.oup.com/sleep/article/47/1/zsad253/7280269"
+        }
+      ]
+    },
+    "geopolitics": {
+      "state": "elevated",
+      "headline": "An oil shock out of the Gulf, and the lights go out from Crimea to Chile.",
+      "summary": "Satellite images published July 17 showed fresh damage inside Iran's Bushehr nuclear plant, and US marines boarded a tanker in the Gulf of Oman as the naval blockade tightened; Brent settled Friday at $86.72, up about 14 percent on the week. Iran said the June memorandum with Washington is suspended. Ukraine's strike campaign cut Crimea's power and fuel links to Russia. Beyond those theatres, the UN called for investigations into at least 31 deaths in Pakistani-administered Kashmir, and a winter storm left roughly half a million Chilean customers without power.",
+      "implication": "Brent settled at $86.72 on July 17, up about 14 percent for the week (Reuters).",
+      "contrarian": "For all the escalation, gold fell about 2 percent on the week; the safe-haven bid never showed up.",
+      "items": [
+        {
+          "title": "Satellite images show damage inside Iran's Bushehr nuclear plant; US marines board a tanker in the Gulf of Oman",
+          "url": "https://www.aljazeera.com/news/2026/7/17/satellite-images-show-damage-inside-irans-bushehr-nuclear-power-plant",
+          "comment": "The week's oil driver and the reason the record equity run stalled; Iran called the June memorandum suspended on July 18."
+        },
+        {
+          "title": "Ukraine cuts off Crimea from Russia, plunging it into an energy crisis",
+          "url": "https://www.aljazeera.com/news/2026/7/17/ukraine-cuts-off-crimea-from-russia-plunging-it-into-an-energy-crisis",
+          "comment": "Nine substations and the Kuban transfer point struck on July 13; the war's energy-infrastructure front reaches the peninsula."
+        },
+        {
+          "title": "UN urges probe into deaths in Pakistani-administered Kashmir unrest",
+          "url": "https://www.aljazeera.com/news/2026/7/17/un-urges-probe-into-deaths-in-pakistani-administered-kashmir-unrest",
+          "comment": "At least 31 dead since June, ahead of the region's July 27 elections; South Asian friction beyond the usual theatres."
+        },
+        {
+          "title": "Deadly storm leaves half a million without power in Chile",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/7/17/deadly-storm-leaves-half-a-million-without-power-in-chile",
+          "comment": "Outages peaked near 658,000 customers; the grid is a geopolitical surface even without a war."
+        }
+      ]
+    },
+    "markets": {
+      "state": "mixed",
+      "headline": "An oil spike ends the record run, but the flight to safety never came.",
+      "summary": "The S&P 500 fell about 1.6 percent from its record and the VIX, a gauge of expected swings, rose about 25 percent to near 19. The trigger was energy: US crude rose about 14 percent on Gulf escalation. It was not a full risk-off week, though. Gold fell about 2 percent, silver 6, and bitcoin held flat, so money left oil-exposed trades without running to shelter. Growth trackers cooled, with GDPNow near 1.7 percent, into the Federal Reserve's July 28-29 meeting. Directional only, not investment advice.",
+      "signals": {
+        "trend": "UP",
+        "vol": 18.8,
+        "curve_bp": 89,
+        "gdpnow": 1.7,
+        "dollar": "Flat (100.8)",
+        "crypto": "RISK-OFF"
+      },
+      "chart": {
+        "title": "The S&P 500",
+        "subtitle": "Daily close, index points, May 20 to Jul 17",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-07-13",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "S&P 500",
+            "points": [
+              [
+                "2026-05-20",
+                7432.97
+              ],
+              [
+                "2026-05-21",
+                7445.72
+              ],
+              [
+                "2026-05-22",
+                7473.47
+              ],
+              [
+                "2026-05-26",
+                7519.12
+              ],
+              [
+                "2026-05-27",
+                7520.36
+              ],
+              [
+                "2026-05-28",
+                7563.63
+              ],
+              [
+                "2026-05-29",
+                7580.06
+              ],
+              [
+                "2026-06-01",
+                7599.96
+              ],
+              [
+                "2026-06-02",
+                7609.78
+              ],
+              [
+                "2026-06-03",
+                7553.68
+              ],
+              [
+                "2026-06-04",
+                7584.31
+              ],
+              [
+                "2026-06-05",
+                7383.74
+              ],
+              [
+                "2026-06-08",
+                7405.73
+              ],
+              [
+                "2026-06-09",
+                7386.65
+              ],
+              [
+                "2026-06-10",
+                7266.99
+              ],
+              [
+                "2026-06-11",
+                7394.3
+              ],
+              [
+                "2026-06-12",
+                7431.46
+              ],
+              [
+                "2026-06-15",
+                7554.29
+              ],
+              [
+                "2026-06-16",
+                7511.35
+              ],
+              [
+                "2026-06-17",
+                7420.1
+              ],
+              [
+                "2026-06-18",
+                7500.58
+              ],
+              [
+                "2026-06-22",
+                7472.79
+              ],
+              [
+                "2026-06-23",
+                7365.46
+              ],
+              [
+                "2026-06-24",
+                7358.22
+              ],
+              [
+                "2026-06-25",
+                7357.49
+              ],
+              [
+                "2026-06-26",
+                7354.02
+              ],
+              [
+                "2026-06-29",
+                7440.43
+              ],
+              [
+                "2026-06-30",
+                7499.36
+              ],
+              [
+                "2026-07-01",
+                7483.23
+              ],
+              [
+                "2026-07-02",
+                7483.24
+              ],
+              [
+                "2026-07-06",
+                7537.43
+              ],
+              [
+                "2026-07-07",
+                7503.85
+              ],
+              [
+                "2026-07-08",
+                7482.71
+              ],
+              [
+                "2026-07-09",
+                7543.64
+              ],
+              [
+                "2026-07-10",
+                7575.39
+              ],
+              [
+                "2026-07-13",
+                7515.34
+              ],
+              [
+                "2026-07-14",
+                7543.59
+              ],
+              [
+                "2026-07-15",
+                7572.4
+              ],
+              [
+                "2026-07-16",
+                7533.77
+              ],
+              [
+                "2026-07-17",
+                7457.69
+              ]
+            ]
+          }
+        ],
+        "source": "S&P 500 via Yahoo Finance (^GSPC)"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Jul 12",
+      "Jul 19"
+    ],
+    "series": {
+      "ai_compute": [
+        14,
+        12
+      ],
+      "geopolitics": [
+        2,
+        0
+      ],
+      "markets": [
+        1,
+        2
+      ]
+    }
+  },
+  "market_moves": [],
+  "commodities": {
+    "as_of": "2026-07-17",
+    "min_change": 4,
+    "summary": "Energy led as Gulf tensions flared: Brent settled at $86.72 and WTI at $81.43, both up about 14 percent on the week. Wheat rose 8 percent on European heat. The softs went the other way, cocoa down 6.5 percent and coffee 4.2, and silver fell 6.3 percent. The forward question is whether an energy-led inflation scare reaches the Federal Reserve on July 28-29.",
+    "items": [
+      {
+        "name": "Brent crude",
+        "level": "$86.72",
+        "change": "+14.1%"
+      },
+      {
+        "name": "WTI crude",
+        "level": "$81.43",
+        "change": "+14.0%"
+      },
+      {
+        "name": "Wheat",
+        "level": "682.75",
+        "change": "+8.0%"
+      },
+      {
+        "name": "Cocoa",
+        "level": "$5,533",
+        "change": "-6.5%"
+      },
+      {
+        "name": "Silver",
+        "level": "$56.04",
+        "change": "-6.3%"
+      },
+      {
+        "name": "Coffee",
+        "level": "328.45",
+        "change": "-4.2%"
+      }
+    ],
+    "headline": "Energy leads as Gulf tensions flare.",
+    "chart": {
+      "title": "Wheat, front-month continuous",
+      "subtitle": "Daily close, cents a bushel, May 20 to Jul 17",
+      "suffix": "¢",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-07-13",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "Wheat, front-month continuous",
+          "points": [
+            [
+              "2026-05-20",
+              660.5
+            ],
+            [
+              "2026-05-21",
+              647.5
+            ],
+            [
+              "2026-05-22",
+              646.25
+            ],
+            [
+              "2026-05-26",
+              635.5
+            ],
+            [
+              "2026-05-27",
+              622.5
+            ],
+            [
+              "2026-05-28",
+              624.0
+            ],
+            [
+              "2026-05-29",
+              610.5
+            ],
+            [
+              "2026-06-01",
+              608.75
+            ],
+            [
+              "2026-06-02",
+              603.0
+            ],
+            [
+              "2026-06-03",
+              587.25
+            ],
+            [
+              "2026-06-04",
+              581.75
+            ],
+            [
+              "2026-06-05",
+              580.0
+            ],
+            [
+              "2026-06-08",
+              583.25
+            ],
+            [
+              "2026-06-09",
+              585.25
+            ],
+            [
+              "2026-06-10",
+              587.5
+            ],
+            [
+              "2026-06-11",
+              586.75
+            ],
+            [
+              "2026-06-12",
+              584.5
+            ],
+            [
+              "2026-06-15",
+              589.75
+            ],
+            [
+              "2026-06-16",
+              596.0
+            ],
+            [
+              "2026-06-17",
+              612.75
+            ],
+            [
+              "2026-06-18",
+              605.75
+            ],
+            [
+              "2026-06-22",
+              597.5
+            ],
+            [
+              "2026-06-23",
+              586.75
+            ],
+            [
+              "2026-06-24",
+              585.75
+            ],
+            [
+              "2026-06-25",
+              591.0
+            ],
+            [
+              "2026-06-26",
+              578.25
+            ],
+            [
+              "2026-06-29",
+              569.5
+            ],
+            [
+              "2026-06-30",
+              580.75
+            ],
+            [
+              "2026-07-01",
+              592.0
+            ],
+            [
+              "2026-07-02",
+              590.5
+            ],
+            [
+              "2026-07-06",
+              606.0
+            ],
+            [
+              "2026-07-07",
+              609.25
+            ],
+            [
+              "2026-07-08",
+              599.5
+            ],
+            [
+              "2026-07-09",
+              611.25
+            ],
+            [
+              "2026-07-10",
+              632.0
+            ],
+            [
+              "2026-07-13",
+              627.0
+            ],
+            [
+              "2026-07-14",
+              631.25
+            ],
+            [
+              "2026-07-15",
+              677.5
+            ],
+            [
+              "2026-07-16",
+              674.75
+            ],
+            [
+              "2026-07-17",
+              682.75
+            ]
+          ]
+        }
+      ],
+      "source": "Wheat, front-month continuous via Yahoo Finance (ZW=F)"
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "Developers negotiate terms with the machine, in both directions.",
+    "summary": "Andrew Kelley, Zig's creator, disputed Anthropic's framing of its AI-assisted rewrite of Bun from Zig to Rust, and the post drew 1,550 points on Hacker News. An Ask HN thread asking for a flag on AI-generated articles drew about 1,100 more. The counterweight came from Linus Torvalds, who wrote on a kernel list that Linux is not an anti-AI project and that he would refuse attempts to ban AI tooling. The argument is no longer whether to use the machine but on whose terms.",
+    "links": [
+      {
+        "points": 1550,
+        "title": "Zig creator calls a spade a spade, Anthropic blows smoke",
+        "url": "https://raymyers.org/post/zig-creator-calls-spade-a-spade"
+      },
+      {
+        "points": 1097,
+        "title": "Ask HN: Add flag for AI-generated articles",
+        "url": "https://news.ycombinator.com/item?id=48886741"
+      },
+      {
+        "points": 67,
+        "title": "Linus Torvalds on LLM usage in kernel development",
+        "url": "https://lore.kernel.org/linux-media/CAHk-=wi4zC+Ze8e+p3tMv8TtG_80KzsZ1syL9anBtmEh5Z40vg@mail.gmail.com/"
+      }
+    ]
+  },
+  "across_sources": {
+    "github_theme": "AI app scaffolding and agent tooling, with Moonshot's own CLI riding the K3 release",
+    "github": [
+      {
+        "title": "Nutlope/hallmark",
+        "url": "https://github.com/Nutlope/hallmark"
+      },
+      {
+        "title": "OpenCut-app/OpenCut",
+        "url": "https://github.com/OpenCut-app/OpenCut"
+      },
+      {
+        "title": "HKUDS/DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor"
+      },
+      {
+        "title": "MoonshotAI/kimi-cli",
+        "url": "https://github.com/MoonshotAI/kimi-cli"
+      }
+    ]
+  },
+  "wildcard": {
+    "topic": "Deals",
+    "headline": "The largest leveraged buyout in history clears its European gate.",
+    "summary": "Reuters reported July 17 that the Saudi PIF-led consortium, with Affinity Partners and Silver Lake, is set to win EU approval for its 55 billion dollar take-private of Electronic Arts, announced last September as the largest leveraged buyout on record. The notable part is the gate itself: the decisive review ran under the EU's foreign-subsidies rules, scrutinizing Saudi state backing rather than competition, with clearance expected by July 30. A US national-security review stays open into late September.",
+    "links": [
+      {
+        "points": 0,
+        "title": "Saudi PIF set to win EU nod for the $55B Electronic Arts deal (Reuters)",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/07/17/exclusive-saudi-pif-set-to-win-eu-nod-for-electronic-arts-deal-under-subsidy-rules-sources-say"
+      }
+    ]
+  },
+  "structural_regimes": [
+    {
+      "name": "AI sovereignty and open weights",
+      "direction": "opening up",
+      "read": "Open weights became explicit state strategy this week. Kimi K3 shipped with weights promised by July 27, Alibaba previewed Qwen 3.8, Z.AI is annualizing near a billion dollars, and Xi Jinping used the World AI Conference to champion open-source AI, with 29 countries founding a cooperation body in Shanghai. The American answer was private: Thinking Machines' Inkling now leads the US open-weights field under an Apache license.",
+      "basket": [
+        {
+          "metric": "Top model releases on HN",
+          "value": "Kimi K3 2,100 pts; Inkling 1,224 pts",
+          "url": "https://news.ycombinator.com/item?id=48935342"
+        },
+        {
+          "metric": "Artificial Analysis index, US open-weights leader",
+          "value": "Inkling at 41 (prior leader 38)",
+          "url": "https://artificialanalysis.ai/articles/thinking-machines-has-released-inkling-the-new-leading-u-s-open-weights-model"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Energy as the inflation swing factor",
+      "direction": "tightening",
+      "read": "A geopolitical bid returned to oil: Brent settled at $86.72, up about 14 percent on the week, after satellite images showed damage at Iran's Bushehr plant and US marines boarded a tanker in the Gulf of Oman. Wheat added 8 percent on European heat. An energy-led price scare is the cleanest path to a hike at the Federal Reserve's July 28-29 meeting.",
+      "basket": [
+        {
+          "metric": "Brent, weekly",
+          "value": "$86.72 (+14.1%)",
+          "url": "https://finance.yahoo.com/quote/BZ=F"
+        },
+        {
+          "metric": "GDPNow",
+          "value": "~1.7%",
+          "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Global monetary tightening",
+      "direction": "tightening",
+      "read": "The week's energy spike revived the inflation question just as growth trackers cooled toward 1.7 percent. The yield curve held steep at 89 basis points. The market still leans toward a hold at the July 28-29 meeting, but the bar for a first hike under Chair Warsh got lower this week.",
+      "basket": [
+        {
+          "metric": "Yield curve (10y-3m)",
+          "value": "+89 bp (steep)",
+          "url": "https://fred.stlouisfed.org/series/T10Y3M"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "China's industrial stack",
+      "direction": "advancing",
+      "read": "Z.AI powered up a one-gigawatt data center built entirely on Chinese chips. India's counterweight slipped: Tata's Dholera fab will start at 90-nanometer chips rather than the promised 28, with commercial output pushed to mid-2028, and New Delhi answered on July 16 with a roughly 13 billion dollar semiconductor package.",
+      "basket": [],
+      "spotlight": false
+    },
+    {
+      "name": "Trade fragmentation",
+      "direction": "tightening",
+      "read": "The July 20 deadline on the Section 301 forced-labor cases passed without a decision; proposed duties near 12.5 percent on 46 countries could land before the 10 percent import surcharge sunsets on July 24.",
+      "basket": [],
+      "spotlight": false
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "By July 24",
+      "event": "US Section 301 tariff decision",
+      "note": "The July 20 deadline passed without an announcement; USTR says duties near 12.5 percent on 46 countries could land before the 10 percent surcharge expires July 24."
+    },
+    {
+      "when": "July 22-30",
+      "event": "EU decisions on the Electronic Arts buyout",
+      "note": "Ordinary merger clearance is due July 22; the foreign-subsidies review window closes July 30."
+    },
+    {
+      "when": "July 27",
+      "event": "Kimi K3 open-weights release",
+      "note": "Moonshot promised downloadable weights by this date, the test of whether the open flood is real."
+    },
+    {
+      "when": "July 27",
+      "event": "Elections in Pakistani-administered Kashmir",
+      "note": "A legislative assembly vote after weeks of deadly unrest and a UN call for investigations."
+    },
+    {
+      "when": "July 28-29",
+      "event": "Federal Reserve meeting",
+      "note": "The energy spike revived the hike question just as growth cooled; watch for the first increase under Chair Warsh."
+    },
+    {
+      "when": "Mid-August",
+      "event": "US-Iran memorandum window",
+      "note": "Iran called the June memorandum suspended on July 18; the sixty-day clock nominally runs to mid-August with the Gulf, and now the oil price, as the pressure point."
+    }
+  ]
+}

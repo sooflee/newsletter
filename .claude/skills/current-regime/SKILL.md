@@ -1,6 +1,6 @@
 ---
 name: current-regime
-description: Build the weekly issue of "The Current Regime" — read the week's top Hacker News posts, name the regimes, verify every claim against primary reporting, refresh markets/commodities data, write the issue into regime_state.json (email, site and plain text all render from it), rebuild the public archive, and preview it.
+description: Build the weekly issue of "The Current Regime" — read the week's top Hacker News posts, name the regimes, verify every claim against primary reporting, refresh markets/commodities data, write the issue into data/issues/NN.json (email, site and plain text all render from it), rebuild the public archive, and preview it.
 ---
 
 # The Current Regime — how an issue is built
@@ -10,15 +10,15 @@ A weekly newsletter that reads what the world is paying attention to and names t
 developers and professionals. Design reference: bwang.io/elekid (serif, forest
 green `#1a7f4b`). Repo: github.com/sooflee/newsletter. Archive: www.bwang.io/newsletter.
 
-**Everything is data-driven.** You author one issue object in `regime_state.json`;
+**Everything is data-driven.** You author one issue object in `data/issues/NN.json`;
 `send_regime_email.py` (HTML + plain text) and `build_site.py` (the archive) both
 render from it. They must stay 1:1. Never hand-edit the rendered output.
 
 **Start here if you are building an issue:** `PLAYBOOK.md` in this folder is the step-by-step
 runbook (commands, decision checklist, wrong/right sentence table from past audits, failure modes).
 `research-brief.md` and `audit-brief.md` are the prompt templates for the lane and audit agents.
-`python3 validate_issue.py` lints the house rules below and must pass with zero errors before the build;
-`python3 apply_fixes.py fixes.json` applies audit corrections as exact-match replacements that fail loudly.
+`make validate` lints the house rules below and must pass with zero errors before the build;
+`PYTHONPATH=src python3 -m current_regime.apply_fixes fixes.json` applies audit corrections as exact-match replacements that fail loudly.
 
 ## The shape of an issue (two sections)
 
@@ -68,7 +68,7 @@ budget in House style.
 
 ## Build pipeline
 
-1. **Pull sources.** `python3 sources.py` → HN (Algolia, by points), GitHub
+1. **Pull sources.** `make fetch` → HN (Algolia, by points), GitHub
    trending, arXiv, **GDELT** (world-news events; auto-retries once on a 429),
    **world reporting** (nine feeds: Al Jazeera, BBC World, DW, France24, AllAfrica,
    El País English, MercoPress, The Hindu, Semafor), **big regional stories**
@@ -116,7 +116,7 @@ budget in House style.
    in the ledger which blind spot the week forced you into.
    **Then run the big-story sweep** (section below) so no week-defining story is left to
    whichever lane happened to look for it.
-   **Then run `python3 coverage.py` and act on it the same way.** It reads every
+   **Then run `make coverage` and act on it the same way.** It reads every
    past issue and prints a COVERAGE DEBT block: WARN lines for any region or topic
    that has not appeared in the last three issues, an "every issue" list (the
    sameness signal), and a ranked wildcard shortlist for the next issue. A region
@@ -127,7 +127,7 @@ budget in House style.
    weeks running, lead with money, labor, security, users or policy this week); the
    geopolitics lead may not be Iran or Ukraine three weeks running; the
    undercurrent must be non-AI at least every other week.
-2. **Regime momentum.** `python3 momentum.py <monday> <sunday>` classifies the week's Algolia
+2. **Regime momentum.** `make momentum MON=<monday> SUN=<sunday>` classifies the week's Algolia
    top 100 with `classify.py`'s keyword rules (ai_compute = tech_policy + ai_agents +
    compute_energy) and prints the `momentum` block; prev is the last issue's stored current
    value, never a recompute. Only chart regimes you actually cover this issue.
@@ -155,10 +155,10 @@ budget in House style.
      bio & health; 12 is the first labor & demographics; `sources.deep_dive_domain(N)`
      is the source of truth). Widened from six on 2026-08-18 after the coverage
      review found the non-tech act cycling through the same few beats. Source it
-     from that domain's feeds (`python3 sources.py deepdive <issue#>`), **not** HN.
+     from that domain's feeds (`make deepdive N=<issue#>`), **not** HN.
      Its domain rotates, so it is deliberately **not** part of the momentum or the
      week-over-week diff. Use states `accelerating / steady / stalling`.
-5. **Verify before publishing.** Run `python3 validate_issue.py` (and `--quotes` for the list of
+5. **Verify before publishing.** Run `make validate` (and `PYTHONPATH=src python3 -m current_regime.validate_issue --quotes` for the list of
    quoted phrases the auditors must check). Web-search every factual claim against primary
    reporting; cite outlets. Soften or drop anything unverified. Then run the **audit**: four
    adversarial verifier agents, one per lane group (AI; geopolitics and trade; markets and
@@ -166,9 +166,9 @@ budget in House style.
    old/new text (template: `audit-brief.md`); apply fixes with `apply_fixes.py`, which fails loudly. Run the big-story
    sweep again before the audit. Budget searches: the session cap is about 200, so keep lane
    researchers near 18 each. Run the `human-voice` and `humanize` passes over all reader text.
-6. **Update state + ledger.** Append the issue object to `regime_state.json -> issues`;
-   append a human-readable entry to `the-current-regime.md`.
-7. **Build + check.** `python3 build_site.py` (link lint and `lint_media` run inside); confirm
+6. **Update state + ledger.** Write the issue object to `data/issues/NN.json` (or `state.write_issue`);
+   append the ledger to `ledger/NN.md` and its row to `ledger/index.md`.
+7. **Build + check.** `make build` (link lint and `lint_media` run inside); confirm
    email and site stay 1:1 for text; check the length budget; screenshot the page at desktop
    width and inside a 375px iframe and look at it before sending.
 8. **Deliver.** `send_regime_email.py` (Gmail SMTP, password from `GMAIL_APP_PASSWORD`).
@@ -293,7 +293,7 @@ page fetches alone.
 The site marks the first appearance of a term in each section with a dotted underline and a note
 that opens on hover, keyboard focus or tap. The email shows the text without notes.
 
-- **Shared glossary** (`glossary`, top level of `regime_state.json`): plain-language definitions
+- **Shared glossary** (`data/glossary.json`): plain-language definitions
   that stay true every week (basis points, high-yield spread, front month, Polymarket prices, El
   Niño, Lean). It applies to every archive page, so add a term once and it works everywhere.
 - **Issue notes** (`annotations` on the issue): who a person is, where a place is, what a bill
@@ -320,8 +320,8 @@ a missing credit, licence, alt, caption, dimensions or file.
   federal agencies), CC0, CC BY or CC BY-SA. For the owner's private archive, editorial-use
   news photos are allowed with a credit and source link; mark the licence `Editorial use
   only` and never hotlink. Do not use them for public or commercial redistribution. Fetch
-  with `python3 media.py commons "File:Name.jpg" docs/img/<issue>/<section>.jpg` (Wikimedia
-  Commons, licence and author read from the file page) or `python3 media.py worldview
+  with `PYTHONPATH=src python3 -m current_regime.media commons "File:Name.jpg" docs/img/<issue>/<section>.jpg` (Wikimedia
+  Commons, licence and author read from the file page) or `PYTHONPATH=src python3 -m current_regime.media worldview
   <date> <S,W,N,E> docs/img/<issue>/<section>.jpg` (a NASA satellite image of that day,
   public domain). Both resize to 1280px and print the JSON block.
 - **Look at every image before writing its `alt` and `caption`.** The caption states
@@ -370,7 +370,7 @@ go in "Where the week's attention went" (`market_moves`). If a regime has no liq
 market (AI governance today), say so — the absence is the finding. From issue 02 on,
 compute each basket's week-over-week move from the prior issue's stored values.
 
-## The weekly regimes (state spaces in regime_state.json)
+## The weekly regimes (state spaces in `data/regime_defs.json`)
 
 The four core lanes (issue 06+):
 - **AI & compute** (`ai_compute`) — open-acceleration / consolidation / state-capture
@@ -387,7 +387,7 @@ continuation, not a new lane. Archived defs kept for issues 01–05:
 - **Compute & energy** (`compute_energy`), **Labor & AI displacement** (`labor_ai`)
   — structural radar inputs.
 
-## Issue object schema (regime_state.json -> issues[])
+## Issue object schema (`data/issues/NN.json`)
 
 ```
 id, week, date, date_label, partial, layout   # layout: "two_section" from issue 24 on
@@ -436,11 +436,11 @@ Global: `regime_defs` (state spaces) and `bsig_watch` (the watchlist).
 - `media.py` — site images and chart series: Wikimedia Commons and NASA Worldview photos with
   licence metadata, Polymarket UTC daily closes (match must hit exactly one market), yfinance
   closes via the ekans venv.
-- `regime_state.json` — regime defs, every issue object, the watchlist.
+- `data/` — regime definitions, glossary, watchlist, daily counts and one JSON file per issue.
 - `regime_engine.py` — week-over-week diff, momentum/trajectory, rendered blocks.
 - `send_regime_email.py` — renders + sends the HTML + plain-text issue (list-aware).
 - `build_site.py` — renders the blog-style archive into `docs/`.
-- `the-current-regime.md` — running ledger of every issue.
+- `ledger/` — one human-readable ledger file per issue, with `index.md` as the table of contents.
 - Delivery/sign-ups: `subscribers.txt` (local), `sync_subscribers.py` (Google
   Sheet), `signups.py` (email), `add_subscriber.py` (manual), `run_weekly.sh` +
   the launchd plist (weekly local job: generate, build, push, preview to owner).

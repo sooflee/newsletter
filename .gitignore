@@ -14,3 +14,12 @@ venv/
 .DS_Store
 # logs
 weekly.log
+# generated compatibility aggregate (source of truth is data/)
+regime_state.json
+# build/test caches
+.build/
+site/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+# generated docs are still committed for GitHub Pages; see ARCHITECTURE.md

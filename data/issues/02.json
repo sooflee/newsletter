@@ -1,0 +1,1005 @@
+{
+  "id": "02",
+  "week": "2026-06-15/2026-06-21",
+  "date": "2026-06-21",
+  "partial": false,
+  "date_label": "June 15–21, 2026",
+  "index_title": "SpaceX completes the largest initial public offering on record, raising about $75 billion at a $1.77 trillion valuation.",
+  "regimes": {
+    "tech_policy": {
+      "state": "consolidation",
+      "headline": "A consolidation wave: a record IPO and chipmakers pairing off.",
+      "summary": "Even as builders fled toward local models, the week's capital flowed the other way, toward scale and concentration. SpaceX completed the largest initial public offering on record, raising about 75 billion dollars at a 1.77 trillion dollar valuation and rising 19 percent in its first week. Chipmakers paired off to challenge Nvidia, with Qualcomm in talks to buy the AI-chip startup Tenstorrent for up to 10 billion dollars and TSMC and Amkor signing a ten-year US packaging pact. With last week's SpaceX-Cursor and Hyundai-Boston Dynamics deals, the market is rewarding consolidation.",
+      "implication": "SpaceX's IPO raised roughly 75 billion dollars at a 1.77 trillion dollar valuation, the largest on record, and chipmakers announced at least two multibillion-dollar tie-ups in the same week.",
+      "evidence": [
+        "SpaceX IPO: ~$75B raised, ~$1.77T valuation, +19% first week (ticker SPCX)",
+        "Qualcomm in talks to buy Tenstorrent for up to $10B",
+        "TSMC and Amkor sign a 10-year US advanced-packaging pact",
+        "Follows last week's SpaceX-Cursor and Hyundai-Boston Dynamics deals"
+      ],
+      "links": [
+        {
+          "title": "SpaceX completes the largest IPO on record (CNBC)",
+          "url": "https://www.cnbc.com/2026/06/15/spacex-stock-record-ipo-debut.html"
+        },
+        {
+          "title": "Qualcomm in talks to buy AI-chip startup Tenstorrent for up to $10B (Reuters via Yahoo)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-talks-acquire-ai-chip-230401789.html"
+        },
+        {
+          "title": "TSMC and Amkor forge a 10-year US advanced-packaging pact (TrendForce)",
+          "url": "https://www.trendforce.com/news/2026/06/17/news-tsmc-amkor-forge-10-year-arizona-advanced-packaging-partnership-to-complete-the-u-s-chip-supply-chain/"
+        },
+        {
+          "title": "The counter-current: GLM-5.2 leads open weights as builders go local",
+          "url": "https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index"
+        }
+      ],
+      "contrarian": "The counter-current is real: the same week, developers flocked to open weights and local models as a hedge against the state control that pulled a frontier model offline last week. And the largest chip tie-up, Qualcomm-Tenstorrent, is still unconfirmed by either company."
+    },
+    "ai_agents": {
+      "state": "normalized",
+      "headline": "The agent frenzy cooled into quiet, local utility.",
+      "summary": "After last week's run of agent horror stories, the conversation went quiet. The question on top now is practical, whether a local model can replace hosted Claude or GPT for everyday coding, the kind of boring, utility-grade framing that marks a technology settling in. Agent posts fell from roughly fourteen of the week's top stories to four. The drama gave way to people quietly deciding which model to run.",
+      "implication": "Agent-related stories in HN's top 50 fell from about fourteen the prior week to four this week, and the most-upvoted one asks whether a local model can replace hosted assistants for daily coding.",
+      "evidence": [
+        "Top agent posts fell from ~14 to 4 week over week",
+        "The leading agent post is a practical 'can a local model replace hosted coding assistants' question (1,305)"
+      ],
+      "links": [
+        {
+          "points": "1305",
+          "title": "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+          "url": "https://news.ycombinator.com/item?id=48542100"
+        }
+      ],
+      "contrarian": "A single strong frontier release could swing attention straight back to capability; normalization is a lull, not an endpoint.",
+      "chart": {
+        "title": "The semiconductor ETF",
+        "subtitle": "Daily close, dollars, Apr 22 to Jun 18",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-06-15",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-04-22",
+                476.83
+              ],
+              [
+                "2026-04-23",
+                481.85
+              ],
+              [
+                "2026-04-24",
+                506.44
+              ],
+              [
+                "2026-04-27",
+                506.26
+              ],
+              [
+                "2026-04-28",
+                491.21
+              ],
+              [
+                "2026-04-29",
+                499.58
+              ],
+              [
+                "2026-04-30",
+                506.72
+              ],
+              [
+                "2026-05-01",
+                509.82
+              ],
+              [
+                "2026-05-04",
+                506.79
+              ],
+              [
+                "2026-05-05",
+                522.69
+              ],
+              [
+                "2026-05-06",
+                549.76
+              ],
+              [
+                "2026-05-07",
+                540.1
+              ],
+              [
+                "2026-05-08",
+                566.54
+              ],
+              [
+                "2026-05-11",
+                576.31
+              ],
+              [
+                "2026-05-12",
+                561.25
+              ],
+              [
+                "2026-05-13",
+                572.46
+              ],
+              [
+                "2026-05-14",
+                578.34
+              ],
+              [
+                "2026-05-15",
+                556.34
+              ],
+              [
+                "2026-05-18",
+                546.16
+              ],
+              [
+                "2026-05-19",
+                543.96
+              ],
+              [
+                "2026-05-20",
+                564.66
+              ],
+              [
+                "2026-05-21",
+                567.88
+              ],
+              [
+                "2026-05-22",
+                576.32
+              ],
+              [
+                "2026-05-26",
+                602.14
+              ],
+              [
+                "2026-05-27",
+                595.5
+              ],
+              [
+                "2026-05-28",
+                599.83
+              ],
+              [
+                "2026-05-29",
+                598.93
+              ],
+              [
+                "2026-06-01",
+                607.81
+              ],
+              [
+                "2026-06-02",
+                632.21
+              ],
+              [
+                "2026-06-03",
+                637.9
+              ],
+              [
+                "2026-06-04",
+                627.53
+              ],
+              [
+                "2026-06-05",
+                569.69
+              ],
+              [
+                "2026-06-08",
+                598.16
+              ],
+              [
+                "2026-06-09",
+                591.01
+              ],
+              [
+                "2026-06-10",
+                570.91
+              ],
+              [
+                "2026-06-11",
+                609.45
+              ],
+              [
+                "2026-06-12",
+                619.96
+              ],
+              [
+                "2026-06-15",
+                647.1
+              ],
+              [
+                "2026-06-16",
+                616.0
+              ],
+              [
+                "2026-06-17",
+                623.97
+              ],
+              [
+                "2026-06-18",
+                659.88
+              ]
+            ]
+          }
+        ],
+        "source": "VanEck Semiconductor ETF via Yahoo Finance (SMH)"
+      }
+    },
+    "geopolitics": {
+      "state": "elevated",
+      "headline": "State friction spreads beyond the Iran truce.",
+      "summary": "The Iran ceasefire held on paper but frayed in practice, even as the larger movements were elsewhere. Ukraine pushed its long-range strike campaign to record depth, hitting an oil refinery some 2,000 kilometers inside Siberia and both ends of the Crimean Bridge. North Korea has now fired more ballistic missiles in 2026 than in all of last year, hardening its military axis with Russia. The friction is broad, not centered on a single conflict.",
+      "implication": "Ukraine struck a refinery roughly 2,000 kilometers inside Russia and the Crimean Bridge on June 20-21, and North Korea has already launched more ballistic missiles in 2026 than in all of 2025.",
+      "items": [
+        {
+          "title": "Ukraine strikes a Siberian refinery and the Crimean Bridge (Kyiv Independent)",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-oil-terminal-in-occupied-crimea/",
+          "comment": "A maturing theory of victory built on economic attrition, hitting Russian energy logistics far from the front."
+        },
+        {
+          "title": "Iran declares the Strait of Hormuz closed over alleged ceasefire violations (Washington Times)",
+          "url": "https://www.washingtontimes.com/news/2026/jun/20/iran-closes-strait-hormuz-blaming-israel-violating-ceasefire/",
+          "comment": "The June 17 memorandum is holding only loosely; tankers kept moving even after the closure announcement, which is why oil kept falling."
+        }
+      ],
+      "contrarian": "If the Iran memorandum survives its 60-day window and Ukraine's deep strikes do not draw a wider Russian response, the friction stays contained rather than escalating."
+    },
+    "markets": {
+      "state": "mixed",
+      "headline": "The tape firmed, but the cautious undercurrent did not clear.",
+      "signals": {
+        "trend": "UP",
+        "vol": 0.84,
+        "curve_bp": 79,
+        "gdpnow": 3.0,
+        "liquidity": "DRAINED",
+        "crypto": "RISK-OFF",
+        "dollar": "Firm (100.9)",
+        "credit": "Tight (2.6% spread)"
+      },
+      "implication": "Six of the eight readings are constructive, but crypto stayed risk-off and overnight liquidity drained to near zero, the two cautions that keep the read mixed rather than cleanly risk-on.",
+      "summary": "Last week's caution narrowed without disappearing. Stock-market volatility collapsed and equities held just below the records they set earlier in June, oil fell, and high-yield credit spreads tightened to about 2.6 percent. But the Federal Reserve held its rate at 3.5 to 3.75 percent on June 17 and its new projections lean toward a hike rather than a cut, a turn the Bank of Japan and the European Central Bank echoed abroad, while Bitcoin and Ether stayed weak, down sharply from last year's highs. A constructive tape with a hawkish Fed and a crypto bear market underneath is the definition of a mixed read. The readings below are directional only, not investment advice.",
+      "contrarian": "If crypto turns back up and liquidity stops draining while the Fed stays on hold, the undercurrent clears and the read tips cleanly risk-on; a hot inflation print would push it the other way.",
+      "chart": {
+        "title": "The S&P 500",
+        "subtitle": "Daily close, index points, Apr 22 to Jun 18",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-06-15",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "S&P 500",
+            "points": [
+              [
+                "2026-04-22",
+                7137.9
+              ],
+              [
+                "2026-04-23",
+                7108.4
+              ],
+              [
+                "2026-04-24",
+                7165.08
+              ],
+              [
+                "2026-04-27",
+                7173.91
+              ],
+              [
+                "2026-04-28",
+                7138.8
+              ],
+              [
+                "2026-04-29",
+                7135.95
+              ],
+              [
+                "2026-04-30",
+                7209.01
+              ],
+              [
+                "2026-05-01",
+                7230.12
+              ],
+              [
+                "2026-05-04",
+                7200.75
+              ],
+              [
+                "2026-05-05",
+                7259.22
+              ],
+              [
+                "2026-05-06",
+                7365.12
+              ],
+              [
+                "2026-05-07",
+                7337.11
+              ],
+              [
+                "2026-05-08",
+                7398.93
+              ],
+              [
+                "2026-05-11",
+                7412.84
+              ],
+              [
+                "2026-05-12",
+                7400.96
+              ],
+              [
+                "2026-05-13",
+                7444.25
+              ],
+              [
+                "2026-05-14",
+                7501.24
+              ],
+              [
+                "2026-05-15",
+                7408.5
+              ],
+              [
+                "2026-05-18",
+                7403.05
+              ],
+              [
+                "2026-05-19",
+                7353.61
+              ],
+              [
+                "2026-05-20",
+                7432.97
+              ],
+              [
+                "2026-05-21",
+                7445.72
+              ],
+              [
+                "2026-05-22",
+                7473.47
+              ],
+              [
+                "2026-05-26",
+                7519.12
+              ],
+              [
+                "2026-05-27",
+                7520.36
+              ],
+              [
+                "2026-05-28",
+                7563.63
+              ],
+              [
+                "2026-05-29",
+                7580.06
+              ],
+              [
+                "2026-06-01",
+                7599.96
+              ],
+              [
+                "2026-06-02",
+                7609.78
+              ],
+              [
+                "2026-06-03",
+                7553.68
+              ],
+              [
+                "2026-06-04",
+                7584.31
+              ],
+              [
+                "2026-06-05",
+                7383.74
+              ],
+              [
+                "2026-06-08",
+                7405.73
+              ],
+              [
+                "2026-06-09",
+                7386.65
+              ],
+              [
+                "2026-06-10",
+                7266.99
+              ],
+              [
+                "2026-06-11",
+                7394.3
+              ],
+              [
+                "2026-06-12",
+                7431.46
+              ],
+              [
+                "2026-06-15",
+                7554.29
+              ],
+              [
+                "2026-06-16",
+                7511.35
+              ],
+              [
+                "2026-06-17",
+                7420.1
+              ],
+              [
+                "2026-06-18",
+                7500.58
+              ]
+            ]
+          }
+        ],
+        "source": "S&P 500 via Yahoo Finance (^GSPC)"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Jun 14",
+      "Jun 21"
+    ],
+    "series": {
+      "tech_policy": [
+        6,
+        6
+      ],
+      "ai_agents": [
+        14,
+        4
+      ],
+      "compute_energy": [
+        6,
+        0
+      ],
+      "markets": [
+        0,
+        0
+      ],
+      "labor_ai": [
+        1,
+        2
+      ],
+      "geopolitics": [
+        3,
+        0
+      ]
+    }
+  },
+  "market_moves": [
+    {
+      "market": "Next Fed move: a 2026 rate hike (Kalshi)",
+      "dir": "up",
+      "detail": "The Fed held at 3.5 to 3.75 percent on June 17 in Kevin Warsh's first meeting as chair, but its dot plot flipped hawkish: nine of eighteen officials now project a rate hike before year-end, and they see PCE inflation at 3.6 percent. A market that spent the spring debating cuts swung toward a hike and toward roughly 57 percent odds of no cut at all in 2026.",
+      "url": "https://kalshi.com/markets/kxfedhike/next-fed-rate-hike/fedhike"
+    },
+    {
+      "market": "A US recession in 2026 (Kalshi)",
+      "dir": "down",
+      "detail": "Fell to an all-time low near 17 to 18 percent as the Iran war cooled and oil dropped about 10 percent. One of the most active macro markets, with the 'no' side now firmly dominant.",
+      "url": "https://kalshi.com/markets/kxrecssnber/recession/kxrecssnber-26"
+    },
+    {
+      "market": "OpenAI ships GPT-5.6 in June (Polymarket)",
+      "dir": "up",
+      "detail": "OpenAI's chief scientist called the next model a meaningful improvement, and prediction markets put roughly 83 percent odds on a launch in the June 22 to 28 window, a reminder that the capability race did not pause while attention moved to local models.",
+      "url": "https://www.techtimes.com/articles/318492/20260616/gpt-56-openai-chief-scientist-calls-it-meaningful-leap-june-launch-nears.htm"
+    }
+  ],
+  "commodities": {
+    "as_of": "week ending June 21",
+    "min_change": 4.0,
+    "summary": "Oil kept falling, with WTI down nearly 10 percent and Brent off about 8 percent, as the US-Iran memorandum let tankers keep moving through Hormuz and the war's fear premium drained away. The exception was wheat, which jumped more than 4 percent as a deepening drought across the southern Plains, with more than 60 percent of the winter-wheat crop in drought, threatens the smallest US hard-red-winter-wheat harvest since the 1950s; corn and soybeans did not follow. Silver slipped with the broader metals. With oil still flowing and the strait's closure so far rhetorical, energy looks soft into summer, while wheat now hinges on Plains rainfall.",
+    "items": [
+      {
+        "name": "WTI crude",
+        "level": "$76.54",
+        "change": "-9.8%"
+      },
+      {
+        "name": "Brent crude",
+        "level": "$80.59",
+        "change": "-7.7%"
+      },
+      {
+        "name": "Corn",
+        "level": "$4.16",
+        "change": "-2.5%"
+      },
+      {
+        "name": "Wheat",
+        "level": "$6.10",
+        "change": "+4.5%"
+      },
+      {
+        "name": "Silver",
+        "level": "$64.91/oz",
+        "change": "-4.4%"
+      },
+      {
+        "name": "Gold",
+        "level": "$4,173",
+        "change": "-1.0%"
+      },
+      {
+        "name": "Copper",
+        "level": "$6.34/lb",
+        "change": "-1.5%"
+      },
+      {
+        "name": "Natural gas",
+        "level": "$3.20",
+        "change": "+2.5%"
+      }
+    ],
+    "chart": {
+      "title": "WTI crude, front-month continuous",
+      "subtitle": "Daily close, dollars a barrel, Apr 22 to Jun 18",
+      "suffix": "",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-06-15",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "WTI crude, front-month continuous",
+          "points": [
+            [
+              "2026-04-22",
+              92.96
+            ],
+            [
+              "2026-04-23",
+              95.85
+            ],
+            [
+              "2026-04-24",
+              94.4
+            ],
+            [
+              "2026-04-27",
+              96.37
+            ],
+            [
+              "2026-04-28",
+              99.93
+            ],
+            [
+              "2026-04-29",
+              106.88
+            ],
+            [
+              "2026-04-30",
+              105.07
+            ],
+            [
+              "2026-05-01",
+              101.94
+            ],
+            [
+              "2026-05-04",
+              106.42
+            ],
+            [
+              "2026-05-05",
+              102.27
+            ],
+            [
+              "2026-05-06",
+              95.08
+            ],
+            [
+              "2026-05-07",
+              94.81
+            ],
+            [
+              "2026-05-08",
+              95.42
+            ],
+            [
+              "2026-05-11",
+              98.07
+            ],
+            [
+              "2026-05-12",
+              102.18
+            ],
+            [
+              "2026-05-13",
+              101.02
+            ],
+            [
+              "2026-05-14",
+              101.17
+            ],
+            [
+              "2026-05-15",
+              105.42
+            ],
+            [
+              "2026-05-18",
+              108.66
+            ],
+            [
+              "2026-05-19",
+              107.77
+            ],
+            [
+              "2026-05-20",
+              98.26
+            ],
+            [
+              "2026-05-21",
+              96.35
+            ],
+            [
+              "2026-05-22",
+              96.6
+            ],
+            [
+              "2026-05-26",
+              93.89
+            ],
+            [
+              "2026-05-27",
+              88.68
+            ],
+            [
+              "2026-05-28",
+              88.9
+            ],
+            [
+              "2026-05-29",
+              87.36
+            ],
+            [
+              "2026-06-01",
+              92.16
+            ],
+            [
+              "2026-06-02",
+              93.76
+            ],
+            [
+              "2026-06-03",
+              96.02
+            ],
+            [
+              "2026-06-04",
+              93.04
+            ],
+            [
+              "2026-06-05",
+              90.54
+            ],
+            [
+              "2026-06-08",
+              91.3
+            ],
+            [
+              "2026-06-09",
+              88.2
+            ],
+            [
+              "2026-06-10",
+              90.03
+            ],
+            [
+              "2026-06-11",
+              87.71
+            ],
+            [
+              "2026-06-12",
+              84.88
+            ],
+            [
+              "2026-06-15",
+              80.75
+            ],
+            [
+              "2026-06-16",
+              76.05
+            ],
+            [
+              "2026-06-17",
+              76.79
+            ],
+            [
+              "2026-06-18",
+              76.6
+            ]
+          ]
+        }
+      ],
+      "source": "WTI crude, front-month continuous via Yahoo Finance (CL=F)"
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "Trust in the supply chain is getting expensive.",
+    "summary": "Beneath the model news ran a darker thread about whom and what to trust. The week's single most-upvoted story was a backdoor hidden in a LinkedIn job offer, a researcher found ten thousand GitHub repositories seeding Trojan malware, and the maintainer of curl said he will stop accepting vulnerability reports for a month, worn down by low-quality, often AI-generated submissions. As code and contact get cheaper to fake, the cost is shifting to verifying them.",
+    "links": [
+      {
+        "points": "1607",
+        "title": "A backdoor in a LinkedIn job offer",
+        "url": "https://roman.pt/posts/linkedin-backdoor/"
+      },
+      {
+        "points": "968",
+        "title": "I found 10k GitHub repositories distributing Trojan malware",
+        "url": "https://orchidfiles.com/github-repositories-distributing-malware/"
+      },
+      {
+        "points": "787",
+        "title": "Curl will not accept vulnerability reports during July 2026",
+        "url": "https://daniel.haxx.se/blog/2026/06/15/curl-summer-of-bliss/"
+      }
+    ]
+  },
+  "across_sources": {
+    "github_theme": "agent memory and skills tooling",
+    "github": [
+      {
+        "title": "DeusData/codebase-memory-mcp",
+        "url": "https://github.com/DeusData/codebase-memory-mcp"
+      },
+      {
+        "title": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach"
+      },
+      {
+        "title": "addyosmani/agent-skills",
+        "url": "https://github.com/addyosmani/agent-skills"
+      },
+      {
+        "title": "NVIDIA/SkillSpector",
+        "url": "https://github.com/NVIDIA/SkillSpector"
+      },
+      {
+        "title": "chopratejas/headroom",
+        "url": "https://github.com/chopratejas/headroom"
+      }
+    ]
+  },
+  "structural_regimes": [
+    {
+      "name": "Global monetary tightening",
+      "direction": "synchronized, the cutting cycle is over",
+      "read": "The US Federal Reserve's hawkish hold was not an outlier. The Bank of Japan raised its policy rate to 1.00 percent on June 16, its highest since 1995; the European Central Bank hiked in June for the first time since 2023; and the Bank of England held but saw its hawkish dissent double to seven to two. After a year of expected easing, the major central banks have turned together toward tightening, driven by the same sticky, energy-led inflation. It is the most divergent and hawkish global picture since the early 1990s.",
+      "basket": [
+        {
+          "metric": "Bank of Japan policy rate",
+          "value": "1.00%, highest since 1995 (hiked June 16)",
+          "url": "https://www.cnbc.com/2026/06/16/boj-rate-hike-historic-inflation.html"
+        },
+        {
+          "metric": "European Central Bank",
+          "value": "hiked in June, first time since 2023",
+          "url": ""
+        },
+        {
+          "metric": "Bank of England",
+          "value": "held, but hawkish dissent doubled to 7-2",
+          "url": "https://www.cnbc.com/2026/06/18/inflation-interest-rates-uk-bank-of-england-iran-deal.html"
+        },
+        {
+          "metric": "US Fed median year-end dot",
+          "value": "3.8%, up from 3.4% in March",
+          "url": "https://www.cnbc.com/2026/06/17/fed-interest-rate-decision-june-2026.html"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Compute hits the power and memory wall",
+      "direction": "constraint binding, regulators stepping in",
+      "read": "AI's bottleneck has moved from chips to electricity and memory. On June 18 US energy regulators ordered all six grid operators to rewrite how data centers connect to the grid, the first federal attempt to arbitrate who pays for the buildout. At the same time the industry is in its worst memory shortage in about fifteen years, as high-bandwidth memory for AI pulls capacity away from everything else, and power-capacity prices sit at record caps. Capacity is now rationed by power and memory, not silicon.",
+      "basket": [
+        {
+          "metric": "FERC order",
+          "value": "all six grid operators told to rewrite data-center interconnection rules (June 18)",
+          "url": "https://insideclimatenews.org/news/18062026/federal-energy-regulatory-commission-data-center-orders/"
+        },
+        {
+          "metric": "Memory market",
+          "value": "worst shortage in ~15 years; SK hynix shipping HBM4E",
+          "url": ""
+        },
+        {
+          "metric": "Power policy",
+          "value": "Switzerland's parliament votes to lift its nuclear ban (referendum pending)",
+          "url": "https://www.bluewin.ch/en/news/switzerland/parliament-lifts-ban-on-new-nuclear-power-plants-3257535.html"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Energy majors retreat from the transition",
+      "direction": "back to hydrocarbons",
+      "read": "Shell is preparing to sell its entire offshore-wind portfolio, a deal worth more than one billion dollars, following BP's earlier exit from renewables. The Western oil majors have effectively dropped the diversified energy-company thesis and are steering capital back to oil and gas, ceding the wind and solar buildout to Chinese firms and pure-play developers. A US tax-credit cliff for wind and solar at the start of July is adding to the squeeze on Western clean-energy projects.",
+      "basket": [
+        {
+          "metric": "Shell",
+          "value": "preparing to sell its entire offshore-wind portfolio ($1B+)",
+          "url": "https://renews.biz/112083/shell-planning-1bn-offshore-wind-sale/"
+        },
+        {
+          "metric": "BP",
+          "value": "earlier retreat from wind and solar",
+          "url": ""
+        },
+        {
+          "metric": "US wind and solar tax credits",
+          "value": "begin-construction cliff around July 4",
+          "url": ""
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Labor and AI displacement",
+      "direction": "AI now the top stated reason for cuts",
+      "read": "For a third straight month, AI was the single largest stated reason for US job cuts: the May Challenger report attributed about 40 percent of layoffs to AI, the highest monthly total on record, as the pace of tech cuts ran near 1,100 a day, almost double last year. The headline labor market is still standing, with unemployment near 4.3 percent, so this is a white-collar and tech-sector squeeze rather than an economy-wide downturn, but AI-attributed displacement has moved from anecdote to the dominant layoff narrative.",
+      "basket": [
+        {
+          "metric": "AI share of US layoffs (May, Challenger)",
+          "value": "about 40%, a record monthly total",
+          "url": "https://www.techtimes.com/articles/318466/20260616/tech-layoffs-hit-1115-day-2026-companies-cite-ai-cuts-fail-boost-returns.htm"
+        },
+        {
+          "metric": "Pace of 2026 tech cuts",
+          "value": "~1,100 a day, nearly double 2025",
+          "url": ""
+        },
+        {
+          "metric": "US unemployment",
+          "value": "about 4.3% (still resilient)",
+          "url": ""
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "AI sovereignty",
+      "direction": "contested (state vs. local)",
+      "read": "Last week's government takedown of a frontier model met a flight to open weights this week; control and the open-weights escape hatch are intensifying together.",
+      "basket": [
+        {
+          "metric": "Leading open-weights model",
+          "value": "GLM-5.2 (MIT-licensed)",
+          "url": "https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Fragmentation",
+      "direction": "deepening, truce holding",
+      "read": "China's rare-earth export-control pause runs only to November 2026; EU leaders pushed for tougher trade defenses at the June 18-19 Council.",
+      "basket": [
+        {
+          "metric": "China's share of rare-earth processing",
+          "value": "about 90%",
+          "url": ""
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Dedollarization",
+      "direction": "strengthening, dollar bounce",
+      "read": "The dollar firmed to a one-year high this week, a counter to the long reserve-diversification trend rather than a break in it.",
+      "basket": [
+        {
+          "metric": "Dollar share of global FX reserves (IMF, end-2025)",
+          "value": "56.8%",
+          "url": "https://data.imf.org/en/datasets/IMF.STA:COFER"
+        }
+      ],
+      "spotlight": false
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "June 22-28",
+      "event": "OpenAI's GPT-5.6 launch window",
+      "note": "After the chief scientist signaled a meaningful upgrade, a release could land within days; the capability race resumes."
+    },
+    {
+      "when": "June 29",
+      "event": "EU 'Chat Control' trilogue",
+      "note": "A near-final negotiation on mandatory message-scanning, a test of encryption and privacy across the bloc."
+    },
+    {
+      "when": "July 29",
+      "event": "Next Federal Reserve meeting",
+      "note": "After the hawkish June dot plot, and with the BoJ and ECB also tightening, the watch is for the first hike."
+    }
+  ],
+  "bsig_watch": [
+    {
+      "trend": "AI datacenter power demand",
+      "why_exponential": "Cloud capital spending keeps compounding, pulling forward years of electricity demand and repricing power and nuclear faster than analysts expected.",
+      "watch": "Power-capacity price spikes, higher capex guidance, and nuclear restarts for data centers.",
+      "expressions": "Constellation, Vistra, and other power and nuclear operators.",
+      "bsig_ref": "AE-1 / AE-2 / AE-3",
+      "status": "active regime",
+      "new": false
+    },
+    {
+      "trend": "Inference costs reverse toward custom silicon",
+      "why_exponential": "After years of collapsing inference prices, the newest frontier models are raising them, pushing companies from general-purpose GPUs toward custom chips.",
+      "watch": "Rising prices for top models, and fast data-center growth at custom-chip makers.",
+      "expressions": "Marvell, Broadcom, and other custom-silicon makers.",
+      "bsig_ref": "AS-B",
+      "status": "active regime",
+      "new": false
+    },
+    {
+      "trend": "Sovereign GPU scramble",
+      "why_exponential": "Governments are now ordering compute at national scale, including Saudi Arabia's 2,200-megawatt HUMAIN project, the European Union's planned gigafactories, and India's 100,000-GPU program. This demand sits on top of existing cloud demand and creates competition for supply.",
+      "watch": "Government announcements of national AI computing projects and the supply conflicts they create.",
+      "expressions": "Nvidia and national power and data-center projects.",
+      "bsig_ref": "AS-C",
+      "status": "event-driven",
+      "new": false
+    },
+    {
+      "trend": "Crypto leverage & dry powder",
+      "why_exponential": "Leverage in crypto futures and stablecoin dry powder swing sharply, and extreme readings often precede reversals.",
+      "watch": "Extreme futures leverage, or an unusually large stablecoin pile.",
+      "expressions": "Bitcoin, Ether, and Coinbase.",
+      "bsig_ref": "1E-1 / 1E-2",
+      "status": "watch (crypto risk-off)",
+      "new": false
+    },
+    {
+      "trend": "Resource-scarcity chains",
+      "why_exponential": "Droughts ripple through several steps before they reach markets, and each step tends to amplify the one before it. A deepening drought across the US southern Plains is the live example: it is threatening the smallest US hard-red-winter-wheat crop since the 1950s, pushing wheat up sharply this week, and the same water stress that hits crops can slow chip fabrication and cut hydroelectric power.",
+      "watch": "Southern Plains drought deep enough to keep lifting grain prices or cut hydroelectric output, and water limits that slow chip factories.",
+      "expressions": "Grain prices, natural gas, and water-stressed chipmakers.",
+      "bsig_ref": "AH-1 / AH-2",
+      "status": "watch",
+      "new": true
+    },
+    {
+      "trend": "Device attestation as a gatekeeper",
+      "why_exponential": "Apps and services increasingly demand cryptographic proof that your device runs 'trusted', unmodified software before they will run at all. This week Volkswagen began silently blocking roughly half a million GrapheneOS users through Google's Play Integrity checks, the same week GrapheneOS shipped its Android 17 port, sharpening the conflict between hardened, user-controlled devices and ecosystems that lock them out.",
+      "watch": "More apps enforcing Play Integrity-style attestation, and lawmakers mandating message-scanning or age verification.",
+      "expressions": "GrapheneOS, Google Play Integrity, and message-scanning law.",
+      "bsig_ref": "",
+      "status": "watch (digital rights)",
+      "new": true
+    },
+    {
+      "trend": "Robotaxis hit the regulation wall",
+      "why_exponential": "As autonomous fleets scale from surface streets onto freeways, safety incidents draw their first large recalls. Waymo recalled about 3,900 robotaxis this week after thirteen cases of cars driving into freeway construction zones.",
+      "watch": "More NHTSA recalls and freeway-service limits as fleets expand.",
+      "expressions": "Waymo, Tesla robotaxi, and NHTSA.",
+      "bsig_ref": "",
+      "status": "watch (autonomy)",
+      "new": false
+    }
+  ],
+  "lede": ""
+}

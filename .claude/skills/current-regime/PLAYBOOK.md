@@ -12,11 +12,11 @@ Run every command from the repo root. Keep a scratch directory for dossiers and 
 
 ## 0. Before you start (5 minutes)
 
-1. **Which issue?** `python3 -c "import json;d=json.load(open('regime_state.json'));i=d['issues'][-1];print(i['id'],i['week'])"`.
+1. **Which issue?** `PYTHONPATH=src python3 -m current_regime.state last`.
    The new issue is that id + 1, covering the next Monday-to-Sunday week. If today is
    Monday, the week is the seven days that ended yesterday. Check `git log origin/main` in
    case another session already built it.
-2. **Read** `next-issue.md` (seed notes left by the last build: leads, forward calendar,
+2. **Read** `notes/next-issue.md` (seed notes left by the last build: leads, forward calendar,
    lane rules, the previous basket values, contract-roll warnings). Everything in it is a
    lead, not a fact; verify before use.
 3. **Read the previous issue object in full.** It is the template for tone, length and
@@ -25,16 +25,16 @@ Run every command from the repo root. Keep a scratch directory for dossiers and 
 ## 1. Pull the data (all mechanical)
 
 ```
-python3 sources.py > $S/sources.txt          # feeds; read the FEED HEALTH block at the end
-python3 sources.py deepdive <N> > $S/deepdive.txt
-python3 coverage.py                          # coverage debt + wildcard shortlist
-python3 momentum.py <monday> <sunday>        # momentum JSON for the issue (prev = last issue's cur)
+make fetch > $S/sources.txt          # feeds; read the FEED HEALTH block at the end
+make deepdive N=<N> > $S/deepdive.txt
+make coverage                                # coverage debt + wildcard shortlist
+make momentum MON=<monday> SUN=<sunday>      # momentum JSON for the issue (prev = last issue's cur)
 (cd ../ekans && .venv/bin/python pipeline/daily_check.py | tail -3)   # market regime line
 ```
 
 Write down, before any research: the deep-dive domain (`sources.deep_dive_domain(N)`), the
 coverage WARNs (each one is an assignment), the top wildcard candidate, and the three lane
-rules from next-issue.md (who led the AI lane and geopolitics the last two weeks, whether the
+rules from notes/next-issue.md (who led the AI lane and geopolitics the last two weeks, whether the
 undercurrent must be non-AI).
 
 ## 2. Research: one agent per lane, plus a sweep
@@ -90,7 +90,7 @@ the renderers use it. The point of the split is hierarchy: a big mover goes in t
 texture goes in the bottom, and a story is not inflated to fill a lane.
 
 Copy the previous issue object, change `id`, `week`, `date` (the Sunday), `date_label`,
-then replace every field. Write it into `regime_state.json -> issues` with a small Python
+then replace every field. Write it to `data/issues/NN.json` with `state.write_issue` or a small Python
 script (`json.load`, append, `json.dump(..., indent=2, ensure_ascii=False)`), never by hand
 editing the 650 KB file.
 
@@ -138,9 +138,9 @@ editing the 650 KB file.
 ## 5. Check, mechanically, then by reading
 
 ```
-python3 validate_issue.py            # house rules; fix every ERROR, justify every WARN
-python3 validate_issue.py --quotes   # the quote list the audit must check
-python3 build_site.py                # link lint, media lint, hover-note lint, renders docs/
+make validate                        # house rules; fix every ERROR, justify every WARN
+PYTHONPATH=src python3 -m current_regime.validate_issue --quotes   # the quote list the audit must check
+make build                           # link lint, media lint, hover-note lint, renders docs/
 ```
 
 Then count the visuals: at least three across the issue (charts and/or an event photo). Then run the `human-voice` and `humanize` passes over all reader text and re-run the validator.
@@ -163,15 +163,15 @@ was not adversarial enough; re-run it with a stricter prompt.
 
 ## 7. Record and ship
 
-1. Ledger: append `## Issue N — Week of ...` to `the-current-regime.md`: states and
+1. Ledger: add `ledger/NN.md` with `## Issue N — Week of ...`: states and
    momentum, the spine of the week, lane choices (what led and why, which coverage debts
    were paid, what was left out and why), then `### Issue N audit` with the corrections.
-2. `next-issue.md`: rewrite for N+1 (leads in view, forward calendar, lane rules, basket
+2. `notes/next-issue.md`: rewrite for N+1 (leads in view, forward calendar, lane rules, basket
    values to diff against, contract-roll notes).
 3. Look at the page: screenshot `docs/issues/<N>.html` at desktop width and inside a 375px
    iframe (headless Chrome will not render below about 500px directly).
 4. Commit (`Issue N: <index_title paraphrase>`) and push to `main`.
-5. Email: `python3 send_regime_email.py --test` sends a preview to the owner only, and needs
+5. Email: `make preview` sends a preview to the owner only, and needs
    `GMAIL_APP_PASSWORD`. Never send to the list; that is the owner's step.
 
 ## Failure modes to expect, and the fix

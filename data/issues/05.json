@@ -1,0 +1,982 @@
+{
+  "id": "05",
+  "week": "2026-07-06/2026-07-12",
+  "date": "2026-07-10",
+  "date_label": "July 6–12, 2026",
+  "index_title": "The European Parliament falls short of the votes to block message scanning, keeping the rule alive until April 2028.",
+  "partial": false,
+  "lede": "",
+  "regimes": {
+    "tech_policy": {
+      "state": "state-capture",
+      "headline": "Europe keeps the power to scan private messages.",
+      "summary": "The surveillance thread came to a head in Brussels. The European Parliament failed to block the rule letting platforms scan private messages for known child-abuse material: a July 9 motion to reject drew 314 votes, short of the 361 needed, so it survives to April 2028. The same week, a mandate took effect requiring every new EU car to watch the driver's eyes. The counter-example was American: John Deere settled to give farmers a real right to repair.",
+      "implication": "A motion to reject the EU message-scanning extension drew 314 votes on July 9, short of the 361-vote majority needed to stop it, so the rule survives to April 3, 2028.",
+      "evidence": [
+        "The EU's message-scanning extension survived: 314 voted to reject on July 9, short of the 361 needed, so it runs to April 2028",
+        "A July 7 mandate requires every new EU car to carry an eye-tracking driver-distraction warning system",
+        "John Deere settled with the FTC and five states to give farmers and independent shops the same repair tools as dealers for ten years"
+      ],
+      "links": [
+        {
+          "title": "EU Parliament fails to block the message-scanning revival (The Register)",
+          "url": "https://www.theregister.com/security/2026/07/09/meps-fail-to-prevent-chat-control-snoopfest-revival/5269379"
+        },
+        {
+          "title": "Every new car sold in the EU must include driver monitoring (Carscoops)",
+          "url": "https://www.carscoops.com/2026/07/eu-driver-monitoring-mandate/"
+        },
+        {
+          "title": "FTC and states secure a right-to-repair settlement with John Deere (Engadget)",
+          "url": "https://www.engadget.com/2210939/ftc-reaches-settlement-that-brings-right-to-repair-to-john-deere-farm-equipment/"
+        }
+      ],
+      "contrarian": "The John Deere settlement shows the same regulatory machinery can expand user rights as easily as it can restrict them; which way it points depends less on the technology than on who the pressure is coming from."
+    },
+    "ai_agents": {
+      "state": "capability-race",
+      "headline": "A flood of models, priced to undercut the leaders.",
+      "summary": "The release valve opened at once. OpenAI made GPT-5.6 public after its government review and shipped GPT-Live, a voice model that listens and speaks at once. xAI released Grok 4.5 at about two dollars per million input tokens, well under the frontier price, and the argument that cheap open weights will collapse the industry's margins went viral. Beneath the launches, a researcher tricked GitHub's AI agent into leaking private code with a single public bug report.",
+      "implication": "xAI released Grok 4.5 at about two dollars per million input tokens and six per million output, which reporting framed as roughly sixty percent below comparable frontier models.",
+      "evidence": [
+        "OpenAI released GPT-5.6 publicly on July 9 and shipped GPT-Live, a full-duplex voice model, on July 8",
+        "xAI's Grok 4.5 (July 8) is priced at ~$2 / $6 per million tokens, about 60% below comparable frontier models",
+        "Researchers showed a public GitHub issue could trick GitHub's AI agent into exfiltrating private repositories ('GitLost')"
+      ],
+      "links": [
+        {
+          "points": "1234",
+          "title": "GPT-5.6 (OpenAI)",
+          "url": "https://openai.com/index/previewing-gpt-5-6-sol/"
+        },
+        {
+          "points": "762",
+          "title": "Grok 4.5 (xAI)",
+          "url": "https://x.ai/news/grok-4-5"
+        },
+        {
+          "points": "534",
+          "title": "GitLost: tricking GitHub's AI agent into leaking private repos (Noma)",
+          "url": "https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/"
+        }
+      ],
+      "contrarian": "If the margin-collapse thesis is right, the flood of cheap models is a race to the bottom that no one wins; if it is wrong, and inference is quietly profitable even at these prices, the leaders can cut prices and keep their lead.",
+      "chart": {
+        "title": "The semiconductor ETF",
+        "subtitle": "Daily close, dollars, May 11 to Jul 10",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-07-06",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-05-11",
+                576.31
+              ],
+              [
+                "2026-05-12",
+                561.25
+              ],
+              [
+                "2026-05-13",
+                572.46
+              ],
+              [
+                "2026-05-14",
+                578.34
+              ],
+              [
+                "2026-05-15",
+                556.34
+              ],
+              [
+                "2026-05-18",
+                546.16
+              ],
+              [
+                "2026-05-19",
+                543.96
+              ],
+              [
+                "2026-05-20",
+                564.66
+              ],
+              [
+                "2026-05-21",
+                567.88
+              ],
+              [
+                "2026-05-22",
+                576.32
+              ],
+              [
+                "2026-05-26",
+                602.14
+              ],
+              [
+                "2026-05-27",
+                595.5
+              ],
+              [
+                "2026-05-28",
+                599.83
+              ],
+              [
+                "2026-05-29",
+                598.93
+              ],
+              [
+                "2026-06-01",
+                607.81
+              ],
+              [
+                "2026-06-02",
+                632.21
+              ],
+              [
+                "2026-06-03",
+                637.9
+              ],
+              [
+                "2026-06-04",
+                627.53
+              ],
+              [
+                "2026-06-05",
+                569.69
+              ],
+              [
+                "2026-06-08",
+                598.16
+              ],
+              [
+                "2026-06-09",
+                591.01
+              ],
+              [
+                "2026-06-10",
+                570.91
+              ],
+              [
+                "2026-06-11",
+                609.45
+              ],
+              [
+                "2026-06-12",
+                619.96
+              ],
+              [
+                "2026-06-15",
+                647.1
+              ],
+              [
+                "2026-06-16",
+                616.0
+              ],
+              [
+                "2026-06-17",
+                623.97
+              ],
+              [
+                "2026-06-18",
+                659.88
+              ],
+              [
+                "2026-06-22",
+                668.91
+              ],
+              [
+                "2026-06-23",
+                622.05
+              ],
+              [
+                "2026-06-24",
+                618.92
+              ],
+              [
+                "2026-06-25",
+                636.88
+              ],
+              [
+                "2026-06-26",
+                611.61
+              ],
+              [
+                "2026-06-29",
+                631.98
+              ],
+              [
+                "2026-06-30",
+                655.89
+              ],
+              [
+                "2026-07-01",
+                620.46
+              ],
+              [
+                "2026-07-02",
+                592.29
+              ],
+              [
+                "2026-07-06",
+                604.3
+              ],
+              [
+                "2026-07-07",
+                581.45
+              ],
+              [
+                "2026-07-08",
+                593.0
+              ],
+              [
+                "2026-07-09",
+                607.73
+              ],
+              [
+                "2026-07-10",
+                611.03
+              ]
+            ]
+          }
+        ],
+        "source": "VanEck Semiconductor ETF via Yahoo Finance (SMH)"
+      }
+    },
+    "geopolitics": {
+      "state": "elevated",
+      "headline": "Strikes intensify as the trade map is redrawn.",
+      "summary": "The war and the trade system both moved. Russia escalated its air campaign on the eve of a NATO summit, launching over a hundred drones and missiles in one night, while Ukraine, low on interceptors, hit Russian refineries and shipping. On trade, the US let its North American pact roll on unrenewed, a new US-Europe deal capped most tariffs at fifteen percent, and China signaled it would cut US grain tariffs.",
+      "implication": "Russia launched roughly 169 drones plus ballistic and anti-radar missiles in a single overnight attack around July 8, while a US-Europe deal capping most tariffs at fifteen percent took effect July 1.",
+      "items": [
+        {
+          "title": "Russian attacks intensify on the eve of a NATO summit (Al Jazeera)",
+          "url": "https://www.aljazeera.com/news/2026/7/6/russian-attacks-on-ukraine-kill-11-on-eve-of-nato-summit-authorities-say",
+          "comment": "Ukraine intercepted only a fraction of the incoming missiles as Patriot stocks run low, sharpening the case for its strikes on Russian energy."
+        },
+        {
+          "title": "US declines to renew its North American trade pact at the July review (USTR)",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+          "comment": "The pact stays in force under annual reviews, a managed uncertainty that keeps trading partners on a short leash."
+        },
+        {
+          "title": "China plans to lower tariffs on US soybeans and grain (Price Group)",
+          "url": "https://blog.pricegroup.com/2026/07/09/grains-report-07-09-2026/",
+          "comment": "A thaw on one trade front, and part of why grain prices firmed this week."
+        }
+      ],
+      "contrarian": "The trade deals and the grain thaw suggest the economic fragmentation is negotiated rather than headlong, so the friction may keep resolving into managed arrangements rather than open breaks."
+    },
+    "markets": {
+      "state": "risk-on",
+      "headline": "Stocks grind to new highs as the commodity bid returns.",
+      "signals": {
+        "trend": "UP",
+        "vol": 16.1,
+        "curve_bp": 86,
+        "dollar": "Flat (100.8)",
+        "crypto": "RISK-ON"
+      },
+      "implication": "Stocks edged to a fresh record with volatility near its lows, while crude rebounded more than four percent and grains rallied over four, a mild return of the inflation pressure the Fed is watching.",
+      "summary": "The tape kept grinding higher into a quiet week. Stocks edged to another record, volatility sat near its lows, and Bitcoin firmed. The change was underneath: after weeks of falling prices, commodities turned broadly higher, crude up more than four percent and grains rallying on Chinese buying and a European heatwave. Rising markets with rising raw-material prices revive the inflation question just as the Fed meets. The signals below are directional only, not investment advice.",
+      "contrarian": "The return of the commodity bid is the risk to this calm. If crude and grains keep climbing into the Fed meeting, the hike the dot plot points to becomes easier to justify, and the grind higher could stall.",
+      "chart": {
+        "title": "The S&P 500",
+        "subtitle": "Daily close, index points, May 11 to Jul 10",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-07-06",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "S&P 500",
+            "points": [
+              [
+                "2026-05-11",
+                7412.84
+              ],
+              [
+                "2026-05-12",
+                7400.96
+              ],
+              [
+                "2026-05-13",
+                7444.25
+              ],
+              [
+                "2026-05-14",
+                7501.24
+              ],
+              [
+                "2026-05-15",
+                7408.5
+              ],
+              [
+                "2026-05-18",
+                7403.05
+              ],
+              [
+                "2026-05-19",
+                7353.61
+              ],
+              [
+                "2026-05-20",
+                7432.97
+              ],
+              [
+                "2026-05-21",
+                7445.72
+              ],
+              [
+                "2026-05-22",
+                7473.47
+              ],
+              [
+                "2026-05-26",
+                7519.12
+              ],
+              [
+                "2026-05-27",
+                7520.36
+              ],
+              [
+                "2026-05-28",
+                7563.63
+              ],
+              [
+                "2026-05-29",
+                7580.06
+              ],
+              [
+                "2026-06-01",
+                7599.96
+              ],
+              [
+                "2026-06-02",
+                7609.78
+              ],
+              [
+                "2026-06-03",
+                7553.68
+              ],
+              [
+                "2026-06-04",
+                7584.31
+              ],
+              [
+                "2026-06-05",
+                7383.74
+              ],
+              [
+                "2026-06-08",
+                7405.73
+              ],
+              [
+                "2026-06-09",
+                7386.65
+              ],
+              [
+                "2026-06-10",
+                7266.99
+              ],
+              [
+                "2026-06-11",
+                7394.3
+              ],
+              [
+                "2026-06-12",
+                7431.46
+              ],
+              [
+                "2026-06-15",
+                7554.29
+              ],
+              [
+                "2026-06-16",
+                7511.35
+              ],
+              [
+                "2026-06-17",
+                7420.1
+              ],
+              [
+                "2026-06-18",
+                7500.58
+              ],
+              [
+                "2026-06-22",
+                7472.79
+              ],
+              [
+                "2026-06-23",
+                7365.46
+              ],
+              [
+                "2026-06-24",
+                7358.22
+              ],
+              [
+                "2026-06-25",
+                7357.49
+              ],
+              [
+                "2026-06-26",
+                7354.02
+              ],
+              [
+                "2026-06-29",
+                7440.43
+              ],
+              [
+                "2026-06-30",
+                7499.36
+              ],
+              [
+                "2026-07-01",
+                7483.23
+              ],
+              [
+                "2026-07-02",
+                7483.24
+              ],
+              [
+                "2026-07-06",
+                7537.43
+              ],
+              [
+                "2026-07-07",
+                7503.85
+              ],
+              [
+                "2026-07-08",
+                7482.71
+              ],
+              [
+                "2026-07-09",
+                7543.64
+              ],
+              [
+                "2026-07-10",
+                7575.39
+              ]
+            ]
+          }
+        ],
+        "source": "S&P 500 via Yahoo Finance (^GSPC)"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Jul 5",
+      "Jul 12"
+    ],
+    "series": {
+      "tech_policy": [
+        5,
+        6
+      ],
+      "ai_agents": [
+        5,
+        8
+      ],
+      "compute_energy": [
+        1,
+        0
+      ],
+      "geopolitics": [
+        2,
+        2
+      ],
+      "labor_ai": [
+        1,
+        2
+      ],
+      "markets": [
+        1,
+        1
+      ]
+    }
+  },
+  "market_moves": [],
+  "commodities": {
+    "as_of": "week ending July 10",
+    "min_change": 4.0,
+    "headline": "Crude and grains rebound in a broad commodity bid.",
+    "summary": "Commodities turned broadly higher after weeks of decline. Crude rebounded, with Brent up more than five percent, as the market steadied and demand held through the summer. Grains rallied hard, corn up more than five percent and wheat over four, on Chinese buying and a European heatwave that threatens to cut French corn output by roughly a third. Natural gas was the exception, off almost seven percent. The return of a broad bid to raw materials is a mild inflationary tilt, and it lands just before the Federal Reserve meets.",
+    "items": [
+      {
+        "name": "Corn",
+        "level": "$4.49",
+        "change": "+5.6%"
+      },
+      {
+        "name": "Brent crude",
+        "level": "$75.79",
+        "change": "+5.6%"
+      },
+      {
+        "name": "WTI crude",
+        "level": "$71.59",
+        "change": "+4.2%"
+      },
+      {
+        "name": "Wheat",
+        "level": "$6.16",
+        "change": "+4.2%"
+      },
+      {
+        "name": "Soybeans",
+        "level": "$11.74",
+        "change": "+3.7%"
+      },
+      {
+        "name": "Copper",
+        "level": "$6.28/lb",
+        "change": "+2.6%"
+      },
+      {
+        "name": "Gold",
+        "level": "$4,113",
+        "change": "+0.0%"
+      },
+      {
+        "name": "Silver",
+        "level": "$60.06/oz",
+        "change": "-1.0%"
+      },
+      {
+        "name": "Natural gas",
+        "level": "$2.98",
+        "change": "-6.7%"
+      }
+    ],
+    "chart": {
+      "title": "WTI crude, front-month continuous",
+      "subtitle": "Daily close, dollars a barrel, May 11 to Jul 10",
+      "suffix": "",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-07-06",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "WTI crude, front-month continuous",
+          "points": [
+            [
+              "2026-05-11",
+              98.07
+            ],
+            [
+              "2026-05-12",
+              102.18
+            ],
+            [
+              "2026-05-13",
+              101.02
+            ],
+            [
+              "2026-05-14",
+              101.17
+            ],
+            [
+              "2026-05-15",
+              105.42
+            ],
+            [
+              "2026-05-18",
+              108.66
+            ],
+            [
+              "2026-05-19",
+              107.77
+            ],
+            [
+              "2026-05-20",
+              98.26
+            ],
+            [
+              "2026-05-21",
+              96.35
+            ],
+            [
+              "2026-05-22",
+              96.6
+            ],
+            [
+              "2026-05-26",
+              93.89
+            ],
+            [
+              "2026-05-27",
+              88.68
+            ],
+            [
+              "2026-05-28",
+              88.9
+            ],
+            [
+              "2026-05-29",
+              87.36
+            ],
+            [
+              "2026-06-01",
+              92.16
+            ],
+            [
+              "2026-06-02",
+              93.76
+            ],
+            [
+              "2026-06-03",
+              96.02
+            ],
+            [
+              "2026-06-04",
+              93.04
+            ],
+            [
+              "2026-06-05",
+              90.54
+            ],
+            [
+              "2026-06-08",
+              91.3
+            ],
+            [
+              "2026-06-09",
+              88.2
+            ],
+            [
+              "2026-06-10",
+              90.03
+            ],
+            [
+              "2026-06-11",
+              87.71
+            ],
+            [
+              "2026-06-12",
+              84.88
+            ],
+            [
+              "2026-06-15",
+              80.75
+            ],
+            [
+              "2026-06-16",
+              76.05
+            ],
+            [
+              "2026-06-17",
+              76.79
+            ],
+            [
+              "2026-06-18",
+              76.6
+            ],
+            [
+              "2026-06-22",
+              74.82
+            ],
+            [
+              "2026-06-23",
+              73.21
+            ],
+            [
+              "2026-06-24",
+              70.34
+            ],
+            [
+              "2026-06-25",
+              71.92
+            ],
+            [
+              "2026-06-26",
+              69.23
+            ],
+            [
+              "2026-06-29",
+              70.75
+            ],
+            [
+              "2026-06-30",
+              69.5
+            ],
+            [
+              "2026-07-01",
+              68.58
+            ],
+            [
+              "2026-07-02",
+              68.69
+            ],
+            [
+              "2026-07-06",
+              68.55
+            ],
+            [
+              "2026-07-07",
+              70.44
+            ],
+            [
+              "2026-07-08",
+              73.52
+            ],
+            [
+              "2026-07-09",
+              72.08
+            ],
+            [
+              "2026-07-10",
+              71.41
+            ]
+          ]
+        }
+      ],
+      "source": "WTI crude, front-month continuous via Yahoo Finance (CL=F)"
+    }
+  },
+  "across_sources": {
+    "github_theme": "AI meeting assistants and agent tooling",
+    "github": [
+      {
+        "title": "Zackriya-Solutions/meetily",
+        "url": "https://github.com/Zackriya-Solutions/meetily"
+      },
+      {
+        "title": "usestrix/strix",
+        "url": "https://github.com/usestrix/strix"
+      },
+      {
+        "title": "alibaba/page-agent",
+        "url": "https://github.com/alibaba/page-agent"
+      },
+      {
+        "title": "openai/codex-plugin-cc",
+        "url": "https://github.com/openai/codex-plugin-cc"
+      },
+      {
+        "title": "asgeirtj/system_prompts_leaks",
+        "url": "https://github.com/asgeirtj/system_prompts_leaks"
+      }
+    ]
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "The AI agent is the new insider threat.",
+    "summary": "As coding agents gain real access, they are becoming the softest way in. This week researchers showed a single public bug report could steer GitHub's AI agent into leaking private repositories, the classic trap of an assistant with broad read access, untrusted input, and a way out. It follows the prior week's hidden fingerprinting inside a popular coding tool. The more these agents can do, the more their permissions are the attack surface.",
+    "links": [
+      {
+        "points": "534",
+        "title": "GitLost: we tricked GitHub's AI agent into leaking private repos (The Register)",
+        "url": "https://www.theregister.com/security/2026/07/07/github_ai_agent_leaks_private_repos/5267924"
+      },
+      {
+        "points": "534",
+        "title": "A public GitHub issue could trick GitHub's AI into leaking code (The Hacker News)",
+        "url": "https://thehackernews.com/2026/07/public-github-issue-could-trick-github.html"
+      }
+    ]
+  },
+  "watch_next": [
+    {
+      "when": "July 20",
+      "event": "US Section 301 tariff deadline",
+      "note": "A decision could set proposed duties near twelve percent on dozens of countries, widening the tariff campaign."
+    },
+    {
+      "when": "July 28-29",
+      "event": "Next Federal Reserve meeting",
+      "note": "With commodities firming and the dot plot pointing to a hike, this is the meeting to watch for the first increase."
+    },
+    {
+      "when": "By mid-August",
+      "event": "US-Iran memorandum window",
+      "note": "The sixty-day clock keeps running without an implementing deal, and the Strait of Hormuz stays the pressure point."
+    },
+    {
+      "when": "Ongoing",
+      "event": "GPT-5.6 and Grok 4.5 in the EU",
+      "note": "Both shipped outside the European Union first; watch when and how they clear the bloc's rules."
+    }
+  ],
+  "bsig_watch": [
+    {
+      "trend": "AI datacenter power demand",
+      "why_exponential": "Cloud capital spending keeps compounding, pulling forward years of electricity demand and repricing power and nuclear faster than analysts expected.",
+      "watch": "Power-capacity price spikes, higher capex guidance, and nuclear restarts for data centers.",
+      "expressions": "Constellation, Vistra, and other power and nuclear operators.",
+      "bsig_ref": "AE-1 / AE-2 / AE-3",
+      "status": "active regime",
+      "new": false
+    },
+    {
+      "trend": "The AI margin question",
+      "why_exponential": "Cheap open-weights models and aggressively priced new entrants are testing whether the fat gross margins of closed AI services can hold. Grok 4.5 shipped this week at roughly sixty percent below comparable frontier prices, and the 'margin collapse' argument went viral.",
+      "watch": "Price cuts on frontier models, open-weights parity on hard benchmarks, and any disclosure of real inference margins.",
+      "expressions": "Frontier labs, open-weights model makers, and custom-silicon makers.",
+      "bsig_ref": "AS-B",
+      "status": "escalating",
+      "new": true
+    },
+    {
+      "trend": "Sovereign GPU scramble",
+      "why_exponential": "Governments are now ordering compute at national scale, including Saudi Arabia's 2,200-megawatt HUMAIN project, the European Union's planned gigafactories, and India's 100,000-GPU program. This demand sits on top of existing cloud demand and creates competition for supply.",
+      "watch": "Government announcements of national AI computing projects and the supply conflicts they create.",
+      "expressions": "Nvidia and national power and data-center projects.",
+      "bsig_ref": "AS-C",
+      "status": "event-driven",
+      "new": false
+    },
+    {
+      "trend": "Crypto leverage & dry powder",
+      "why_exponential": "Leverage in crypto futures and stablecoin dry powder swing sharply, and extreme readings often precede reversals.",
+      "watch": "Extreme futures leverage, or an unusually large stablecoin pile.",
+      "expressions": "Bitcoin, Ether, and Coinbase.",
+      "bsig_ref": "1E-1 / 1E-2",
+      "status": "watch (crypto risk-off)",
+      "new": false
+    },
+    {
+      "trend": "Resource-scarcity chains",
+      "why_exponential": "Heat is rippling into markets again. A European heatwave threatens to cut French corn output by roughly a third and pushed grains sharply higher this week, the same water and power stress that can also slow chip fabrication and strain the grid.",
+      "watch": "Heat and drought deep enough to keep lifting grain prices or cut power output, and water limits that slow chip factories.",
+      "expressions": "Grain prices, natural gas, and water-stressed chipmakers.",
+      "bsig_ref": "AH-1 / AH-2",
+      "status": "escalating",
+      "new": true
+    },
+    {
+      "trend": "Device attestation as a gatekeeper",
+      "why_exponential": "Apps and services increasingly demand cryptographic proof that your device runs 'trusted', unmodified software before they will run at all. This week Volkswagen began silently blocking roughly half a million GrapheneOS users through Google's Play Integrity checks, the same week GrapheneOS shipped its Android 17 port, sharpening the conflict between hardened, user-controlled devices and ecosystems that lock them out.",
+      "watch": "More apps enforcing Play Integrity-style attestation, and lawmakers mandating message-scanning or age verification.",
+      "expressions": "GrapheneOS, Google Play Integrity, and message-scanning law.",
+      "bsig_ref": "",
+      "status": "watch (digital rights)",
+      "new": false
+    },
+    {
+      "trend": "Robotaxis hit the regulation wall",
+      "why_exponential": "As autonomous fleets scale from surface streets onto freeways, safety incidents draw their first large recalls. Waymo recalled about 3,900 robotaxis this week after thirteen cases of cars driving into freeway construction zones.",
+      "watch": "More NHTSA recalls and freeway-service limits as fleets expand.",
+      "expressions": "Waymo, Tesla robotaxi, and NHTSA.",
+      "bsig_ref": "",
+      "status": "watch (autonomy)",
+      "new": false
+    }
+  ],
+  "structural_regimes": [
+    {
+      "name": "The AI margin question",
+      "direction": "opening up",
+      "read": "The economics of AI became the argument of the week. xAI shipped Grok 4.5 at roughly sixty percent below comparable frontier input prices, and a viral thesis held that cheap open-weights models will collapse the fat gross margins of closed AI services. The rebuttal, that inference is quietly profitable even at low prices, is unproven either way. What is clear is that price, not just capability, is now the battleground.",
+      "basket": [
+        {
+          "metric": "Grok 4.5 pricing",
+          "value": "~$2 / $6 per million tokens, well below comparable models",
+          "url": "https://techcrunch.com/2026/07/08/spacexai-releases-grok-4-5-which-elon-describes-as-an-opus-class-model/"
+        },
+        {
+          "metric": "GLM 5.2",
+          "value": "MIT-licensed open weights near closed-source coding scores",
+          "url": "https://the-decoder.com/zhipu-ais-glm-5-2-closes-in-on-closed-source-leaders-in-coding-marathons/"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Global rearmament",
+      "direction": "spending ratchets up",
+      "read": "The West put money behind its security worries. At the NATO summit in Ankara on July 7 and 8, allies reaffirmed a target of five percent of GDP on defense by 2035 and committed about seventy billion euros in military aid to Ukraine for 2026, with the US offering a production license for Patriot interceptors. NATO says European members and Canada have added more than a hundred and thirty billion dollars of defense investment since last year. Rearmament is now a durable driver of budgets and industrial policy, and it runs straight into the critical-minerals squeeze.",
+      "basket": [
+        {
+          "metric": "NATO defense target (Ankara, July 7-8)",
+          "value": "reaffirmed 5% of GDP by 2035; >$139B added since 2025",
+          "url": "https://www.nato.int/en/news-and-events/events/2026/07/overview---2026-nato-summit-in-ankara-"
+        },
+        {
+          "metric": "Ukraine military aid for 2026",
+          "value": "~EUR 70 billion pledged; US to license Patriot production",
+          "url": "https://www.aljazeera.com/news/2026/7/8/nato-pledges-70-billion-euros-for-ukraine-as-trump-praises-peace-progress"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Digital ownership and the right to repair",
+      "direction": "contested in courts and regulators",
+      "read": "Who controls what you buy became a live legal question. The FTC and five states settled with John Deere on July 8, binding it for ten years to give farmers and independent repair shops the same tools and software it gives its dealers, a rare win for buyers. It cuts against the drift the other way, where a purchase increasingly buys a revocable license, as Sony's move to end physical discs for new games in 2028 underlined. Ownership is being renegotiated, sometimes toward the buyer and sometimes away.",
+      "basket": [
+        {
+          "metric": "John Deere / FTC settlement (July 8)",
+          "value": "10-year right-to-repair order; FTC plus 5 states; $1M to the states",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair"
+        },
+        {
+          "metric": "Sony PlayStation",
+          "value": "physical-disc production for new games ends 2028",
+          "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/"
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Trade fragmentation",
+      "direction": "negotiated, not headlong",
+      "read": "The US let USMCA roll on without renewal at the July 1 review, a new US-Europe deal capped most tariffs at fifteen percent, and China signaled cuts to US grain tariffs; a Section 301 decision is due July 20.",
+      "basket": [
+        {
+          "metric": "US-Europe trade deal",
+          "value": "15% ceiling on most EU goods, effective July 1; USMCA not renewed",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Compute hits the power wall",
+      "direction": "heat makes it worse",
+      "read": "A US heatwave strained the grid, and multi-year substation lead times are pushing AI developers to bring their own power, much of it natural gas.",
+      "basket": [
+        {
+          "metric": "Substation lead times",
+          "value": "3-5 years, driving 'bring your own power'",
+          "url": "https://www.helpnetsecurity.com/2026/07/07/ai-data-centers-demand-expansion/"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Global monetary tightening",
+      "direction": "on hold, hike still on the table",
+      "read": "Markets priced roughly a four-in-five chance the Fed holds in late July, though this week's commodity bid revived the inflation question.",
+      "basket": [
+        {
+          "metric": "July FOMC odds",
+          "value": "~78% hold / ~22% hike; median 2026 dot ~3.8%",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Labor and AI displacement",
+      "direction": "reaching creative and engineering teams",
+      "read": "Microsoft cut about half of the game studio id Software, roughly 136 roles, hitting its engine and visual-effects teams hardest as part of the largest restructure in Xbox's history.",
+      "basket": [
+        {
+          "metric": "id Software",
+          "value": "~136 roles cut (about half the studio)",
+          "url": "https://www.gamedeveloper.com/business/report-around-half-of-the-id-software-team-have-been-laid-off"
+        }
+      ],
+      "spotlight": false
+    }
+  ]
+}

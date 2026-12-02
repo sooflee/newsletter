@@ -1,0 +1,4 @@
+{
+  "schema_version": 1,
+  "note": "Structured state for 'The Current Regime'. Each issue records a state per regime so week-over-week diffs are computable. Regimes can change; that change is the product."
+}

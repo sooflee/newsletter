@@ -3,7 +3,7 @@
 Fill in the angle-bracket fields, save it to the scratch directory, and tell each agent to read
 it first. Then add the lane-specific part: what the lane covers, its state space and last
 state, the lane rule (who led the last two issues), coverage debts it must pay, and the leads
-from next-issue.md and the HN top 100 it should verify.
+from notes/next-issue.md and the HN top 100 it should verify.
 
 ---
 
@@ -13,8 +13,8 @@ Today is <date>. You are researching one lane of a weekly newsletter for develop
 professionals. Repo: <repo path> (read-only for you; do NOT edit repo files).
 Useful context, read what you need:
 - The previous issue's object for tone and shape:
-  `python3 -c "import json;print(json.dumps(json.load(open('regime_state.json'))['issues'][-1],indent=1,ensure_ascii=False))"`
-- Seed notes for this issue: next-issue.md
+  `PYTHONPATH=src python3 -c "import json; from current_regime import state; print(json.dumps(state.last_issue(), indent=1, ensure_ascii=False))"`
+- Seed notes for this issue: notes/next-issue.md
 - The week's HN top 100 (points, title, url): <SCRATCH>/hn_top100.txt
 - Feed pull: <SCRATCH>/sources.txt and <SCRATCH>/deepdive.txt
 

@@ -1,0 +1,1126 @@
+{
+  "id": "22",
+  "week": "2026-11-02/2026-11-08",
+  "date": "2026-11-08",
+  "date_label": "November 2 – 8, 2026",
+  "partial": false,
+  "index_title": "Democrats win the House and the Senate, ending unified Republican control of Congress after just two years.",
+  "dek": "Gina Hinojosa unseated Greg Abbott in Texas, and voters backed data-centre limits in 40 of 41 local measures as early turnout ran 34 percent above 2022.",
+  "lede": "",
+  "brief": [
+    {
+      "lane": "AI & compute",
+      "anchor": "ai",
+      "line": "Voters backed data-centre limits in 40 of 41 ballot measures, and OpenAI promised not to ask local officials to sign non-disclosure agreements."
+    },
+    {
+      "lane": "Science & frontier",
+      "anchor": "deep-dive",
+      "line": "A PSI system running a non-public Anthropic model proved a quantum-computing conjecture open since 2008, and Lean checked every step."
+    },
+    {
+      "lane": "Geopolitics",
+      "anchor": "geopolitics",
+      "line": "Democrats won the House and the Senate, while Trump said $4 billion in aid to Israel ends in 2027 and Eisenkot won the mandate to govern."
+    },
+    {
+      "lane": "Markets",
+      "anchor": "markets",
+      "line": "The Nasdaq fell 5.5 percent in a day as the chip index lost 12.3 percent, and Brent fell 8.7 percent on the election result."
+    },
+    {
+      "lane": "Privacy and digital rights",
+      "anchor": "wildcard",
+      "line": "Claude Code wrote 1,379 real secrets into 1,122 public GitHub files when developers chose 'don't ask again'."
+    }
+  ],
+  "regimes": {
+    "ai_compute": {
+      "state": "consolidation",
+      "headline": "Voters in 40 of 41 local ballot measures put a gate in front of data centres.",
+      "summary": "Voters backed limits on data centres in 40 of 41 local ballot measures on November 3, including five outright bans, and 56 percent of voters in CNBC's voter poll called data centres a major factor in their decision. Two days later the Philadelphia semiconductor index fell 12.25 percent, its worst session since March 2020, as Qualcomm guided lower and investors read the Democratic sweep as slower permitting. OpenAI published a community compact on November 5 promising no non-disclosure agreements with public officials and full payment of its own power costs. Anthropic's IPO buyers discussed a valuation of $1.2 trillion to $1.3 trillion by November 6, down from the $1.5 trillion buyers had been expecting, and Nvidia's board opened an investigation into a foreign intelligence effort aimed at Jensen Huang.",
+      "implication": "The one measure that went the industry's way was in Harwood, North Dakota, where 24.4 percent voted for the extra review requirement and 75.6 percent voted against it. Of the 27 restrictions that passed, five were outright bans and 12 were partial bans.",
+      "evidence": [
+        "Ballotpedia counted 41 local data-centre contests in 10 states; voters backed restrictions or rejected pro-development measures in 40. The 27 restricting measures approved were five full bans, 12 partial bans, three six-month moratoriums, two zoning applications, two non-binding opposition measures, two voter-approval requirements and one financial-guarantee measure. The sole loss was Harwood, North Dakota, at 24.4 percent.",
+        "Semafor reported more than 30 localities across nine states voting for moratoriums, bans and other measures, including a charter ban in Edgewater, Florida, and constraints on hyperscalers seeking tax breaks in Perry, Ohio. Democrats in more than 130 federal and gubernatorial races aired anti-data-centre or anti-tech ads.",
+        "CNBC's voter poll found 56 percent called data centres a major factor in their decision. The service said 41 measures were on ballots in 10 states and Ohio alone had 21.",
+        "November 5: Nasdaq Composite -5.52 percent to 24,315.00, S&P 500 -4.36 percent to 7,353.73, PHLX Semiconductor Index -12.25 percent, SMH -11.21 percent. Nvidia -9.26 percent to $181.60, Micron -17.46, AMD -17.26. Qualcomm had guided lower after the close on November 4, with the memory shortage squeezing supply and costs. Arm's revenue outlook came in slightly above estimates, though memory pricing was dragging its phone royalties.",
+        "OpenAI's National Community Compact, published November 5, says that for company-owned data centres it will avoid non-disclosure agreements with public officials, publish construction plans, seek community input and pay the full cost of power. Chief Global Affairs Officer Chris Lehane said the policy had been in the works since August.",
+        "Bloomberg reported on November 6 that Anthropic IPO buyers were discussing a $1.2 trillion to $1.3 trillion valuation, with some weighing $1.1 trillion, against the $1.5 trillion buyers had been expecting; October talk had run as high as $2 trillion. The price range was not set until November 10, after the week.",
+        "Nvidia's board said on November 8 that it was opening an independent investigation 'in light of recent reporting that founder and CEO Jensen Huang has been the target of a foreign intelligence effort'. It said it had no reason to believe national security or company secrets were compromised. Huang's staff email the same day admitted an affair and said he would cooperate.",
+        "Kimi K3.1 Pro's full weights shipped by November 4: 2.8 trillion total parameters, 104 billion active, a 1,048,576-token context, and a custom licence requiring a separate agreement for model-as-a-service businesses above $20 million in rolling annual revenue. Moonshot said it removed cyber data from the open release, cutting its internal exploit benchmark from 90.5 to 81.0.",
+        "Apiiro found 1,379 real secrets in 1,122 public copies of Claude Code's permission file, part of 2,539 secrets across 1,994 repositories. Anthropic's Boris Cherny said the file is meant to stay local and is gitignored when Claude creates it, so the exposed copies were manually created and checked in; Apiiro says a commit Claude co-authored changed the file in 539 of the 1,105 repositories with a real secret that it traced.",
+        "Microsoft Research's AI Frontiers group, about 50 people, was folded into Microsoft AI in early September, and John Langford wrote on November 6 that he had left and that every other founding leader appeared to have done the same. He described the new leadership's philosophy as 'scaling, and aggressively not research'."
+      ],
+      "links": [
+        {
+          "points": 350,
+          "title": "US voters roundly reject data centres in ballot measures (Semafor, November 4)",
+          "url": "https://www.semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures"
+        },
+        {
+          "points": 0,
+          "title": "AI meltdown: Nvidia and Qualcomm drop more than 9%, pushing Nasdaq to worst day since April 2025 (CNBC, November 5)",
+          "url": "https://www.cnbc.com/2026/11/05/qualcomm-earnings-chip-stocks-election.html"
+        },
+        {
+          "points": 322,
+          "title": "Anthropic IPO buyers see a valuation as low as $1.1 trillion (Bloomberg, November 6)",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout"
+        },
+        {
+          "points": 493,
+          "title": "Statement from the Nvidia board of directors (Nvidia, November 8)",
+          "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors"
+        },
+        {
+          "points": 0,
+          "title": "OpenAI pledges to halt NDAs in a new data-centre policy (CNBC, November 5)",
+          "url": "https://www.cnbc.com/2026/11/05/openai-to-pay-for-data-center-power-after-election-shows-ai-concern.html"
+        }
+      ],
+      "chart": {
+        "title": "Chips give back the election bounce",
+        "subtitle": "VanEck Semiconductor ETF, daily close, dollars, October 12 to November 6",
+        "prefix": "$",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-11-02",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-10-12",
+                590.99
+              ],
+              [
+                "2026-10-13",
+                588.12
+              ],
+              [
+                "2026-10-14",
+                564.74
+              ],
+              [
+                "2026-10-15",
+                558.84
+              ],
+              [
+                "2026-10-16",
+                539.79
+              ],
+              [
+                "2026-10-19",
+                548.46
+              ],
+              [
+                "2026-10-20",
+                546.36
+              ],
+              [
+                "2026-10-21",
+                556.7
+              ],
+              [
+                "2026-10-22",
+                523.35
+              ],
+              [
+                "2026-10-23",
+                527.2
+              ],
+              [
+                "2026-10-26",
+                541.62
+              ],
+              [
+                "2026-10-27",
+                557.98
+              ],
+              [
+                "2026-10-28",
+                567.67
+              ],
+              [
+                "2026-10-29",
+                561.67
+              ],
+              [
+                "2026-10-30",
+                522.49
+              ],
+              [
+                "2026-11-02",
+                508.31
+              ],
+              [
+                "2026-11-03",
+                518.52
+              ],
+              [
+                "2026-11-04",
+                504.27
+              ],
+              [
+                "2026-11-05",
+                447.73
+              ],
+              [
+                "2026-11-06",
+                463.96
+              ]
+            ]
+          }
+        ],
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/SMH"
+      }
+    },
+    "deep_dive": {
+      "domain": "Science & frontier",
+      "state": "accelerating",
+      "headline": "A PSI system running a non-public Anthropic model proves a quantum conjecture open since 2008.",
+      "summary": "Physical Superintelligence said on November 6 that a research system it built, running a non-public Anthropic model, found a proof of the Aaronson-Ambainis conjecture on the third day of its run. Lean, a proof assistant that checks every step, accepted the proof, and the system then improved the result twice, with Lean accepting the final version. The conjecture concerns whether quantum computers can be exponentially faster than ordinary ones on random inputs, and proving it establishes that they cannot save exponentially many queries without structure. Guy Blanc, Jordan Docter, Carmen Strassle and Li-Yang Tan of Stanford, who proved a special case in August, called it 'a huge result'. The European Space Agency's Hera spacecraft also sent its first close-up of the Didymos system from 60 kilometres.",
+      "implication": "PSI credits David Turturean, a member of technical staff, with developing the research system, scoping the problem and reviewing the draft, and Jim Halverson, an advisor, with auditing the proof.",
+      "evidence": [
+        "PSI, a lab that calls itself Physical Superintelligence, says the run used instances of a non-public Anthropic model on its own infrastructure. It had a complete proof during the third day, and the system later improved the result twice. The paper and Lean proofs are public on GitHub.",
+        "The conjecture of Scott Aaronson and Andris Ambainis dates to 2008. It concerns the influence of a bit in a bounded polynomial: if the conjecture holds, an ordinary computer can predict a quantum computer's acceptance probability on random inputs with at most polynomially more queries.",
+        "Blanc, Docter, Strassle and Tan proved the conjecture's prediction for quantum algorithms that read their input in a fixed number of parallel rounds, in a paper posted in August 2026. They have since read PSI's proof and are writing a shorter exposition for experts.",
+        "The proof builds on a plan by Shachar Lovett and Jiapeng Zhang, replacing the one inequality they left as a conjecture with a new inequality proved in the manuscript. It also uses David Reimer's Butterfly Lemma and results of Agarwal and Ben-David, Kulkarni and Tal, and Filmus, Hatami, Keller and Lifshitz.",
+        "Separately, METR reported on November 5 that Anthropic's models improved about 1.9 times faster in the year to October 2026 than in the years before October 2025, roughly two years of progress in one. Its 95 percent confidence interval ran 1.5 to 2.8, it guessed that perhaps 80 percent of the current acceleration came from AI, and it saw no convincing bottleneck to further compounding over the next year, though it warned it may be missing some. It said Anthropic redacted a majority of the evidence it found most informative.",
+        "The European Space Agency's Hera spacecraft sent its first close-up of the Didymos system on November 5 from 60 kilometres, 196.8 million kilometres from Earth. Didymos is about 780 metres across and Dimorphos 151 metres; the 2022 DART impact shortened Dimorphos's orbit by 33 minutes, plus or minus one.",
+        "The FDA granted accelerated approval on November 5 to amivantamab plus hyaluronidase for recurrent or metastatic head and neck cancer after platinum and anti-PD-(L)1 therapy. The trial of single-agent amivantamab had a primary efficacy population of 102 patients, an overall response rate of 42 percent, 95 percent confidence interval 32 to 52, and 56 percent of responders lasting at least six months.",
+        "Orbital launch attempts were running slightly behind last year's pace in early November, according to Flight Atlas, so physical throughput is flat while software capability compounds."
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "A proof of the Aaronson-Ambainis conjecture (PSI, November 6)",
+          "url": "https://psi.inc/research/aaronson-ambainis/"
+        },
+        {
+          "points": 0,
+          "title": "Proofs and Lean formalisation (Physical Superintelligence, GitHub, November 6)",
+          "url": "https://github.com/physical-superintelligence/aaronson-ambainis"
+        },
+        {
+          "points": 0,
+          "title": "Independent assessment of AI R&D acceleration at Anthropic (METR, November 5)",
+          "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+        },
+        {
+          "points": 0,
+          "title": "Hera's first close-up view of the Didymos asteroids (ESA, November 5)",
+          "url": "https://www.esa.int/sl/articles/about-us/directorates/operations/space-safety/hera/hera-s-first-close-up-view-of-didymos-asteroids"
+        },
+        {
+          "points": 0,
+          "title": "FDA grants accelerated approval to amivantamab for head and neck cancer (FDA, November 5)",
+          "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and"
+        },
+        {
+          "points": 382,
+          "title": "AI is dramatically accelerating AI research right now (Planned Obsolescence, November 6)",
+          "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai"
+        }
+      ]
+    },
+    "geopolitics": {
+      "state": "elevated",
+      "headline": "Democrats win the House and the Senate, and five Republican governorships fall.",
+      "summary": "Democrats won the House and the Senate in the midterm elections on November 3 and flipped five Republican governorships, with more than 61 million ballots cast before election day, 34 percent above 2022. Politico reported the party passed 250 House seats after two Republican incumbents lost. On election day Trump said the United States would stop providing $4 billion a year in military aid to Israel in 2027 and sell it arms instead, telling Fox News: 'You can consider it barter.' President Isaac Herzog announced on November 8 that 67 of the 120 Knesset members had recommended Gadi Eisenkot, handing him 28 days to form a government. In Bangladesh a wage protest left more than 50 hurt, including police and journalists, and South Africa's ANC fell to 31.8 percent in local elections.",
+      "implication": "Herzog's office said one seven-member faction made no recommendation; the coalition clock gives Eisenkot four weeks, with a possible two-week extension.",
+      "evidence": [
+        "NPR reported on November 4 that Democrats won the House and the Senate; 62 percent of voters in the network/AP voter poll disapproved of Trump and two-thirds said his policies made economic conditions worse. Axios reported five governorships flipped (Georgia, Iowa, Nevada, Ohio, Texas) and that Democrats were set to flip 12 legislative chambers, break five Republican trifectas and 11 supermajorities.",
+        "Politico reported on November 5 that Democrats passed 250 House seats for the first time since 2008, after Mike Turner and NRCC chair Richard Hudson lost. Republicans spent more than $413 million on the Texas Senate race and lost it. More than 61 million ballots were cast before election day, 34 percent above 2022, per NPR and the University of Florida Election Lab.",
+        "Trump told Fox News by phone on November 3 that the US would stop providing $4 billion a year in aid to Israel in 2027 but would sell arms instead: 'You can consider it barter. You can consider military aid or cash... we give them $4 billion of things and money, and they don't need it.' The AP notes the US provided at least $21.7 billion in military assistance to Israel after October 2023.",
+        "The war continued through the election: US 'defensive' strikes hit Iranian positions on Qeshm Island on November 2, Iran's Mohsen Rezaei rejected a US counterproposal on November 3, Trump confirmed 'minor' strikes on November 6, and the IRGC lifted its self-declared 2,000-kilometre missile-range cap on November 7.",
+        "More than 50 people, including police and four journalists, were injured when police used tear gas and rubber bullets on garment workers at Savar on November 4. Workers are demanding a monthly minimum of Tk 30,000 against Tk 12,500; more than 500 factories shut at the peak, with operations disrupted at about 680 and the wage board agreed in principle to a raise without naming a figure.",
+        "South Africa's ANC fell to 31.8 percent nationally with 80 percent counted, almost 14 points below 2021, while the DA took 24.1 percent and Zuma's MK 9.3 percent on turnout of 54.5 percent. The ANC was projected to lose its status as the largest party in Gauteng and KwaZulu-Natal.",
+        "The Knesset results were certified on November 4, inside the week, and the Knesset was sworn in on November 10, after it. Netanyahu remains caretaker prime minister until a government is formed."
+      ],
+      "items": [
+        {
+          "title": "Democrats win the House and Senate, six takeaways (NPR, November 4)",
+          "url": "https://www.npr.org/2026/11/04/nx-s1-6022216/midterms-democrats-trump-republicans-analysis",
+          "comment": "Democrats won both chambers and five governorships, and 62 percent of voters in the network and AP voter poll disapproved of Trump, with two-thirds saying his policies made economic conditions worse. The result was a verdict on a president, and the president lost."
+        },
+        {
+          "title": "Trump says the US will halt $4 billion in aid to Israel as it shifts to selling weapons (AP via KCRA, November 3)",
+          "url": "https://www.kcra.com/article/trump-end-israel-aid-2027-military-weapons/74321969",
+          "comment": "Trump said the US will stop providing $4 billion a year in aid in 2027 and sell Israel arms instead, calling it 'barter'. The announcement came on election day, while US aircraft were still striking Iran."
+        },
+        {
+          "title": "Israel's president picks Gadi Eisenkot to form a government (ABC News Australia, November 8)",
+          "url": "https://www.abc.net.au/news/2026-11-08/israel-president-prime-minister-government-picked-eisenkot/107360472",
+          "comment": "Herzog's office said 67 of the 120 Knesset members recommended Eisenkot against 46 for Netanyahu, with one seven-member faction declining to recommend anyone. Eisenkot has 28 days, extendable by 14, to build a coalition; the Arab-led parties hold a record 19 seats and Yisrael Beiteinu says it will not sit with them."
+        },
+        {
+          "title": "Over 50 injured as garment workers clash with police in Savar (Financial Express, November 4)",
+          "url": "https://thefinancialexpress.com.bd/national/over-50-injured-as-garment-workers-clash-with-police-in-savar",
+          "comment": "Police used tear gas and rubber bullets on workers demanding a monthly minimum of Tk 30,000 against Tk 12,500, and more than 500 factories shut at the peak, with operations disrupted at about 680. The wage board agreed in principle to a raise without naming a figure, so the protests continued."
+        },
+        {
+          "title": "ANC faces a bruising defeat in South Africa's local elections (Guardian, November 6)",
+          "url": "https://www.theguardian.com/world/2026/nov/06/anc-faces-defeat-south-african-local-elections",
+          "comment": "The ANC fell to 31.8 percent with 80 percent counted, almost 14 points below 2021, and was projected to lose its status as the largest party in Gauteng and KwaZulu-Natal. The DA took 24.1 percent and Zuma's MK 9.3 percent on turnout of 54.5 percent, the clearest sign yet that the dominant party has lost its base."
+        }
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "Democrats win the House and Senate, six takeaways (NPR, November 4)",
+          "url": "https://www.npr.org/2026/11/04/nx-s1-6022216/midterms-democrats-trump-republicans-analysis"
+        },
+        {
+          "points": 0,
+          "title": "Democrats reach 250 House seats as Turner and Hudson lose (Politico, November 5)",
+          "url": "https://www.politico.com/live-updates/2026/11/05/congress/democrats-house-250-wins-01152314"
+        },
+        {
+          "points": 0,
+          "title": "Trump says the US will halt $4 billion in aid to Israel as it shifts to selling weapons (AP via KCRA, November 3)",
+          "url": "https://www.kcra.com/article/trump-end-israel-aid-2027-military-weapons/74321969"
+        },
+        {
+          "points": 0,
+          "title": "Israel's president picks Gadi Eisenkot to form a government (ABC News Australia, November 8)",
+          "url": "https://www.abc.net.au/news/2026-11-08/israel-president-prime-minister-government-picked-eisenkot/107360472"
+        },
+        {
+          "points": 0,
+          "title": "Democrats poised to break the Republicans' grip on statehouses (Axios, November 5)",
+          "url": "https://www.axios.com/2026/11/05/2026-midterms-democrats-state-legislatures-trifectas"
+        },
+        {
+          "points": 0,
+          "title": "Over 50 injured as garment workers clash with police in Savar (Financial Express, November 4)",
+          "url": "https://thefinancialexpress.com.bd/national/over-50-injured-as-garment-workers-clash-with-police-in-savar"
+        },
+        {
+          "points": 0,
+          "title": "ANC faces a bruising defeat in South Africa's local elections (Guardian, November 6)",
+          "url": "https://www.theguardian.com/world/2026/nov/06/anc-faces-defeat-south-african-local-elections"
+        }
+      ]
+    },
+    "markets": {
+      "state": "risk-off",
+      "headline": "The midterms break the AI trade, and the Nasdaq falls 5.5 percent in a day.",
+      "summary": "On November 5 the Nasdaq Composite fell 5.52 percent to 24,315.00, its worst day since April 2025, and closed more than 10 percent below its October 6 record, while the S&P 500 fell 4.36 percent and the VIX rose 69.7 percent to 28.18. The Philadelphia semiconductor index fell 12.25 percent: Nvidia lost 9.26 percent, Micron 17.46 and AMD 17.26 after Qualcomm gave weak guidance. The trigger was political as much as industrial, with Democrats winning the House, the Senate and the Texas governorship and removing the political cover for data-centre construction; the Dow had risen 3.03 percent the day before. Brent fell 8.7 percent to $94.62 on November 4 after Vice President JD Vance blamed the war for the party's losses.",
+      "implication": "High-yield spreads ended the week two basis points tighter at 3.42 percent, and the five-year breakeven inflation rate fell 17 basis points to 2.29, so credit and inflation expectations did not confirm the equity panic.",
+      "evidence": [
+        "November 5 closes: S&P 500 -4.36 percent to 7,353.73; Nasdaq Composite -5.52 percent to 24,315.00; Dow -1,833.06 points, or -3.44 percent, to 51,523.06; Russell 2000 -4.45 percent. CNN put the market value lost at about $2.5 trillion. CNBC put the Magnificent Seven down more than $1 trillion and Nvidia down more than $440 billion.",
+        "The trigger: Qualcomm gave weaker guidance after the close on November 4; Democrats swept the House and Senate; Gina Hinojosa beat Greg Abbott in Texas, which Wells Fargo estimates accounts for about 27 percent of planned US data-centre gigawatts; and Bernie Sanders called for a national moratorium. Bank of America's Wamsi Mohan said the sell-off came from lower multiples, not lower earnings estimates.",
+        "November 4: Dow +1,569.40 points, or 3.03 percent, to 53,356.12, its best day since April 9, 2025; S&P 500 +1.58 percent to 7,688.62; Nasdaq +1.44 percent to 25,736.51. Apple closed at a record $354.33 with a market capitalisation above $5.12 trillion.",
+        "Rates, October 30 to November 6: 10-year 4.94 to 4.86 percent, 2-year 4.56 to 4.51, 30-year 5.31 to 5.26, 10-year TIPS 2.60 to 2.63, five-year breakeven 2.46 to 2.29, high-yield OAS 3.44 to 3.42. The 10-year traded at 4.84 percent on November 5, its lowest since September 9.",
+        "Fed pricing: CME FedWatch put a December quarter-point increase at 82.7 percent on November 4, 70.1 percent at midday on November 5 and 76.8 percent on November 6 after payrolls. Richmond Fed President Thomas Barkin and Cleveland Fed President Beth Hammack both spoke on November 5, each backing further hikes at a gradual pace.",
+        "Data: payrolls +165,000 against 59,000 expected, unemployment 4.1 percent, average hourly earnings +0.4 percent on the month and +3.1 percent on the year; August and September revisions added 84,000. ISM manufacturing 55.5 with prices at 75.2, ISM services 54.5, claims 189,000, University of Michigan sentiment 51.0.",
+        "Other central banks: the Bank of England raised Bank Rate 25 basis points to 4.00 percent on an 8-1 vote on November 5, with one member preferring 50 basis points; the Reserve Bank of Australia raised its cash rate to 4.85 percent on November 3.",
+        "The Treasury's quarterly refunding on November 4 offered $125 billion, with $58 billion of 3-year notes, $42 billion of 10-year notes and $25 billion of 30-year bonds to be auctioned on November 9, 10 and 12, all after the week.",
+        "Commodities: January Brent -13.3 percent to $98.32, January WTI -12.3 percent to $89.59, December gold +4.51 percent to $4,074.90, December silver +5.51 percent to $51.803, copper -3.72 percent to $6.218, cocoa -5.47 percent to $5,155."
+      ],
+      "signals": {
+        "trend": "DOWN",
+        "vol": 25.6,
+        "curve_bp": 35,
+        "gdpnow": 3.5,
+        "dollar": "Firmer (102.3)",
+        "credit": "Tighter (3.42%)",
+        "liquidity": "DRAINED",
+        "crypto": "SOFTER"
+      },
+      "links": [
+        {
+          "points": 0,
+          "title": "Nasdaq tumbles into correction territory on an AI tech wreck (CNBC, November 5)",
+          "url": "https://www.cnbc.com/2026/11/04/stock-market-today-live-updates.html"
+        },
+        {
+          "points": 0,
+          "title": "US economy added 165,000 jobs in October; unemployment slips to 4.1 percent (CNBC, November 6)",
+          "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html"
+        },
+        {
+          "points": 0,
+          "title": "Quarterly refunding statement (US Treasury, November 4)",
+          "url": "https://home.treasury.gov/news/press-releases/sb0678"
+        }
+      ],
+      "chart": {
+        "title": "The bond market prices the war out",
+        "subtitle": "Five-year breakeven inflation rate, percent, September 1 to November 6",
+        "suffix": "%",
+        "decimals": 2,
+        "tick_decimals": 1,
+        "highlight_from": "2026-11-02",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "Five-year breakeven",
+            "points": [
+              [
+                "2026-09-01",
+                2.37
+              ],
+              [
+                "2026-09-02",
+                2.35
+              ],
+              [
+                "2026-09-03",
+                2.37
+              ],
+              [
+                "2026-09-04",
+                2.37
+              ],
+              [
+                "2026-09-08",
+                2.4
+              ],
+              [
+                "2026-09-09",
+                2.41
+              ],
+              [
+                "2026-09-10",
+                2.46
+              ],
+              [
+                "2026-09-11",
+                2.4
+              ],
+              [
+                "2026-09-14",
+                2.4
+              ],
+              [
+                "2026-09-15",
+                2.41
+              ],
+              [
+                "2026-09-16",
+                2.35
+              ],
+              [
+                "2026-09-17",
+                2.32
+              ],
+              [
+                "2026-09-18",
+                2.31
+              ],
+              [
+                "2026-09-21",
+                2.33
+              ],
+              [
+                "2026-09-22",
+                2.32
+              ],
+              [
+                "2026-09-23",
+                2.34
+              ],
+              [
+                "2026-09-24",
+                2.33
+              ],
+              [
+                "2026-09-25",
+                2.34
+              ],
+              [
+                "2026-09-28",
+                2.33
+              ],
+              [
+                "2026-09-29",
+                2.34
+              ],
+              [
+                "2026-09-30",
+                2.36
+              ],
+              [
+                "2026-10-01",
+                2.36
+              ],
+              [
+                "2026-10-02",
+                2.37
+              ],
+              [
+                "2026-10-05",
+                2.36
+              ],
+              [
+                "2026-10-06",
+                2.37
+              ],
+              [
+                "2026-10-07",
+                2.37
+              ],
+              [
+                "2026-10-08",
+                2.37
+              ],
+              [
+                "2026-10-09",
+                2.34
+              ],
+              [
+                "2026-10-13",
+                2.33
+              ],
+              [
+                "2026-10-14",
+                2.36
+              ],
+              [
+                "2026-10-15",
+                2.33
+              ],
+              [
+                "2026-10-16",
+                2.37
+              ],
+              [
+                "2026-10-19",
+                2.38
+              ],
+              [
+                "2026-10-20",
+                2.39
+              ],
+              [
+                "2026-10-21",
+                2.4
+              ],
+              [
+                "2026-10-22",
+                2.45
+              ],
+              [
+                "2026-10-23",
+                2.48
+              ],
+              [
+                "2026-10-26",
+                2.47
+              ],
+              [
+                "2026-10-27",
+                2.45
+              ],
+              [
+                "2026-10-28",
+                2.49
+              ],
+              [
+                "2026-10-29",
+                2.47
+              ],
+              [
+                "2026-10-30",
+                2.46
+              ],
+              [
+                "2026-11-02",
+                2.39
+              ],
+              [
+                "2026-11-03",
+                2.39
+              ],
+              [
+                "2026-11-04",
+                2.3
+              ],
+              [
+                "2026-11-05",
+                2.26
+              ],
+              [
+                "2026-11-06",
+                2.29
+              ]
+            ]
+          }
+        ],
+        "source": "Federal Reserve Bank of St. Louis",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Nov 1",
+      "Nov 8"
+    ],
+    "series": {
+      "ai_compute": [
+        19,
+        17
+      ],
+      "geopolitics": [
+        2,
+        1
+      ],
+      "markets": [
+        1,
+        4
+      ]
+    }
+  },
+  "market_moves": [
+    {
+      "market": "Nasdaq Composite",
+      "dir": "down",
+      "detail": "Down 5.52 percent to 24,315.00 on November 5, its worst day since April 2025 and more than 10 percent below its October 6 record. About $2.5 trillion of market value was lost.",
+      "url": "https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges"
+    },
+    {
+      "market": "Brent crude, January contract",
+      "dir": "down",
+      "detail": "Down 8.7 percent to $94.62 on November 4, its lowest settlement since August 31, after Vice President JD Vance blamed the Iran war for the Republican midterm losses. It recovered 3.8 percent to $98.29 on November 5 as tanker attacks continued.",
+      "url": "https://www.cnbc.com/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html"
+    }
+  ],
+  "commodities": {
+    "as_of": "2026-11-06",
+    "min_change": 2.5,
+    "headline": "Brent loses 13 percent on the election as gold and silver gain 4.5 and 5.5 percent.",
+    "summary": "January Brent fell 13.3 percent to $98.32 a barrel in the week to November 6, and January WTI fell 12.3 percent to $89.59, after Vice President JD Vance blamed the Iran war for the Republican midterm losses and traders bet on de-escalation. December gold rose 4.51 percent to $4,074.90 and December silver 5.51 percent to $51.803, a political-risk bid that arrived on November 4, the same day equities rallied. Copper fell 3.72 percent to $6.218 a pound and cocoa 5.47 percent to $5,155 a tonne, the growth side of the same trade. Tanker attacks lifted Brent 3.8 percent on November 5.",
+    "implication": "Eurasia Group cut its estimate of renewed US strikes on Iran to 60 percent from 65 percent and its estimate of a deal to 10 percent from 20 percent during the week.",
+    "items": [
+      {
+        "name": "Brent crude (January)",
+        "level": "98.32",
+        "change": "-13.3%"
+      },
+      {
+        "name": "WTI crude (January)",
+        "level": "89.59",
+        "change": "-12.3%"
+      },
+      {
+        "name": "Gold (December)",
+        "level": "4,074.90",
+        "change": "+4.51%"
+      },
+      {
+        "name": "Silver (December)",
+        "level": "51.803",
+        "change": "+5.51%"
+      },
+      {
+        "name": "Copper (December)",
+        "level": "6.218",
+        "change": "-3.72%"
+      },
+      {
+        "name": "Cocoa (December)",
+        "level": "5,155",
+        "change": "-5.47%"
+      }
+    ],
+    "links": [
+      {
+        "points": 0,
+        "title": "Oil jumps as investors assess the Iran war and tanker attacks (CNBC, November 5)",
+        "url": "https://www.cnbc.com/2026/11/05/oil-falls-for-a-fourth-day-on-expectations-for-lower-risk-of-iran-war-escalation.html"
+      },
+      {
+        "points": 0,
+        "title": "Weekly petroleum status report (EIA, November 4)",
+        "url": "https://www.eia.gov/petroleum/weekly/"
+      }
+    ],
+    "chart": {
+      "title": "Brent loses the war premium",
+      "subtitle": "January Brent futures, daily close, dollars a barrel, October 26 to November 6",
+      "prefix": "$",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-11-02",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "January Brent",
+          "points": [
+            [
+              "2026-10-26",
+              110.74
+            ],
+            [
+              "2026-10-27",
+              109.41
+            ],
+            [
+              "2026-10-28",
+              111.64
+            ],
+            [
+              "2026-10-29",
+              110.8
+            ],
+            [
+              "2026-10-30",
+              113.43
+            ],
+            [
+              "2026-11-02",
+              104.77
+            ],
+            [
+              "2026-11-03",
+              103.6
+            ],
+            [
+              "2026-11-04",
+              94.62
+            ],
+            [
+              "2026-11-05",
+              98.29
+            ],
+            [
+              "2026-11-06",
+              98.32
+            ]
+          ]
+        }
+      ],
+      "source": "Yahoo Finance",
+      "source_url": "https://www.ice.com/products/219/Brent-Crude-Futures"
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "Britain promised to make employers say what they pay; four of 27 EU states met the same rule's deadline.",
+    "summary": "On November 5 Andy Burnham's government said it would legislate to make salary information mandatory in British job adverts, citing a consultation in which 94 percent of respondents backed the requirement, including 93 percent of businesses. Ministers have not set the scope, the company-size threshold, the enforcement mechanism or a date; the promise is only that legislation comes 'as soon as possible'. The comparison is the point. The same obligation already exists in EU law, and its June 7 2026 transposition deadline passed with only Slovakia, Italy, Lithuania and Malta in force. Britain's own figures make the case: 41 percent of employers always publish a range, 18 percent a specific salary.",
+    "links": [
+      {
+        "points": 0,
+        "title": "New 'say what you pay' law to help young people into work (GOV.UK, November 5)",
+        "url": "https://www.gov.uk/government/news/new-say-what-you-pay-law-to-help-young-people-into-work"
+      },
+      {
+        "points": 629,
+        "title": "Employers to be forced to put salaries on job adverts, Andy Burnham announces (Guardian, November 6)",
+        "url": "https://www.theguardian.com/law/2026/nov/06/uk-employers-forced-put-salaries-job-adverts-andy-burnham"
+      },
+      {
+        "points": 0,
+        "title": "Directive (EU) 2023/970 on pay transparency (EUR-Lex, May 10 2023)",
+        "url": "https://eur-lex.europa.eu/eli/dir/2023/970/oj"
+      },
+      {
+        "points": 0,
+        "title": "EU pay transparency directive: practical briefing (Mayer Brown, June 30)",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/07/eu-pay-transparency-directive-practical-briefing-for-international-employers"
+      }
+    ]
+  },
+  "wildcard": {
+    "topic": "Privacy and digital rights",
+    "headline": "Claude Code's 'don't ask again' wrote 1,379 real secrets into 1,122 public GitHub files.",
+    "summary": "Apiiro found 2,539 real secrets in 1,994 public GitHub repositories, most of them in files that record what coding agents were asked to run. The clearest case is Claude Code's own permission file: of 104,185 public copies of .claude/settings.local.json, 1,122 held a real secret, 1,379 in all, 636 provider keys and 743 passwords or tokens for public hosts, among them a database vendor's own cloud key with manage access and the owner password of a medical-records app's database. Approving a command with 'don't ask again' saves the whole command, secret included, to a file meant to stay on the laptop. Apiiro says a commit Claude co-authored changed the file in 539 of the 1,105 repositories with a real secret that it traced.",
+    "links": [
+      {
+        "points": 626,
+        "title": "Claude Code's 'Don't Ask Again' exposes passwords in 1,122 public GitHub files (Apiiro, November 5)",
+        "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again"
+      },
+      {
+        "points": 626,
+        "title": "Hacker News thread with Anthropic's response (Hacker News, November 7)",
+        "url": "https://news.ycombinator.com/item?id=50407882"
+      },
+      {
+        "points": 0,
+        "title": "Gemini Apps privacy hub: who can review chats and what Keep Activity controls (Google, updated October 26)",
+        "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+      },
+      {
+        "points": 737,
+        "title": "Gemini trains on paid subscribers' chats unless Keep Activity is off (Hacker News, November 4)",
+        "url": "https://news.ycombinator.com/item?id=50363461"
+      },
+      {
+        "points": 535,
+        "title": "Users report OpenAI's Codex training toggle re-enabling itself (Hacker News, November 3)",
+        "url": "https://news.ycombinator.com/item?id=50352757"
+      },
+      {
+        "points": 557,
+        "title": "Apple's keyboard refuses to complete phrases on its 100,000-word grey list (Guardian, November 6)",
+        "url": "https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you"
+      }
+    ],
+    "items": [
+      {
+        "title": "Gemini trains on paid subscribers' chats unless Keep Activity is off (Hacker News, November 4)",
+        "url": "https://news.ycombinator.com/item?id=50363461",
+        "comment": "Google's own privacy page says Gemini Apps activity is used to train models when Keep Activity is on, reviewed chats are kept up to three years, and personal paid tiers get no exemption. Turning Keep Activity off drops future chats from training but saves them for only 72 hours."
+      },
+      {
+        "title": "Users report OpenAI's Codex training toggle re-enabling itself (Hacker News, November 3)",
+        "url": "https://news.ycombinator.com/item?id=50352757",
+        "comment": "Several users said the 'Improve the model for everyone' control had been switched back on after they opted out, with no OpenAI statement found. OpenAI's help centre still documents the opt-out and notes Codex has a separate environment-training setting."
+      },
+      {
+        "title": "Apple's keyboard refuses to complete phrases on its 100,000-word grey list (Guardian, November 6)",
+        "url": "https://www.theguardian.com/technology/2026/nov/06/struggling-to-spell-male-chauvinist-pig-apple-grey-list-means-your-iphone-wont-help-you",
+        "comment": "Researcher Derik Kauffman found a table encoded in iOS listing more than 100,000 words and phrases that predictive text will not complete, from drugs to 'Dictator Trump' and, in Hebrew, 'the occupied territories'. Apple says the keyboard avoids inappropriate suggestions and users can type anything out."
+      }
+    ]
+  },
+  "across_sources": {
+    "github_theme": "a week of plumbing and agents: llama-modchip running a 284B model on 64GB of RAM, KetchUp's open-source SketchUp alternative, and the Claude Code privacy issue that reached 1,615 points on Hacker News.",
+    "github": [
+      {
+        "title": "synchopate/llama-modchip",
+        "url": "https://github.com/synchopate/llama-modchip"
+      },
+      {
+        "title": "anthropics/claude-code issue #107757",
+        "url": "https://github.com/anthropics/claude-code/issues/107757"
+      }
+    ]
+  },
+  "briefs": [
+    {
+      "title": "Lifespan boosted by an unexpected form of bone manipulation (New Atlas, November 5)",
+      "url": "https://newatlas.com/fitness/bone-squeezing-extended-lives/",
+      "comment": "Rhythmically loading the shinbones of 20-month-old mice extended median lifespan 9.4 percent, about 80 days, and raised circulating PEDF; deleting the PIEZO1 channel in bone cells cut median lifespan about 11 percent in females and 13 percent in males."
+    },
+    {
+      "title": "FAA begins retiring floppy disks from air traffic control (FAA, November 5)",
+      "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-begins-retiring-decades-old-floppy-disks-air",
+      "comment": "The Enterprise Information Display System replaces four 1980s systems in more than 400 facilities, starting at Atlantic City, Nashville, Rochester and the Atlanta and Salt Lake City data hubs, with 435 sites due by the end of 2028."
+    },
+    {
+      "title": "Shop fridges across Europe hit by a fresh suspected cyber-attack (Guardian, November 2)",
+      "url": "https://www.theguardian.com/world/2026/nov/02/supermarket-freezers-across-europe-hit-by-second-suspected-cyber-attack",
+      "comment": "Chains in Belgium, Estonia, Ireland, Finland, Luxembourg, the Netherlands and Sweden reported cooling units pushed as high as 50C overnight, three weeks after an attack on up to 700 French stores."
+    },
+    {
+      "title": "Goodbye from Salon (Salon, November 5)",
+      "url": "https://www.salon.com/2026/11/05/goodbye-from-salon/",
+      "comment": "The magazine closes after 31 years, having launched in November 1995; the staff write that 'the business realities of independent digital journalism have changed profoundly' and that 'our publishing model is no longer sustainable'."
+    },
+    {
+      "title": "The end of Microsoft Research's AI Frontiers group (hunch.net, November 6)",
+      "url": "https://hunch.net/?p=13764006",
+      "comment": "John Langford writes that the roughly 50-person group he helped found in 2023 was folded into Microsoft AI in early September, and that he has left, and that every other member of its founding leadership appears to have done the same."
+    },
+    {
+      "title": "FDA grants accelerated approval to amivantamab for head and neck cancer (FDA, November 5)",
+      "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and",
+      "comment": "The trial of single-agent amivantamab had a primary efficacy population of 102 patients and reported an overall response rate of 42 percent, with 56 percent of responses lasting at least six months."
+    }
+  ],
+  "structural_regimes": [
+    {
+      "name": "Global monetary tightening",
+      "direction": "two central banks hike into an energy shock",
+      "read": "The Bank of England raised Bank Rate to 4.00 percent on an 8-1 vote and the Reserve Bank of Australia to 4.85 percent, both citing the energy shock, while US five-year breakevens fell 17 basis points to 2.29 and the ten-year yield fell eight basis points to 4.86. The Fed's December hike odds ended the week at 76.8 percent after payrolls, down from 82.7 percent before the rout.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "US ten-year Treasury yield",
+          "value": "4.86% on November 6, from 4.94% on October 30",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "metric": "US two-year Treasury yield",
+          "value": "4.51% on November 6, from 4.56%",
+          "url": "https://fred.stlouisfed.org/series/DGS2"
+        },
+        {
+          "metric": "Five-year breakeven inflation",
+          "value": "2.29% on November 6, from 2.46%",
+          "url": "https://fred.stlouisfed.org/series/T5YIE"
+        },
+        {
+          "metric": "High-yield option-adjusted spread",
+          "value": "3.42% on November 6, from 3.44%",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "metric": "Bank of England Bank Rate",
+          "value": "4.00% on November 5, from 3.75%",
+          "url": "https://www.bankofengland.co.uk/boeapps/database/"
+        }
+      ]
+    },
+    {
+      "name": "Energy as the inflation swing factor",
+      "direction": "the war premium comes out",
+      "read": "January Brent fell 13.3 percent to $98.32 and January WTI 12.3 percent to $89.59 as traders bet the election would push Washington toward ending the Iran war. The move came with tanker attacks still running near a record pace, so the price is a forecast about policy, not a ceasefire. US petrol averaged $4.153 a gallon in the week of the vote.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "Brent crude, January contract",
+          "value": "$98.32 on November 6, from $113.43 on October 30; -13.3%",
+          "url": "https://finance.yahoo.com/quote/BZF27.NYM"
+        },
+        {
+          "metric": "WTI crude, January contract",
+          "value": "$89.59 on November 6, from $102.21; -12.3%",
+          "url": "https://finance.yahoo.com/quote/CLF27.NYM"
+        },
+        {
+          "metric": "US average petrol price",
+          "value": "$4.153 a gallon in the week of November 2, from $4.269",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W"
+        }
+      ]
+    },
+    {
+      "name": "AI capex and credit",
+      "direction": "the permission slip gets priced",
+      "read": "Voters in 40 of 41 data-centre measures backed restrictions, and the chip index fell 12.25 percent two days later. OpenAI answered with a community compact, while Anthropic bought 1.7 gigawatts of gas generation for about $3.4 billion and Nikkei put off-balance-sheet AI debt at about $3.2 trillion.",
+      "spotlight": false,
+      "line": "The constraints on the AI buildout are now local permits and gas turbines, and the financing behind both is still growing faster than the cash flow.",
+      "basket": [
+        {
+          "metric": "Data-centre measures against the industry",
+          "value": "40 of 41 on November 3",
+          "url": "https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/"
+        },
+        {
+          "metric": "Off-balance-sheet AI debt",
+          "value": "about $3.2 trillion, up 90 percent in six months",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months"
+        }
+      ]
+    },
+    {
+      "name": "Trade fragmentation",
+      "direction": "preferences are withdrawn",
+      "read": "The US suspended South Africa and Rwanda from AGOA duty-free access from January 1, 2027, citing trade barriers and human rights.",
+      "spotlight": false,
+      "line": "AGOA access for South Africa and Rwanda ends on January 1, 2027, which turns a trade preference into another lever.",
+      "basket": [
+        {
+          "metric": "AGOA suspension",
+          "value": "South Africa and Rwanda from January 1, 2027",
+          "url": "https://www.reuters.com/world/africa/"
+        }
+      ]
+    },
+    {
+      "name": "AI sovereignty and open weights",
+      "direction": "the licence does the gating",
+      "read": "Kimi K3.1 Pro shipped 2.8 trillion parameters of open weights under a custom licence that requires a separate agreement for model-as-a-service businesses above $20 million in revenue. The weights are open; the business model is licensed.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "Kimi K3.1 Pro total parameters",
+          "value": "2.8 trillion, 104 billion active",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+        },
+        {
+          "metric": "Kimi K3.1 Pro downloads",
+          "value": "37,486 in the last month, read November 13",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main"
+        },
+        {
+          "metric": "Model-as-a-service threshold",
+          "value": "$20 million rolling annual revenue",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "Dedollarization",
+      "direction": "gold rises with the dollar",
+      "read": "The dollar index rose to 102.30 from 101.88 and December gold rose 4.51 percent to $4,074.90, so the two legs of the debasement trade moved together for once. Real yields also rose three basis points, which the textbook says should have hurt gold.",
+      "spotlight": false,
+      "line": "Gold and the dollar rose together while real yields rose three basis points, a combination the textbook does not explain.",
+      "basket": [
+        {
+          "metric": "Dollar index (DXY)",
+          "value": "102.30 on November 6, from 101.88",
+          "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+        },
+        {
+          "metric": "Gold, December contract",
+          "value": "$4,074.90 on November 6, from $3,898.90; +4.51%",
+          "url": "https://finance.yahoo.com/quote/GC=F"
+        }
+      ]
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "November 9",
+      "event": "COP31 opens in Antalya",
+      "note": "The climate summit runs to November 20, with the energy shock and the war's emissions as the backdrop."
+    },
+    {
+      "when": "November 10",
+      "event": "Anthropic is expected to set the price range for its IPO",
+      "note": "Buyers were discussing a $1.2 trillion to $1.3 trillion valuation on November 6, with some weighing $1.1 trillion."
+    },
+    {
+      "when": "November 16-20",
+      "event": "UN talks on autonomous weapons in Geneva",
+      "note": "The US, Russia and Israel are resisting a negotiating mandate for binding rules; 163 states backed a First Committee resolution pressing ahead with the process."
+    },
+    {
+      "when": "November 18-19",
+      "event": "APEC summit in Shenzhen",
+      "note": "Trump says he expects to meet Putin and Xi there; Beijing has not confirmed a three-way meeting."
+    },
+    {
+      "when": "November 24",
+      "event": "Quad9 stops serving French users",
+      "note": "The Paris Judicial Court ordered it to block domains beIN accuses of piracy or pay 1,000 euros a day."
+    },
+    {
+      "when": "November 29",
+      "event": "OPEC+ meeting and Spain's general election",
+      "note": "OPEC+ must set its 2027 framework; Spain votes with the energy shock still running."
+    },
+    {
+      "when": "December 8-9",
+      "event": "Federal Reserve decision",
+      "note": "CME FedWatch put a quarter-point increase at 76.8 percent on November 6."
+    },
+    {
+      "when": "December 14-15",
+      "event": "G20 summit at Doral",
+      "note": "The US hosts the leaders' meeting in Florida."
+    }
+  ],
+  "annotations": [
+    {
+      "terms": [
+        "midterm elections",
+        "midterms"
+      ],
+      "note": "US elections held two years into a presidential term. Every House seat, a third of the Senate and most governorships were on the ballot on November 3, 2026."
+    },
+    {
+      "terms": [
+        "Gadi Eisenkot"
+      ],
+      "note": "A former chief of the Israeli general staff who leads the Yashar party. President Herzog tasked him with forming a government after 67 Knesset members recommended him."
+    },
+    {
+      "terms": [
+        "Isaac Herzog",
+        "Herzog"
+      ],
+      "note": "Israel's president, whose role is largely ceremonial but who formally chooses the candidate best placed to form a government."
+    },
+    {
+      "terms": [
+        "Knesset"
+      ],
+      "note": "Israel's 120-seat parliament. A governing coalition needs 61 seats; Eisenkot's bloc won 48 and the Arab-led parties hold a record 19 seats."
+    },
+    {
+      "terms": [
+        "Aaronson-Ambainis conjecture"
+      ],
+      "note": "A 2008 conjecture in quantum complexity theory about whether quantum computers can be exponentially faster than ordinary ones on random inputs."
+    },
+    {
+      "terms": [
+        "Lean"
+      ],
+      "note": "A proof assistant that checks every step of a mathematical proof by computer, so a formalised result does not depend on a referee's reading."
+    },
+    {
+      "terms": [
+        "Physical Superintelligence",
+        "PSI"
+      ],
+      "note": "A research lab that built the system which found the Aaronson-Ambainis proof, running a non-public Anthropic model."
+    },
+    {
+      "terms": [
+        "Didymos",
+        "Dimorphos"
+      ],
+      "note": "A binary asteroid system. NASA's DART spacecraft struck Dimorphos in 2022 and shortened its orbit by about 33 minutes; ESA's Hera is now surveying the aftermath."
+    },
+    {
+      "terms": [
+        "amivantamab"
+      ],
+      "note": "A targeted cancer drug approved with hyaluronidase for recurrent or metastatic head and neck cancer after platinum and anti-PD-(L)1 therapy."
+    },
+    {
+      "terms": [
+        "overall response rate",
+        "response rate"
+      ],
+      "note": "The share of patients whose tumour shrinks by a defined amount. The head and neck trial reported 42 percent, with a wide confidence interval."
+    },
+    {
+      "terms": [
+        "Claude Code"
+      ],
+      "note": "Anthropic's command-line coding agent. Its permission file records commands a developer has approved so it will not ask again."
+    },
+    {
+      "terms": [
+        ".claude/settings.local.json"
+      ],
+      "note": "Claude Code's local permission file, meant to stay on the developer's machine. When it is committed to a public repository, every approved command, including any password in it, becomes public."
+    },
+    {
+      "terms": [
+        "Apiiro"
+      ],
+      "note": "A security vendor that scanned public GitHub repositories for secrets left by coding agents between November 1 and 3, 2026."
+    },
+    {
+      "terms": [
+        "Keep Activity"
+      ],
+      "note": "Google's setting that controls whether Gemini Apps activity is saved and used to train models. Turning it off limits future chats to 72 hours of storage."
+    },
+    {
+      "terms": [
+        "breakeven inflation",
+        "breakevens"
+      ],
+      "note": "The gap between a nominal Treasury yield and an inflation-protected one, a market measure of expected inflation over that horizon."
+    },
+    {
+      "terms": [
+        "VIX"
+      ],
+      "note": "The Cboe Volatility Index, derived from S&P 500 options and widely read as a gauge of expected stock-market turbulence."
+    },
+    {
+      "terms": [
+        "Bank Rate"
+      ],
+      "note": "The Bank of England's policy rate, raised to 4.00 percent on November 5, 2026, its first increase in over three years."
+    },
+    {
+      "terms": [
+        "Jensen Huang"
+      ],
+      "note": "Nvidia's founder and chief executive. The board opened an investigation on November 8 into a foreign intelligence effort aimed at him."
+    },
+    {
+      "terms": [
+        "Anthropic"
+      ],
+      "note": "The AI lab behind Claude. It filed to go public in October 2026, and buyers were discussing a lower valuation after the November selloff."
+    }
+  ]
+}

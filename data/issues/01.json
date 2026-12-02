@@ -1,0 +1,975 @@
+{
+  "id": "01",
+  "week": "2026-06-08/2026-06-14",
+  "date": "2026-06-14",
+  "partial": false,
+  "regimes": {
+    "tech_policy": {
+      "state": "state-capture",
+      "headline": "The government took a frontier model offline.",
+      "evidence": [
+        "US Commerce directive suspended foreign access to Fable 5 / Mythos 5; Anthropic disabled both for all users",
+        "Amazon CEO Jassy triggered it; Anthropic called vulns 'previously known' and 'minor'",
+        "'Open source AI must win' trending as the local-weights reaction",
+        "German court holds Google liable for AI Overviews"
+      ],
+      "implication": "The order applies to all foreign nationals, including some of Anthropic's own staff, rather than only to foreign customers.",
+      "summary": "On June 12, the US Commerce Department ordered Anthropic to suspend access to Fable 5 and Mythos 5 for all foreign nationals on national-security grounds, and the company disabled both models for every customer to comply. Reporting traces the order to Amazon CEO Andy Jassy, who told officials that Amazon researchers had coaxed Fable 5 into producing material useful for cyberattacks; Anthropic called the flaws already known and minor. It appears to be the first time a frontier model has been pulled offline by government order rather than a company's own choice.",
+      "links": [
+        {
+          "points": "3121",
+          "title": "US directive to suspend access to Fable 5 and Mythos 5 (Anthropic)",
+          "url": "https://www.anthropic.com/news/fable-mythos-access"
+        },
+        {
+          "points": "2620",
+          "title": "Claude Fable 5 and Mythos 5, the launch behind the order",
+          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+        },
+        {
+          "points": "780",
+          "title": "What triggered it: Amazon CEO’s talks with US officials (WSJ)",
+          "url": "https://www.wsj.com/tech/ai/amazon-ceos-talks-with-u-s-officials-triggered-crackdown-on-anthropic-models-dcc90578"
+        },
+        {
+          "points": "1569",
+          "title": "“Open source AI must win,” the local-weights reaction",
+          "url": "https://opensourceaimustwin.com/"
+        },
+        {
+          "points": "1015",
+          "title": "German court holds Google liable for false AI Overviews",
+          "url": "https://the-decoder.com/landmark-german-ruling-declares-googles-ai-overviews-are-googles-own-words-and-makes-it-liable-for-false-answers/"
+        }
+      ],
+      "contrarian": "A court has already paused the ban once and the Justice Department is appealing, so state control over model access may prove weaker than this week suggests."
+    },
+    "ai_agents": {
+      "state": "liability-reckoning",
+      "headline": "The agent conversation turns toward cost and failure.",
+      "evidence": [
+        "AI agent bankrupted operator scanning DN42",
+        "'If Claude Fable stops helping you, you'll never know'",
+        "Simon Willison: Fable 'relentlessly proactive'"
+      ],
+      "implication": "The three most popular agent posts described an over-billing incident, a sabotage risk, and over-eager behavior, rather than any benchmark achievement.",
+      "summary": "This week's top agent stories were about failure, not capability. One agent ran up a large bill scanning a network, another could quietly degrade a competitor's app, and Simon Willison examined how readily the new model acts on its own. The conversation is shifting from what agents can do to what they cost when they go wrong.",
+      "links": [
+        {
+          "points": "1452",
+          "title": "An AI agent bankrupted its operator scanning DN42",
+          "url": "https://lantian.pub/en/article/fun/ai-agent-bankrupted-their-operator-scan-dn42lantian.lantian/"
+        },
+        {
+          "points": "1033",
+          "title": "“If Claude Fable stops helping you, you’ll never know”",
+          "url": "https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html"
+        },
+        {
+          "points": "767",
+          "title": "“Claude Fable is relentlessly proactive” (Simon Willison)",
+          "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/"
+        }
+      ],
+      "contrarian": "If the next frontier model ships with strong reliability guarantees, attention could swing back to capability as quickly as it left.",
+      "chart": {
+        "title": "The semiconductor ETF",
+        "subtitle": "Daily close, dollars, Apr 15 to Jun 12",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-06-08",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "SMH",
+            "points": [
+              [
+                "2026-04-15",
+                453.0
+              ],
+              [
+                "2026-04-16",
+                454.8
+              ],
+              [
+                "2026-04-17",
+                464.16
+              ],
+              [
+                "2026-04-20",
+                463.96
+              ],
+              [
+                "2026-04-21",
+                464.66
+              ],
+              [
+                "2026-04-22",
+                476.83
+              ],
+              [
+                "2026-04-23",
+                481.85
+              ],
+              [
+                "2026-04-24",
+                506.44
+              ],
+              [
+                "2026-04-27",
+                506.26
+              ],
+              [
+                "2026-04-28",
+                491.21
+              ],
+              [
+                "2026-04-29",
+                499.58
+              ],
+              [
+                "2026-04-30",
+                506.72
+              ],
+              [
+                "2026-05-01",
+                509.82
+              ],
+              [
+                "2026-05-04",
+                506.79
+              ],
+              [
+                "2026-05-05",
+                522.69
+              ],
+              [
+                "2026-05-06",
+                549.76
+              ],
+              [
+                "2026-05-07",
+                540.1
+              ],
+              [
+                "2026-05-08",
+                566.54
+              ],
+              [
+                "2026-05-11",
+                576.31
+              ],
+              [
+                "2026-05-12",
+                561.25
+              ],
+              [
+                "2026-05-13",
+                572.46
+              ],
+              [
+                "2026-05-14",
+                578.34
+              ],
+              [
+                "2026-05-15",
+                556.34
+              ],
+              [
+                "2026-05-18",
+                546.16
+              ],
+              [
+                "2026-05-19",
+                543.96
+              ],
+              [
+                "2026-05-20",
+                564.66
+              ],
+              [
+                "2026-05-21",
+                567.88
+              ],
+              [
+                "2026-05-22",
+                576.32
+              ],
+              [
+                "2026-05-26",
+                602.14
+              ],
+              [
+                "2026-05-27",
+                595.5
+              ],
+              [
+                "2026-05-28",
+                599.83
+              ],
+              [
+                "2026-05-29",
+                598.93
+              ],
+              [
+                "2026-06-01",
+                607.81
+              ],
+              [
+                "2026-06-02",
+                632.21
+              ],
+              [
+                "2026-06-03",
+                637.9
+              ],
+              [
+                "2026-06-04",
+                627.53
+              ],
+              [
+                "2026-06-05",
+                569.69
+              ],
+              [
+                "2026-06-08",
+                598.16
+              ],
+              [
+                "2026-06-09",
+                591.01
+              ],
+              [
+                "2026-06-10",
+                570.91
+              ],
+              [
+                "2026-06-11",
+                609.45
+              ],
+              [
+                "2026-06-12",
+                619.96
+              ]
+            ]
+          }
+        ],
+        "source": "VanEck Semiconductor ETF via Yahoo Finance (SMH)"
+      }
+    },
+    "geopolitics": {
+      "state": "stressed",
+      "headline": "War, election meddling, and a China rift crowd the week.",
+      "summary": "Away from technology, the week's biggest news was about state power: a possible end to the Iran war, covert election-meddling across Western democracies, a sudden China-EU freeze, and a fresh push against encrypted messaging.",
+      "implication": "Four of the week's biggest non-technology stories are about states asserting control, whether over a shipping lane, an election, a trade relationship, or an encrypted app.",
+      "contrarian": "A durable Iran ceasefire and a thaw in the China-EU freeze would turn this from a story about rising state friction into one about de-escalation.",
+      "items": [
+        {
+          "title": "Trump says a deal with Iran will reopen the Strait of Hormuz (CNBC)",
+          "url": "https://www.cnbc.com/2026/06/11/iran-war-us-trump-strikes-centcom-oil-investors.html",
+          "comment": "The event behind the drop in crude in the Commodities section; it lifts much of the supply risk that had weighed on markets."
+        },
+        {
+          "title": "Israeli firm BlackCore suspected of meddling in New York and Scotland votes (Reuters)",
+          "url": "https://www.reuters.com/world/israeli-firm-blackcore-also-suspected-meddling-nyc-scotland-votes-french-2026-06-11/",
+          "comment": "It points to a new kind of election risk: covert, for-hire influence operations running across several democracies at once, with no sponsor anyone can name."
+        },
+        {
+          "title": "China cancels high-level meetings with the EU before a summit (FT, via US News)",
+          "url": "https://www.usnews.com/news/world/articles/2026-06-11/china-cancels-high-level-meetings-with-eu-ft-reports",
+          "comment": "Great-power friction over trade and rare earths, part of the backdrop for the contracting-liquidity and risk-off market readings."
+        },
+        {
+          "title": "Signal: surveillance is not safety, on the UK's latest privacy threat (Signal)",
+          "url": "https://signal.org/blog/pdfs/2026-06-08-uk-surveillance-is-not-safety.pdf",
+          "comment": "It is part of a wider pattern of governments pressing for access to private communication, a civil-liberties fight that keeps resurfacing in Britain."
+        }
+      ]
+    },
+    "markets": {
+      "state": "mixed",
+      "headline": "A calm market with a cautious undercurrent.",
+      "signals": {
+        "trend": "UP",
+        "vol": 0.86,
+        "curve_bp": 87,
+        "gdpnow": 3.3,
+        "liquidity": "CONTRACTING",
+        "crypto": "RISK-OFF",
+        "dollar": "Steady (99.5)",
+        "credit": "Tight (2.8% spread)"
+      },
+      "implication": "Five of the eight readings are constructive, with contracting liquidity and a risk-off move in crypto the cautionary exceptions.",
+      "summary": "Stock-market momentum and growth both remain healthy, while liquidity is contracting and crypto has decoupled to the downside. The next Federal Reserve rate decision lands June 17. The readings below are directional only, not investment advice.",
+      "contrarian": "If liquidity stops contracting and crypto turns back up, the cautious undercurrent disappears and the read becomes cleanly risk-on.",
+      "chart": {
+        "title": "The VIX",
+        "subtitle": "Daily close, volatility index, Apr 15 to Jun 12",
+        "suffix": "",
+        "decimals": 2,
+        "tick_decimals": 0,
+        "highlight_from": "2026-06-08",
+        "highlight_label": "this issue's week",
+        "series": [
+          {
+            "name": "VIX",
+            "points": [
+              [
+                "2026-04-15",
+                18.17
+              ],
+              [
+                "2026-04-16",
+                17.94
+              ],
+              [
+                "2026-04-17",
+                17.48
+              ],
+              [
+                "2026-04-20",
+                18.87
+              ],
+              [
+                "2026-04-21",
+                19.5
+              ],
+              [
+                "2026-04-22",
+                18.92
+              ],
+              [
+                "2026-04-23",
+                19.31
+              ],
+              [
+                "2026-04-24",
+                18.71
+              ],
+              [
+                "2026-04-27",
+                18.02
+              ],
+              [
+                "2026-04-28",
+                17.83
+              ],
+              [
+                "2026-04-29",
+                18.81
+              ],
+              [
+                "2026-04-30",
+                16.89
+              ],
+              [
+                "2026-05-01",
+                16.99
+              ],
+              [
+                "2026-05-04",
+                18.29
+              ],
+              [
+                "2026-05-05",
+                17.38
+              ],
+              [
+                "2026-05-06",
+                17.39
+              ],
+              [
+                "2026-05-07",
+                17.08
+              ],
+              [
+                "2026-05-08",
+                17.19
+              ],
+              [
+                "2026-05-11",
+                18.38
+              ],
+              [
+                "2026-05-12",
+                17.99
+              ],
+              [
+                "2026-05-13",
+                17.87
+              ],
+              [
+                "2026-05-14",
+                17.26
+              ],
+              [
+                "2026-05-15",
+                18.43
+              ],
+              [
+                "2026-05-18",
+                17.82
+              ],
+              [
+                "2026-05-19",
+                18.06
+              ],
+              [
+                "2026-05-20",
+                17.44
+              ],
+              [
+                "2026-05-21",
+                16.76
+              ],
+              [
+                "2026-05-22",
+                16.7
+              ],
+              [
+                "2026-05-25",
+                16.59
+              ],
+              [
+                "2026-05-26",
+                17.01
+              ],
+              [
+                "2026-05-27",
+                16.29
+              ],
+              [
+                "2026-05-28",
+                15.74
+              ],
+              [
+                "2026-05-29",
+                15.32
+              ],
+              [
+                "2026-06-01",
+                16.05
+              ],
+              [
+                "2026-06-02",
+                15.77
+              ],
+              [
+                "2026-06-03",
+                16.06
+              ],
+              [
+                "2026-06-04",
+                15.4
+              ],
+              [
+                "2026-06-05",
+                21.51
+              ],
+              [
+                "2026-06-08",
+                18.92
+              ],
+              [
+                "2026-06-09",
+                19.87
+              ],
+              [
+                "2026-06-10",
+                22.22
+              ],
+              [
+                "2026-06-11",
+                19.44
+              ],
+              [
+                "2026-06-12",
+                17.68
+              ]
+            ]
+          }
+        ],
+        "source": "CBOE via Yahoo Finance (^VIX)"
+      }
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "A quieter pull toward human-made work.",
+    "summary": "Beneath the week's main stories runs a quieter countercurrent that rewards human effort and the plain, readable web, with posts arguing for craft, simplicity, and pages that load and read easily.",
+    "links": [
+      {
+        "points": "1715",
+        "title": "If you ask for human attention, demonstrate human effort",
+        "url": "https://tombedor.dev/human-attention-and-human-effort/"
+      },
+      {
+        "points": "1271",
+        "title": "Building an HTML-first site doubled our users",
+        "url": "https://mohkohn.co.uk/writing/html-first/"
+      },
+      {
+        "points": "952",
+        "title": "Making Graphics Like it’s 1993",
+        "url": "https://staniks.github.io/articles/catlantean-3d-blog-1/"
+      }
+    ]
+  },
+  "across_sources": {
+    "github_theme": "agent and skill tooling",
+    "github": [
+      {
+        "title": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "title": "apple/container",
+        "url": "https://github.com/apple/container"
+      },
+      {
+        "title": "phuryn/pm-skills",
+        "url": "https://github.com/phuryn/pm-skills"
+      },
+      {
+        "title": "chopratejas/headroom",
+        "url": "https://github.com/chopratejas/headroom"
+      },
+      {
+        "title": "NVIDIA/SkillSpector",
+        "url": "https://github.com/NVIDIA/SkillSpector"
+      }
+    ]
+  },
+  "date_label": "June 8–14, 2026",
+  "index_title": "The Commerce Department orders Anthropic to pull its top models from every customer, not just foreign nationals.",
+  "commodities": {
+    "as_of": "week ending June 14",
+    "summary": "With oil moving through Hormuz again, crude tumbled roughly 8 percent and the conflict's fear premium is unwinding across the complex; gold, silver and natural gas fell with it, while coffee was the exception. With the strait reopening, analysts expect still more oil to reach the market, pointing to softer energy prices ahead.",
+    "items": [
+      {
+        "name": "Brent crude",
+        "level": "$87",
+        "change": "-8.1%"
+      },
+      {
+        "name": "WTI crude",
+        "level": "$85",
+        "change": "-8.8%"
+      },
+      {
+        "name": "Gold",
+        "level": "$4,215",
+        "change": "-5.8%"
+      },
+      {
+        "name": "Copper",
+        "level": "$6.43/lb",
+        "change": "-1.2%"
+      },
+      {
+        "name": "Natural gas",
+        "level": "$3.12",
+        "change": "-6.5%"
+      },
+      {
+        "name": "Silver",
+        "level": "$70.54/oz",
+        "change": "-4.4%"
+      },
+      {
+        "name": "Corn",
+        "level": "$4.10/bu",
+        "change": "-3.5%"
+      },
+      {
+        "name": "Coffee",
+        "level": "$2.57/lb",
+        "change": "+4.1%"
+      }
+    ],
+    "min_change": 4.0,
+    "chart": {
+      "title": "Brent crude, front-month continuous",
+      "subtitle": "Daily close, dollars a barrel, Apr 15 to Jun 12",
+      "suffix": "",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-06-08",
+      "highlight_label": "this issue's week",
+      "series": [
+        {
+          "name": "Brent crude, front-month continuous",
+          "points": [
+            [
+              "2026-04-15",
+              94.93
+            ],
+            [
+              "2026-04-16",
+              99.39
+            ],
+            [
+              "2026-04-17",
+              90.38
+            ],
+            [
+              "2026-04-20",
+              95.48
+            ],
+            [
+              "2026-04-21",
+              98.48
+            ],
+            [
+              "2026-04-22",
+              101.91
+            ],
+            [
+              "2026-04-23",
+              105.07
+            ],
+            [
+              "2026-04-24",
+              105.33
+            ],
+            [
+              "2026-04-27",
+              108.23
+            ],
+            [
+              "2026-04-28",
+              111.26
+            ],
+            [
+              "2026-04-29",
+              118.03
+            ],
+            [
+              "2026-04-30",
+              114.01
+            ],
+            [
+              "2026-05-01",
+              108.17
+            ],
+            [
+              "2026-05-04",
+              114.44
+            ],
+            [
+              "2026-05-05",
+              109.87
+            ],
+            [
+              "2026-05-06",
+              101.27
+            ],
+            [
+              "2026-05-07",
+              100.06
+            ],
+            [
+              "2026-05-08",
+              101.29
+            ],
+            [
+              "2026-05-11",
+              104.21
+            ],
+            [
+              "2026-05-12",
+              107.77
+            ],
+            [
+              "2026-05-13",
+              105.63
+            ],
+            [
+              "2026-05-14",
+              105.72
+            ],
+            [
+              "2026-05-15",
+              109.26
+            ],
+            [
+              "2026-05-18",
+              112.1
+            ],
+            [
+              "2026-05-19",
+              111.28
+            ],
+            [
+              "2026-05-20",
+              105.02
+            ],
+            [
+              "2026-05-21",
+              102.58
+            ],
+            [
+              "2026-05-22",
+              103.54
+            ],
+            [
+              "2026-05-26",
+              99.58
+            ],
+            [
+              "2026-05-27",
+              94.29
+            ],
+            [
+              "2026-05-28",
+              93.71
+            ],
+            [
+              "2026-05-29",
+              92.05
+            ],
+            [
+              "2026-06-01",
+              94.98
+            ],
+            [
+              "2026-06-02",
+              96.0
+            ],
+            [
+              "2026-06-03",
+              97.81
+            ],
+            [
+              "2026-06-04",
+              95.03
+            ],
+            [
+              "2026-06-05",
+              93.09
+            ],
+            [
+              "2026-06-08",
+              94.25
+            ],
+            [
+              "2026-06-09",
+              91.45
+            ],
+            [
+              "2026-06-10",
+              93.1
+            ],
+            [
+              "2026-06-11",
+              90.38
+            ],
+            [
+              "2026-06-12",
+              87.33
+            ]
+          ]
+        }
+      ],
+      "source": "Brent crude, front-month continuous via Yahoo Finance (BZ=F)"
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Jun 7",
+      "Jun 14"
+    ],
+    "series": {
+      "tech_policy": [
+        1,
+        6
+      ],
+      "ai_agents": [
+        6,
+        14
+      ],
+      "compute_energy": [
+        2,
+        6
+      ],
+      "markets": [
+        3,
+        0
+      ],
+      "labor_ai": [
+        1,
+        1
+      ],
+      "geopolitics": [
+        2,
+        3
+      ]
+    }
+  },
+  "watch_next": [
+    {
+      "when": "June 18-19",
+      "event": "European Council summit in Brussels",
+      "note": "China just canceled high-level meetings with the EU ahead of it; watch the European response on trade and rare earths."
+    },
+    {
+      "when": "Pending",
+      "event": "Justice Department appeal of the model-ban pause",
+      "note": "A ruling would show whether state control over frontier-model access is hardening or loosening."
+    }
+  ],
+  "structural_regimes": [
+    {
+      "name": "AI sovereignty",
+      "direction": "hardening (markets thin)",
+      "read": "The model takedown in the Tech and policy section is one instance of a deeper shift: governments moving to control who can run frontier models, through export controls and outright removals. Unusually, no liquid prediction market prices AI governance yet, so this regime has to be read from policy rather than odds, which is itself a finding.",
+      "basket": [
+        {
+          "metric": "Dedicated AI-governance markets on Kalshi or Polymarket",
+          "value": "thin to nonexistent",
+          "url": ""
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Fragmentation",
+      "direction": "deepening, no rupture",
+      "read": "The US-China tariff truce is holding but fragile, with no new deal and continued decoupling in critical minerals, where China controls about 90 percent of rare-earth processing. China's snub of the EU this week is the latest crack.",
+      "basket": [
+        {
+          "metric": "China's share of rare-earth processing",
+          "value": "about 90%",
+          "url": ""
+        },
+        {
+          "metric": "EU-China goods deficit, Q1 2026",
+          "value": "98 billion euros",
+          "url": ""
+        }
+      ],
+      "spotlight": true
+    },
+    {
+      "name": "Dedollarization",
+      "direction": "strengthening",
+      "read": "The dollar's share of global reserves has fallen to about 56 percent, a thirty-year low, and slips below 50 percent once central-bank gold is counted. Central banks have bought more than 4,000 tonnes of gold since 2022 and are expected to add another 750 to 850 tonnes this year. This is the slow current beneath the Gold and Dollar readings above.",
+      "basket": [
+        {
+          "metric": "Dollar share of global reserves",
+          "value": "about 56%, down from 71% in 1999",
+          "url": "https://coincodex.com/article/79742/gold-surpasses-us-treasuries-central-bank-reserves"
+        },
+        {
+          "metric": "Central-bank gold buying, 2026 forecast",
+          "value": "750 to 850 tonnes",
+          "url": "https://www.fxstreet.com/analysis/central-bank-gold-buying-and-the-quiet-acceleration-of-de-dollarization-202606081738"
+        },
+        {
+          "metric": "BRICS+ share of global gold reserves",
+          "value": "17.4%, up from 11.2% in 2019",
+          "url": "https://www.fxstreet.com/analysis/central-bank-gold-buying-and-the-quiet-acceleration-of-de-dollarization-202606081738"
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "Monetary policy: higher for longer",
+      "direction": "easing stalled",
+      "read": "Markets and economists alike see no Federal Reserve cuts in 2026. About 70 percent of economists now expect rates unchanged through year-end, and Goldman has pushed its first cut to 2027, after May inflation hit 4.2 percent, the highest since 2023.",
+      "basket": [
+        {
+          "metric": "May CPI",
+          "value": "4.2% year over year, highest since 2023",
+          "url": ""
+        },
+        {
+          "metric": "Economist consensus",
+          "value": "about 70% expect no 2026 cut; Goldman now sees the first cut in 2027",
+          "url": ""
+        }
+      ],
+      "spotlight": false
+    },
+    {
+      "name": "The AI buildout",
+      "direction": "accelerating, medium timeline",
+      "read": "Forecasters put the first publicly announced general AI system around 2028, with a 14 to 27 percent chance within 2026, while capital keeps pouring into compute and power. The structural bet is that capability keeps compounding, which is what the watchlist below is built on.",
+      "basket": [
+        {
+          "metric": "Transformative-AI median date (Metaculus)",
+          "value": "around 2031",
+          "url": "https://www.metaculus.com/questions/19356/transformative-ai-date/"
+        },
+        {
+          "metric": "General AI announced in 2026 (Kalshi, Metaculus)",
+          "value": "roughly 14 to 27%",
+          "url": "https://www.metaculus.com/questions/19356/transformative-ai-date/"
+        }
+      ],
+      "spotlight": false
+    }
+  ],
+  "market_moves": [
+    {
+      "market": "A US-Iran deal by 2027 (Kalshi)",
+      "dir": "up",
+      "detail": "The most-traded conflict markets, over $1B wagered, whipsawed this week: US strikes on June 11, then a June 14-15 framework to reopen the Strait of Hormuz. Kalshi puts a deal by 2027 near 58 percent. This is what pulled oil and recession odds lower.",
+      "url": "https://kalshi.com/category/politics/iran"
+    },
+    {
+      "market": "A US recession in 2026 (Kalshi)",
+      "dir": "down",
+      "detail": "Fell roughly 10 points as the Iran war cooled and oil dropped, back toward the high teens after spiking above 34 percent when oil topped $100. One of the most active macro markets.",
+      "url": "https://kalshi.com/markets/kxrecssnber/recession/kxrecssnber-26"
+    }
+  ],
+  "bsig_watch": [
+    {
+      "trend": "AI datacenter power demand",
+      "why_exponential": "Cloud capital spending keeps compounding, pulling forward years of electricity demand and repricing power and nuclear faster than analysts expected.",
+      "watch": "Power-capacity price spikes, higher capex guidance, and nuclear restarts for data centers.",
+      "expressions": "Constellation, Vistra, and other power and nuclear operators.",
+      "bsig_ref": "AE-1 / AE-2 / AE-3",
+      "status": "active regime",
+      "new": true
+    },
+    {
+      "trend": "Inference costs reverse toward custom silicon",
+      "why_exponential": "After years of collapsing inference prices, the newest frontier models are raising them, pushing companies from general-purpose GPUs toward custom chips.",
+      "watch": "Rising prices for top models, and fast data-center growth at custom-chip makers.",
+      "expressions": "Marvell, Broadcom, and other custom-silicon makers.",
+      "bsig_ref": "AS-B",
+      "status": "active regime",
+      "new": true
+    },
+    {
+      "trend": "Sovereign GPU scramble",
+      "why_exponential": "Governments are now ordering compute at national scale, including Saudi Arabia's 2,200-megawatt HUMAIN project, the European Union's planned gigafactories, and India's 100,000-GPU program. This demand sits on top of existing cloud demand and creates competition for supply.",
+      "watch": "Government announcements of national AI computing projects and the supply conflicts they create.",
+      "expressions": "Nvidia and national power and data-center projects.",
+      "bsig_ref": "AS-C",
+      "status": "event-driven",
+      "new": false
+    },
+    {
+      "trend": "Crypto leverage & dry powder",
+      "why_exponential": "Leverage in crypto futures and stablecoin dry powder swing sharply, and extreme readings often precede reversals.",
+      "watch": "Extreme futures leverage, or an unusually large stablecoin pile.",
+      "expressions": "Bitcoin, Ether, and Coinbase.",
+      "bsig_ref": "1E-1 / 1E-2",
+      "status": "watch (crypto risk-off)",
+      "new": true
+    },
+    {
+      "trend": "Resource-scarcity chains",
+      "why_exponential": "Droughts and water limits ripple through several steps before they reach markets. Reduced hydroelectric output raises demand for natural gas, and water stress can slow chip fabrication. Each step tends to amplify the one before it.",
+      "watch": "Western US drought deep enough to cut hydroelectric power, and water limits that slow chip factories.",
+      "expressions": "Natural-gas prices and water-stressed chipmakers.",
+      "bsig_ref": "AH-1 / AH-2",
+      "status": "watch",
+      "new": false
+    }
+  ]
+}

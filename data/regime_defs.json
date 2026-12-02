@@ -1,0 +1,74 @@
+{
+  "ai_compute": {
+    "label": "AI & compute",
+    "states": [
+      "open-acceleration",
+      "consolidation",
+      "state-capture"
+    ],
+    "rule": "The whole AI industry in one lane: model launches and pricing, who controls access, and agent security. open-acceleration = capability race, few constraints, prices falling; consolidation = a few labs/clouds dominate, M&A; state-capture = governments gate access (export controls, takedowns, pre-clearance). Folds the former tech_policy + ai_agents lanes so the same model story is not told twice."
+  },
+  "deep_dive": {
+    "label": "Deep-dive of the week",
+    "states": [
+      "accelerating",
+      "steady",
+      "stalling"
+    ],
+    "rule": "A rotating second core lane whose domain changes each week (bio & health, the real economy, China's industrial stack, energy & materials, the Global South, science & frontier). Because the domain rotates, this lane is NOT part of the week-over-week momentum or diff. state reads the direction of that domain's own trend."
+  },
+  "tech_policy": {
+    "label": "Tech & policy",
+    "states": [
+      "open-acceleration",
+      "consolidation",
+      "state-capture"
+    ],
+    "rule": "ARCHIVE ONLY (issues 01-05). Merged into ai_compute from issue 06. Who controls model access. open-acceleration = capability race, few constraints; consolidation = a few labs/clouds dominate; state-capture = governments gate access (export controls, takedowns)."
+  },
+  "ai_agents": {
+    "label": "AI agents",
+    "states": [
+      "capability-race",
+      "liability-reckoning",
+      "normalized"
+    ],
+    "rule": "ARCHIVE ONLY (issues 01-05). Merged into ai_compute from issue 06. What the agent discourse rewards. capability-race = benchmarks/awe; liability-reckoning = cost/failure/risk dominate; normalized = boring/utility."
+  },
+  "markets": {
+    "label": "Markets",
+    "states": [
+      "risk-on",
+      "mixed",
+      "risk-off"
+    ],
+    "rule": "Composite of bsig cards: trend, volatility, curve, growth, liquidity, crypto. risk-on = trend up + calm vol; risk-off = trend down or stressed vol; mixed = constructive tape with a contracting-liquidity or crypto-risk-off undercurrent."
+  },
+  "compute_energy": {
+    "label": "Compute & energy",
+    "states": [
+      "abundant",
+      "tightening",
+      "constrained"
+    ],
+    "rule": "Physical substrate of AI. Signals: PJM capacity prices, hyperscaler capex guidance, GPU rental $/hr, nuclear-for-DC activity."
+  },
+  "labor_ai": {
+    "label": "Labor & AI displacement",
+    "states": [
+      "hiring",
+      "flat",
+      "contracting"
+    ],
+    "rule": "Signals: tech layoffs (layoffs.fyi), JOLTS openings, dev-job-posting trend."
+  },
+  "geopolitics": {
+    "label": "Geopolitics",
+    "states": [
+      "calm",
+      "elevated",
+      "stressed"
+    ],
+    "rule": "Signals: GPR index, oil as risk gauge, count of export-control / sanction actions."
+  }
+}
