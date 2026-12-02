@@ -790,13 +790,13 @@ def render_wildcard(w: dict) -> str:
             f'{render_items(w.get("items"))}{render_links(w.get("links"))}</div>')
 
 
-def render_briefs(items: list) -> str:
-    """Smaller stories: one-line briefs from the research/accountability sweep.
-    Optional; renders only when the issue carries a briefs list."""
+def render_briefs(items: list, heading: str = "Smaller stories.") -> str:
+    """One-line briefs from the research/accountability sweep. The two-section
+    layout calls this "Briefs."; the legacy three-act layout keeps "Smaller stories."."""
     if not items:
         return ""
     return (f'<div class="sec" id="briefs">{kick("Short items from the week&rsquo;s edges")}'
-            f'<h2>Smaller stories.</h2>{render_items(items)}</div>')
+            f'<h2>{esc(heading)}</h2>{render_items(items)}</div>')
 
 
 def render_across_inline(a: dict) -> str:
@@ -910,40 +910,73 @@ def _regime(doc, iss, key):
                          sid=SECTION_IDS.get(key, ""), neutral=(key == "deep_dive"))
 
 
+def render_subhead(title: str) -> str:
+    return (f'<p class="kick" style="margin-top:38px">{esc(title)}</p>')
+
+
 def render_issue_page(doc: dict, iss: dict) -> str:
     reg = iss.get("regimes", {})
     dek = f'<p class="dek">{esc(iss["index_title"])}</p>' if iss.get("index_title") else ""
     secs = [render_brief(iss), render_lede(iss)]
-    # Act 1 — the tech world
-    secs.append(render_act("The tech world"))
-    if "ai_compute" in reg:                       # issue 06+ : one merged AI lane
-        secs.append(_regime(doc, iss, "ai_compute"))
-    else:                                          # archive (01-05) : the old two lanes
-        secs.append(_regime(doc, iss, "tech_policy"))
-        secs.append(_regime(doc, iss, "ai_agents"))
-    if iss.get("across_sources"):
-        secs.append(render_across_inline(iss["across_sources"]))   # GitHub note under AI
-    if iss.get("undercurrent"):
-        secs.append(render_undercurrent(iss["undercurrent"]))
-    # Act 2 — the wider world
-    secs.append(render_act("The wider world"))
-    if "deep_dive" in reg:                         # rotating non-tech lane, leads Act 2
-        secs.append(_regime(doc, iss, "deep_dive"))
-    secs.append(_regime(doc, iss, "geopolitics"))
-    if iss.get("commodities"):
-        secs.append(render_commodities(iss["commodities"]))
-    if "markets" in reg:
-        secs.append(render_markets(reg["markets"]))
-    if iss.get("wildcard"):
-        secs.append(render_wildcard(iss["wildcard"]))
-    if iss.get("briefs"):
-        secs.append(render_briefs(iss["briefs"]))
-    # Act 3 — the standing trackers, together
-    secs.append(render_act("Tracking the regimes"))
-    secs.append(render_momentum(doc, iss))
-    secs.append(render_watch(iss.get("bsig_watch") or doc.get("bsig_watch", [])))
-    secs.append(render_radar(iss))
-    secs.append(render_watch_next(iss))
+    if iss.get("layout") == "two_section":
+        # Section 1 — the few big regime changes
+        secs.append(render_act("The big regime changes"))
+        if "ai_compute" in reg:
+            secs.append(_regime(doc, iss, "ai_compute"))
+        else:
+            secs.append(_regime(doc, iss, "tech_policy"))
+            secs.append(_regime(doc, iss, "ai_agents"))
+        if iss.get("across_sources"):
+            secs.append(render_across_inline(iss["across_sources"]))
+        if "deep_dive" in reg:
+            secs.append(_regime(doc, iss, "deep_dive"))
+        secs.append(_regime(doc, iss, "geopolitics"))
+        if "markets" in reg:
+            secs.append(render_markets(reg["markets"]))
+        # Section 2 — the smaller stories and the trackers
+        secs.append(render_act("Smaller stories"))
+        if iss.get("undercurrent"):
+            secs.append(render_undercurrent(iss["undercurrent"]))
+        if iss.get("commodities"):
+            secs.append(render_commodities(iss["commodities"]))
+        if iss.get("wildcard"):
+            secs.append(render_wildcard(iss["wildcard"]))
+        if iss.get("briefs"):
+            secs.append(render_briefs(iss["briefs"], "Briefs."))
+        secs.append(render_subhead("Tracking the regimes"))
+        secs.append(render_momentum(doc, iss))
+        secs.append(render_watch(iss.get("bsig_watch") or doc.get("bsig_watch", [])))
+        secs.append(render_radar(iss))
+        secs.append(render_watch_next(iss))
+    else:
+        # Legacy three-act layout (issues 01-23)
+        secs.append(render_act("The tech world"))
+        if "ai_compute" in reg:
+            secs.append(_regime(doc, iss, "ai_compute"))
+        else:
+            secs.append(_regime(doc, iss, "tech_policy"))
+            secs.append(_regime(doc, iss, "ai_agents"))
+        if iss.get("across_sources"):
+            secs.append(render_across_inline(iss["across_sources"]))
+        if iss.get("undercurrent"):
+            secs.append(render_undercurrent(iss["undercurrent"]))
+        secs.append(render_act("The wider world"))
+        if "deep_dive" in reg:
+            secs.append(_regime(doc, iss, "deep_dive"))
+        secs.append(_regime(doc, iss, "geopolitics"))
+        if iss.get("commodities"):
+            secs.append(render_commodities(iss["commodities"]))
+        if "markets" in reg:
+            secs.append(render_markets(reg["markets"]))
+        if iss.get("wildcard"):
+            secs.append(render_wildcard(iss["wildcard"]))
+        if iss.get("briefs"):
+            secs.append(render_briefs(iss["briefs"]))
+        secs.append(render_act("Tracking the regimes"))
+        secs.append(render_momentum(doc, iss))
+        secs.append(render_watch(iss.get("bsig_watch") or doc.get("bsig_watch", [])))
+        secs.append(render_radar(iss))
+        secs.append(render_watch_next(iss))
     body = "".join(secs)
     notes = page_notes(doc, iss)
     body, hits = annotate_html(body, notes)

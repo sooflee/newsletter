@@ -408,6 +408,16 @@ def _act_html(title):
 """
 
 
+def _subhead_html(title):
+    return f"""
+          <tr>
+            <td style="padding:38px 0 0;">
+              <p style="margin:0; color:#1a1a1a; font-size:13px; letter-spacing:2px; text-transform:uppercase; font-weight:700; font-family:{SERIF};">{esc(title)}</p>
+            </td>
+          </tr>
+"""
+
+
 def _lede_html():
     if not ISSUE.get("lede"):
         return ""
@@ -450,45 +460,79 @@ def build_html():
     reg = ISSUE.get("regimes", {})
     body = [_brief_html(), _lede_html()]
 
-    # Act 1 — the tech world
-    body.append(_act_html("The tech world"))
-    if "ai_compute" in reg:                        # issue 06+ : one merged AI lane
-        body.append(_regime_section("ai_compute"))
-    else:                                           # archive (01-05) : the old two lanes
-        body.append(_regime_section("tech_policy"))
-        body.append(_regime_section("ai_agents"))
-    if ISSUE.get("across_sources"):
-        body.append(_across_inline(ISSUE["across_sources"]))   # GitHub note folded under AI
-    if ISSUE.get("undercurrent"):
-        u = ISSUE["undercurrent"]
-        body.append(_section_html(u.get("label", "Undercurrent"), u.get("headline", ""),
-                                  u.get("summary", ""), u.get("links")))
-
-    # Act 2 — the wider world
-    body.append(_act_html("The wider world"))
-    if "deep_dive" in reg:                          # rotating non-tech lane, leads Act 2
-        body.append(_regime_section("deep_dive"))
-    body.append(_regime_section("geopolitics"))
-    if ISSUE.get("commodities"):
-        body.append(_commodities_html(ISSUE["commodities"]))
-    if "markets" in reg:
-        body.append(_market_html(reg["markets"]))
-    if ISSUE.get("wildcard") and ISSUE["wildcard"].get("headline"):
-        w = ISSUE["wildcard"]
-        topic = w.get("topic", "")
-        label = f"The wildcard · {topic}" if topic else "The wildcard"
-        body.append(_section_html(label, w["headline"], w.get("summary", ""),
-                                  w.get("links"), w.get("items")))
-    if ISSUE.get("briefs"):
-        body.append(_section_html("Short items from the week's edges",
-                                  "Smaller stories.", "", None, ISSUE["briefs"]))
-
-    # Act 3 — the standing trackers, together
-    body.append(_act_html("Tracking the regimes"))
-    body.append(_momentum_html(STATE))
-    body.append(regime_engine.render_watch_html(STATE))
-    body.append(_radar_html(ISSUE))
-    body.append(_watch_next_html(ISSUE))
+    if ISSUE.get("layout") == "two_section":
+        # Section 1 — the few big regime changes
+        body.append(_act_html("The big regime changes"))
+        if "ai_compute" in reg:
+            body.append(_regime_section("ai_compute"))
+        else:
+            body.append(_regime_section("tech_policy"))
+            body.append(_regime_section("ai_agents"))
+        if ISSUE.get("across_sources"):
+            body.append(_across_inline(ISSUE["across_sources"]))
+        if "deep_dive" in reg:
+            body.append(_regime_section("deep_dive"))
+        body.append(_regime_section("geopolitics"))
+        if "markets" in reg:
+            body.append(_market_html(reg["markets"]))
+        # Section 2 — smaller stories and the trackers
+        body.append(_act_html("Smaller stories"))
+        if ISSUE.get("undercurrent"):
+            u = ISSUE["undercurrent"]
+            body.append(_section_html(u.get("label", "Undercurrent"), u.get("headline", ""),
+                                      u.get("summary", ""), u.get("links")))
+        if ISSUE.get("commodities"):
+            body.append(_commodities_html(ISSUE["commodities"]))
+        if ISSUE.get("wildcard") and ISSUE["wildcard"].get("headline"):
+            w = ISSUE["wildcard"]
+            topic = w.get("topic", "")
+            label = f"The wildcard · {topic}" if topic else "The wildcard"
+            body.append(_section_html(label, w["headline"], w.get("summary", ""),
+                                      w.get("links"), w.get("items")))
+        if ISSUE.get("briefs"):
+            body.append(_section_html("Short items from the week's edges",
+                                      "Briefs.", "", None, ISSUE["briefs"]))
+        body.append(_subhead_html("Tracking the regimes"))
+        body.append(_momentum_html(STATE))
+        body.append(regime_engine.render_watch_html(STATE))
+        body.append(_radar_html(ISSUE))
+        body.append(_watch_next_html(ISSUE))
+    else:
+        # Legacy three-act layout (issues 01-23)
+        body.append(_act_html("The tech world"))
+        if "ai_compute" in reg:
+            body.append(_regime_section("ai_compute"))
+        else:
+            body.append(_regime_section("tech_policy"))
+            body.append(_regime_section("ai_agents"))
+        if ISSUE.get("across_sources"):
+            body.append(_across_inline(ISSUE["across_sources"]))
+        if ISSUE.get("undercurrent"):
+            u = ISSUE["undercurrent"]
+            body.append(_section_html(u.get("label", "Undercurrent"), u.get("headline", ""),
+                                      u.get("summary", ""), u.get("links")))
+        body.append(_act_html("The wider world"))
+        if "deep_dive" in reg:
+            body.append(_regime_section("deep_dive"))
+        body.append(_regime_section("geopolitics"))
+        if ISSUE.get("commodities"):
+            body.append(_commodities_html(ISSUE["commodities"]))
+        if "markets" in reg:
+            body.append(_market_html(reg["markets"]))
+        if ISSUE.get("wildcard") and ISSUE["wildcard"].get("headline"):
+            w = ISSUE["wildcard"]
+            topic = w.get("topic", "")
+            label = f"The wildcard · {topic}" if topic else "The wildcard"
+            body.append(_section_html(label, w["headline"], w.get("summary", ""),
+                                      w.get("links"), w.get("items")))
+        if ISSUE.get("briefs"):
+            body.append(_section_html("Short items from the week's edges",
+                                      "Smaller stories.", "", None, ISSUE["briefs"]))
+        body.append(_act_html("Tracking the regimes"))
+        body.append(_momentum_html(STATE))
+        body.append(regime_engine.render_watch_html(STATE))
+        body.append(_radar_html(ISSUE))
+        body.append(_watch_next_html(ISSUE))
 
     dek = ""
     if ISSUE.get("brief") and ISSUE.get("index_title"):
@@ -570,48 +614,81 @@ def build_plain():
             block += [f"Key fact: {r['implication']}", ""]
         return block + [refs, ""]
 
-    out += ["THE TECH WORLD", ""]
-    for key in ("ai_compute", "tech_policy", "ai_agents"):
-        if key in reg:
-            out += lane(DEFS.get(key, {}).get("label", key), reg[key])
-    if ISSUE.get("across_sources"):
-        a = ISSUE["across_sources"]
-        if a.get("github"):
-            out += [f"On GitHub this week, trending is mostly {a.get('github_theme','')}: "
-                    + ", ".join(r["title"] for r in a["github"][:5]), ""]
-    if ISSUE.get("undercurrent"):
-        u = ISSUE["undercurrent"]
-        out += [f"UNDERCURRENT: {u.get('headline','')}", "", u.get("summary", ""), "",
-                _links_text(u.get("links")).rstrip(), ""]
+    def add_undercurrent():
+        if ISSUE.get("undercurrent"):
+            u = ISSUE["undercurrent"]
+            out.extend([f"UNDERCURRENT: {u.get('headline','')}", "", u.get("summary", ""), "",
+                        _links_text(u.get("links")).rstrip(), ""])
 
-    out += ["THE WIDER WORLD", ""]
-    for key in ("deep_dive", "geopolitics"):
-        if key in reg:
-            out += lane(DEFS.get(key, {}).get("label", key), reg[key])
-    if ISSUE.get("commodities"):
-        c = ISSUE["commodities"]
-        out += [f"COMMODITIES & ENERGY ({_human_date(c.get('as_of',''))})", "", c.get("summary", ""), ""]
-        for it in c["items"]:
-            if _chg_mag(it.get("change", "")) < c.get("min_change", 0):
-                continue
-            out.append(f"  {it['name']}: {it.get('level','')} ({it.get('change','')})")
-        out.append("")
-    if "markets" in reg:
-        m = reg["markets"]
-        sig = m.get("signals", {})
-        out += [f"MARKETS: {m.get('headline','')}", "", m.get("summary", ""), ""]
-        if m.get("implication"):
-            out += [f"Key fact: {m['implication']}", ""]
-        out += ["  " + ", ".join(f"{lbl} {sig[k]}" for k, lbl in MKT_ORDER if k in sig),
-                "", MARKET_MEANS, ""]
-    if ISSUE.get("wildcard") and ISSUE["wildcard"].get("headline"):
-        w = ISSUE["wildcard"]
-        topic = w.get("topic", "")
-        head = f"THE WILDCARD ({topic}): " if topic else "THE WILDCARD: "
-        refs = _items_text(w.get("items")) or _links_text(w.get("links")).rstrip()
-        out += [f"{head}{w['headline']}", "", w.get("summary", ""), "", refs, ""]
-    if ISSUE.get("briefs"):
-        out += ["SMALLER STORIES:", "", _items_text(ISSUE["briefs"]), ""]
+    def add_commodities():
+        if ISSUE.get("commodities"):
+            c = ISSUE["commodities"]
+            out.extend([f"COMMODITIES & ENERGY ({_human_date(c.get('as_of',''))})", "", c.get("summary", ""), ""])
+            for it in c["items"]:
+                if _chg_mag(it.get("change", "")) < c.get("min_change", 0):
+                    continue
+                out.append(f"  {it['name']}: {it.get('level','')} ({it.get('change','')})")
+            out.append("")
+
+    def add_markets():
+        if "markets" in reg:
+            m = reg["markets"]
+            sig = m.get("signals", {})
+            out.extend([f"MARKETS: {m.get('headline','')}", "", m.get("summary", ""), ""])
+            if m.get("implication"):
+                out.extend([f"Key fact: {m['implication']}", ""])
+            out.extend(["  " + ", ".join(f"{lbl} {sig[k]}" for k, lbl in MKT_ORDER if k in sig),
+                        "", MARKET_MEANS, ""])
+
+    def add_wildcard():
+        if ISSUE.get("wildcard") and ISSUE["wildcard"].get("headline"):
+            w = ISSUE["wildcard"]
+            topic = w.get("topic", "")
+            head = f"THE WILDCARD ({topic}): " if topic else "THE WILDCARD: "
+            refs = _items_text(w.get("items")) or _links_text(w.get("links")).rstrip()
+            out.extend([f"{head}{w['headline']}", "", w.get("summary", ""), "", refs, ""])
+
+    def add_briefs():
+        if ISSUE.get("briefs"):
+            out.extend(["SHORT ITEMS:", "", _items_text(ISSUE["briefs"]), ""])
+
+    def add_github():
+        if ISSUE.get("across_sources"):
+            a = ISSUE["across_sources"]
+            if a.get("github"):
+                out.extend([f"On GitHub this week, trending is mostly {a.get('github_theme','')}: "
+                            + ", ".join(r["title"] for r in a["github"][:5]), ""])
+
+    if ISSUE.get("layout") == "two_section":
+        out += ["THE BIG REGIME CHANGES", ""]
+        for key in ("ai_compute", "tech_policy", "ai_agents"):
+            if key in reg:
+                out += lane(DEFS.get(key, {}).get("label", key), reg[key])
+        add_github()
+        for key in ("deep_dive", "geopolitics"):
+            if key in reg:
+                out += lane(DEFS.get(key, {}).get("label", key), reg[key])
+        add_markets()
+        out += ["SMALLER STORIES", ""]
+        add_undercurrent()
+        add_commodities()
+        add_wildcard()
+        add_briefs()
+    else:
+        out += ["THE TECH WORLD", ""]
+        for key in ("ai_compute", "tech_policy", "ai_agents"):
+            if key in reg:
+                out += lane(DEFS.get(key, {}).get("label", key), reg[key])
+        add_github()
+        add_undercurrent()
+        out += ["THE WIDER WORLD", ""]
+        for key in ("deep_dive", "geopolitics"):
+            if key in reg:
+                out += lane(DEFS.get(key, {}).get("label", key), reg[key])
+        add_commodities()
+        add_markets()
+        add_wildcard()
+        add_briefs()
 
     out += ["TRACKING THE REGIMES", ""]
     m = ISSUE.get("momentum")

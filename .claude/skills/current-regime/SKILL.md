@@ -20,36 +20,46 @@ runbook (commands, decision checklist, wrong/right sentence table from past audi
 `python3 validate_issue.py` lints the house rules below and must pass with zero errors before the build;
 `python3 apply_fixes.py fixes.json` applies audit corrections as exact-match replacements that fail loudly.
 
-## The shape of an issue (sections, in order)
+## The shape of an issue (two sections)
 
-The issue opens with a summary and then runs in three acts. Keep this order; both renderers
-(site and email) follow it, and the plain-text email mirrors it.
+From issue 24 on, the issue runs in **two sections**. Set `"layout": "two_section"` on the
+issue object; both renderers follow it, and the plain-text email mirrors it. Older issues
+without the field keep the legacy three-act layout.
 
 0. **Masthead and the week in brief** — the issue's `index_title` as a one-sentence dek under
    the masthead, then `brief`: one line per lane (AI & compute, the deep-dive, geopolitics,
    markets, the wildcard), each under 30 words, each linking to its section on the site.
-1. **— The tech world —**
-   - **AI & compute** regime — the whole AI industry in one lane: model launches
-     and pricing, who controls access, agent security and the money. Carries the inline
+1. **— The big regime changes —** the few stories that actually moved a regime this week.
+   The default four are the core lanes, in this order:
+   - **AI & compute** — the whole AI industry in one lane: model launches and pricing,
+     who controls access, agent security and the money. Carries the inline
      "On GitHub this week" note folded under it.
-   - **Undercurrent** (a quieter counter-theme, if present)
-2. **— The wider world —**
-   - **Deep-dive of the week** — the rotating non-tech core lane; it leads this act.
-     Its domain changes every week (see the rotation below), so the issue is not all-tech.
+   - **Deep-dive of the week** — the rotating non-tech core lane. Its domain changes every
+     week (see the rotation below), so the issue is not all-tech. Lead it with the biggest
+     dated ruling or trend in that domain, not with the first feed item.
    - **Geopolitics** (a 4–6 story digest across more than one theatre, each tied to
      a regime; the issue's breadth beyond tech, sourced from world reporting, not HN)
-   - **Commodities & energy** (big movers only)
    - **Markets** (the cards + a collapsible plain-language explainer)
-   - **The wildcard** (one rotating theme, from a different rotation than the
-     deep-dive; mandatory each week)
-   - **Smaller stories** (optional: 3-6 one-line briefs from the briefs sweep)
-3. **— Tracking the regimes —** the standing trackers, together at the end:
-   - **Where the week's attention went** — regime momentum (HN story counts per covered
-     regime, this week vs last), **What changed** (the week-over-week diff; suppressed when
-     the previous issue is the partial baseline) and **Markets that swung this week**.
-   - **Exponential trends to watch** (the forward watchlist; "still on watch" collapses)
-   - **The structural picture** (the regime radar)
-   - **What to watch next week** — a short forward calendar.
+   A fifth genuinely huge story outside the four lanes (an energy shock, a merger, a court
+   ruling, a breach wave) can join or replace a core lane when it is the week's biggest
+   regime mover. Keep the top to three to five stories, and say in the ledger why it earned
+   the space. Each big story is a full section: label with state badge, declarative headline,
+   90–130 word summary, Key fact, chart, items and sources.
+2. **— Smaller stories —** everything else, compact, in this order:
+   - **Undercurrent** (the quieter counter-theme, if present)
+   - **Commodities & energy** (big movers only, but lead with the regime-relevant move, not
+     the largest percentage; the table can stay a table)
+   - **The wildcard** (one rotating theme, from a different rotation than the deep-dive;
+     mandatory each week)
+   - **Briefs** (3–6 one-line items from the briefs sweep)
+   - **Tracking the regimes** as a compact appendix inside this section:
+     **Where the week's attention went** (momentum, the week-over-week diff and the
+     markets that swung), **Exponential trends to watch** (the forward watchlist),
+     **The structural picture** (the regime radar), and **What to watch next week**.
+
+The point of the split is hierarchy: the top section earns its space by moving a regime;
+the bottom section carries the week's texture without competing with the lead. If a story
+is a big mover, do not bury it in the smaller section; if it is texture, do not inflate it.
 
 Every editorial section is a **small label (with the state badge) above a direct declarative
 headline**, then a short didactic paragraph, then the **Key fact** (the `implication`), then any
@@ -380,7 +390,7 @@ continuation, not a new lane. Archived defs kept for issues 01–05:
 ## Issue object schema (regime_state.json -> issues[])
 
 ```
-id, week, date, date_label, partial
+id, week, date, date_label, partial, layout   # layout: "two_section" from issue 24 on
 index_title   # 17-22 words, hard max 24: ONE clause, ONE fact, e.g. "The ten-year
               # Treasury yield climbs to its highest level since 2007, lifting mortgage
               # costs across the US and Australia." Carry the trend in a participle or

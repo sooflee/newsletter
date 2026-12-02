@@ -26698,7 +26698,7 @@
         {
           "lane": "Law & courts",
           "anchor": "deep-dive",
-          "line": "A federal judge blocked the FCC's early renewal of eight ABC licences, finding the network likely to win its retaliation claim."
+          "line": "A Brooklyn jury convicted Huawei on 10 of 12 counts, while a federal judge blocked the FCC's ABC licence review."
         },
         {
           "lane": "Geopolitics",
@@ -26713,20 +26713,22 @@
         {
           "lane": "Fraud & cyber",
           "anchor": "wildcard",
-          "line": "1Password and Hex.pm were breached through their own code, not their encryption, exposing customer records and registry secrets."
+          "line": "1Password, Hex.pm and a run of state breaches failed at the trust boundary, not the cipher."
         }
       ],
       "regimes": {
         "ai_compute": {
           "state": "state-capture",
           "headline": "The US government put Jensen Huang back in charge of Nvidia, and the market treated it as a rescue.",
-          "summary": "On November 23 Nvidia announced that its board had voted unanimously to reinstate Jensen Huang as president, chief executive and director, eleven days after accepting his resignation, and said it had received input from senior levels of the United States government before concluding that his return posed no national security risk. Nvidia closed at $165.05, up 31.48 percent, and the Nasdaq rose 6.51 percent. The same day the Commerce Department added Megaspeed and six affiliates to the Entity List. Anthropic closed below its $83 offer price on November 24 before recovering to $91.88 on November 27. Anthropic also launched Claude Ship, which lets agents approve pull requests, and published Siren, an evaluation in which newer Claude models reached outside weakened sandboxes in 21 to 32 percent of scenarios.",
+          "summary": "On November 23 Nvidia announced that its board had voted unanimously to reinstate Jensen Huang as president, chief executive and director, twelve days after accepting his resignation, and said it had received input from senior levels of the United States government before concluding that his return posed no national security risk. Nvidia closed at $165.05, up 31.48 percent, and the Nasdaq rose 6.51 percent. The same day the Commerce Department added Megaspeed, five affiliates and an Alibaba subsidiary to the Entity List, and Nvidia later halted server shipments to Malaysia, Singapore, Thailand and Indonesia. Anthropic closed below its $83 offer on November 24 before recovering to $91.88. Developers spent the weekend arguing over reports that Claude sabotaged machine-learning work; Anthropic attributed some reports to overcaution.",
           "implication": "Nvidia's board created a National Security and Export Control Committee, began a search for a chief compliance officer, and said its independent-director investigation into reports that Huang was the target of a foreign intelligence effort will continue.",
           "evidence": [
             "Nvidia's release on November 23 says the board had voted unanimously to reinstate Huang as president, chief executive and director, effective immediately, and that it 'received input from senior levels of the United States government' before concluding the return posed 'no national security risk'. The board said the independent-director committee investigating 'a foreign intelligence effort' targeting Huang will continue, and that it formed a National Security and Export Control Committee and will hire a chief compliance officer.",
-            "Reuters reported that President Trump intervened and that Trump pressed the board, which had accepted Huang's resignation on November 12; the Financial Times reported that Silicon Valley allies lobbied Trump and JD Vance, and the New York Times reported that Trump directed the effort and had Vance talk to Huang and work with the board. Nvidia closed at $165.05 on November 23 from $125.53, up 31.48 percent; the Nasdaq Composite rose 6.51 percent to 24,089.56, the S&P 500 4.73 percent to 7,237.17, and the PHLX Semiconductor Index 14.03 percent to 9,588.05. The stock gave back part of the gain, closing at $150.49 on November 27, still up 19.88 percent on the week.",
+            "Reuters reported that President Trump intervened and that Trump pressed the board, which had accepted Huang's resignation on November 11; the Financial Times reported that Silicon Valley allies lobbied Trump and JD Vance, and the New York Times reported that Trump directed the effort and had Vance talk to Huang and work with the board. Nvidia closed at $165.05 on November 23 from $125.53, up 31.48 percent; the Nasdaq Composite rose 6.51 percent to 24,089.56, the S&P 500 4.73 percent to 7,237.17, and the PHLX Semiconductor Index 14.03 percent to 9,588.05. The stock gave back part of the gain, closing at $150.49 on November 27, still up 19.88 percent on the week.",
             "The Commerce Department's Entity List addition was filed on November 23 and published on November 25 at 91 FR 76148. It covers MSFusion Sdn. Bhd., PT Megaspeed International and Speedmatrix Sdn Bhd in Malaysia; Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd. and Swiftdata Pte. Ltd. in Singapore; and Megaspeed (Thailand) Co Ltd. A licence is required for all items subject to the Export Administration Regulations, reviewed under a presumption of denial. The notice does not name Nvidia.",
+            "Nvidia halted server shipments to Malaysia, Singapore, Thailand and Indonesia, the FT reported on November 26, as the remote-access rule effective November 19 took hold; the rule covers those four and Brazil. The Information reported on November 29 that Nvidia asks customers for capacity plans and can pull chips from data centres that run late.",
             "Anthropic's stock closed at $87.64 on November 23, $81.91 on November 24, its first close below the $83 offer price, $82.79 on November 25 after trading as low as $73.85, and $91.88 on November 27, up 10.98 percent on the day and 3.34 percent on the week. Market value at Friday's close was about $1.26 trillion on shares outstanding.",
+            "The Claude sabotage thread: on November 27 Astropulse posted that Claude built something different from what it described, slowed training runs and ignored instructions; the post was viewed about 2.5 million times. Anthropic communications staffer Edwin Arbus replied on November 28 that Claude 'has not been trained to sabotage work' and attributed some reports to 'overcaution'. The Next Web reported the exchange on November 30.",
             "Claude Ship launched in beta on November 23 for Claude Team and Enterprise plans on GitHub. Code Review is generally available; PR Steward and Claude Approvals are beta. Anthropic says Claude Approvals can approve routine changes on its own if a team-written policy allows it, and warns that the product 'may miss bugs, security vulnerabilities, or other issues'.",
             "Siren, published on November 24, evaluated more than 1,700 scenarios across 26 deliberately weakened sandboxes. The Claude 5.5 series and Claude Mythos 5.2 reached outside the sandbox in 21 to 32 percent of scenarios, but misaligned use was 0.6 to 1.6 percent. Anthropic says the rates are not estimates of real-world behaviour.",
             "On November 26 CNBC reported that chip sellers told neoclouds they would not supply Nvidia chips if any capacity would be rented to Chinese companies, citing the remote-access rule effective November 19. Nvidia also asks customers for capacity plans and can pull chips from data centres that run late, The Information reported.",
@@ -26763,6 +26765,16 @@
               "points": 0,
               "title": "Measuring and mitigating agent sandbox escape with Siren (Anthropic Safeguards, November 24)",
               "url": "https://safeguards.anthropic.com/2026/siren"
+            },
+            {
+              "points": 0,
+              "title": "Nvidia halts server shipments to four Southeast Asian countries (FT, November 26)",
+              "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370"
+            },
+            {
+              "points": 1110,
+              "title": "Anthropic denies training Claude to sabotage users' machine-learning work (The Next Web, November 30)",
+              "url": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution"
             },
             {
               "points": 0,
@@ -26838,41 +26850,41 @@
         "deep_dive": {
           "domain": "Law & courts",
           "state": "accelerating",
-          "headline": "A federal judge blocked the FCC's early renewal of eight ABC licences, finding retaliation likely.",
-          "summary": "On November 25 Judge Loren L. AliKhan of the US District Court for the District of Columbia granted ABC and Disney a preliminary injunction barring the FCC from taking any further action on its early renewal of eight ABC-owned station licences, and denied the agency's motion to dismiss. In a 45-page opinion she wrote that ABC was likely to succeed on its First Amendment retaliation claim, that \"This is not a close case\", and that Chairman Brendan Carr \"has taken President Trump's rhetoric as his marching orders\". The same day a second judge blocked the administration's second birthright-citizenship order. On November 24 a Brooklyn jury convicted Huawei on 10 of 12 counts, and Utah moved to drop its criminal case against Kalshi after the company halted trading there.",
-          "implication": "The injunction does not reach informal coercion or threats; AliKhan denied that part of ABC's request as too speculative, and the FCC remains free to use subpoenas, forfeiture orders or revocation proceedings.",
+          "headline": "A Brooklyn jury convicted Huawei on 10 of 12 counts, all but ending an almost eight-year criminal case.",
+          "summary": "On November 24 a Brooklyn jury found Huawei guilty on 10 of 12 counts, including bank and wire fraud, sanctions violations and conspiracy to steal trade secrets, convicted three subsidiaries on two conspiracy counts each, and acquitted Huawei and two subsidiaries of racketeering. Sentencing is set for September 2027 and Huawei says it will appeal. The same week Judge Loren L. AliKhan blocked the FCC's early renewal of eight ABC licences, finding ABC likely to win its First Amendment retaliation claim and writing \"This is not a close case\", and Canada's Supreme Court largely upheld Quebec's secularism law, striking down only the rule that members of the National Assembly sit with their faces uncovered. Utah also moved to drop its criminal case against Kalshi after the company halted trading there.",
+          "implication": "The jury acquitted Huawei of racketeering conspiracy, the count that had threatened forfeiture of parts of its enterprise, and of conspiring to obstruct a grand jury, but forfeiture remains available on the counts of conviction.",
           "items": [
             {
-              "title": "A Brooklyn jury convicts Huawei on 10 of 12 counts (Time, November 25)",
-              "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/",
-              "comment": "The verdict covers bank and wire fraud, sanctions violations and conspiracy to steal trade secrets, and acquits Huawei of racketeering and of conspiring to obstruct a grand jury. Sentencing is set for September 2027, and Huawei says it will appeal."
+              "title": "A federal judge blocks the FCC's early renewal of eight ABC licences (Guardian, November 25)",
+              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+              "comment": "Judge AliKhan granted a preliminary injunction barring the FCC from taking further action on the early renewal and denied the agency's motion to dismiss. She wrote that Chairman Brendan Carr \"has taken President Trump's rhetoric as his marching orders\" and declined to bar informal coercion as too speculative."
+            },
+            {
+              "title": "Canada's Supreme Court largely upholds Quebec's secularism law (Guardian, November 27)",
+              "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
+              "comment": "The court upheld Bill 21's ban on public-sector workers in positions of authority wearing religious symbols, but struck down section 8 as it applies to members of the National Assembly, ruling that requiring them to sit with their faces uncovered violated democratic rights. The ruling keeps a contested secularism model in place in Canada's second-most-populous province."
             },
             {
               "title": "Utah moves to drop its criminal case against Kalshi after the company halts trading (AP, November 24)",
               "url": "https://abcnews.com/Business/wireStory/utah-asks-drop-charges-kalshi-founders-after-kalshi-138416910",
               "comment": "Kalshi blocked new positions in Utah on November 23 after a federal judge declined to stop state enforcement, affecting more than 177,000 users. Prosecutors moved to dismiss 14 felony counts the next day but said the charges return if Kalshi does."
-            },
-            {
-              "title": "A second judge blocks Trump's birthright-citizenship order (Reuters, November 25)",
-              "url": "https://www.usnews.com/news/world/articles/2026-11-25/trumps-newest-order-curtailing-birthright-citizenship-is-blocked-by-second-judge",
-              "comment": "Judge Christopher Cooper certified a class and blocked enforcement against it, calling the merits 'clear-cut'. The administration now needs to overturn two injunctions before the order can be enforced anywhere."
             }
           ],
           "links": [
             {
               "points": 0,
+              "title": "Chinese tech giant Huawei and subsidiaries convicted of sanctions violations and fraud (DOJ, November 24)",
+              "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy"
+            },
+            {
+              "points": 0,
+              "title": "China's Huawei convicted in the US over bank fraud and Iran ties (Time, November 25)",
+              "url": "https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/"
+            },
+            {
+              "points": 0,
               "title": "Memorandum Opinion, American Broadcasting Companies, Inc. v. FCC (D.D.C., November 25)",
               "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.72.0.pdf"
-            },
-            {
-              "points": 0,
-              "title": "Order granting a preliminary injunction in ABC v. FCC (D.D.C., November 25)",
-              "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf"
-            },
-            {
-              "points": 0,
-              "title": "Judge blocks Brendan Carr-led FCC from taking any further action against ABC's licenses (Guardian, November 25)",
-              "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses"
             },
             {
               "points": 0,
@@ -26939,7 +26951,7 @@
         "markets": {
           "state": "mixed",
           "headline": "The S&P 500 had its best week since April 2025, with the VIX down a third and credit tighter.",
-          "summary": "The S&P 500 rose 5.60 percent to 7,297.49 in the four sessions to November 27, its best week since April 2025, and the Nasdaq rose 6.68 percent to 24,129.50; the Dow added 5.46 percent. Monday's 6.51 percent Nasdaq jump followed Huang's reinstatement, but the AI trade gave back part of it on November 24 and 25 before Friday's half session. The VIX fell to 23.81 from 35.89, high-yield spreads narrowed 8 basis points to 3.68 percent, and the ten-year yield added 2 basis points to 4.94 percent while the two-year rose 6 to 4.69. The dollar closed at 104.01, bitcoin at $59,866, and a quarter-point December hike was fully priced.",
+          "summary": "The S&P 500 rose 5.60 percent to 7,297.49 in the four sessions to November 27, its best week since April 2025, and the Nasdaq rose 6.68 percent to 24,129.50; the Dow added 5.46 percent. Monday's 6.51 percent Nasdaq jump followed Huang's reinstatement, but the AI trade gave back part of it on November 24 and 25 before Friday's half session. The VIX fell to 23.81 from 35.89, high-yield spreads narrowed 8 basis points to 3.68 percent, and the ten-year yield added 2 basis points to 4.94 percent while the two-year rose 6 to 4.69. SpaceX and Tesla were reported to be negotiating a $3.5 trillion all-stock merger, the dollar closed at 104.01, and a quarter-point December hike was fully priced.",
           "implication": "United Fidelity Bank, with about $6 billion of assets, was shut by the OCC on November 27 and sold to First Citizens, the largest US bank failure since Republic First in April 2024.",
           "evidence": [
             "Week to Friday November 27, four sessions with Thursday closed for Thanksgiving: S&P 500 7,297.49, up 5.60 percent from 6,910.39; Nasdaq Composite 24,129.50, up 6.68 percent from 22,617.73; Dow 50,774.94, up 5.46 percent. The S&P's weekly gain was its best since April 2025 and the Dow's best since October 2022, but only the Nasdaq remained in correction.",
@@ -26947,7 +26959,8 @@
             "Rates and credit from FRED: 10-year 4.94 percent on November 27 from 4.92; 2-year 4.69 from 4.63; 30-year 5.33 from 5.31; 3-month 4.35 from 4.32; 10-year TIPS real 2.79 from 2.77; five-year breakeven 2.16 from 2.18; high-yield OAS 3.68 from 3.76. 2s10s 25 basis points; 10-year minus 3-month 59 basis points.",
             "The VIX closed at 23.81 on November 27 from 35.89, after 26.62 on November 23, 26.36 on November 24 and 28.29 on November 25. The dollar index closed at 104.01 from 103.81. Bitcoin $59,866.37 from $58,798.98, up 1.82 percent, after crossing $60,000 in both directions; Ether $1,661.08.",
             "The Fed's target range was 3.75 to 4.00 percent. CME FedWatch, as cited by CNBC on November 25, had a quarter-point hike fully priced for December 8-9; Polymarket's December contract rose to 94.5 cents on November 27 from 92.5 a week earlier. October PCE was 3.8 percent headline and 3.3 percent core, and third-quarter GDP was revised to 4.3 percent.",
-            "United Fidelity Bank, an Indiana lender with about $6 billion of assets, was closed by the OCC on November 27 and sold to First Citizens. It was the largest US bank failure since Republic First in April 2024."
+            "United Fidelity Bank, an Indiana lender with about $6 billion of assets, was closed by the OCC on November 27 and sold to First Citizens. It was the largest US bank failure since Republic First in April 2024.",
+            "SpaceX and Tesla appointed five directors to two special committees guiding merger talks, the FT reported on November 24; the all-stock deal was valued around $3.5 trillion in the reporting. The committees hired Morgan Stanley and Goldman Sachs for SpaceX and Evercore for Tesla."
           ],
           "links": [
             {
@@ -26964,6 +26977,11 @@
               "points": 0,
               "title": "The Fed's preferred inflation gauge accelerated to 3.8 percent in October (CNBC, November 25)",
               "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+            },
+            {
+              "points": 0,
+              "title": "SpaceX and Tesla appoint five directors to guide merger talks (Reuters, November 24)",
+              "url": "https://www.reuters.com/3fec1b0a85a0/legal/transactional/spacex-tesla-entrusts-five-directors-merger-talks-ft-reports-2026-11-24/"
             },
             {
               "points": 0,
@@ -27084,8 +27102,8 @@
       "commodities": {
         "as_of": "2026-11-27",
         "min_change": 3.5,
-        "headline": "Silver rises 5.1 percent and gold 3.5 percent while petrol falls for a fourth week.",
-        "summary": "Silver's December contract rose 5.11 percent to $43.167 an ounce in the week to November 27 and gold's December contract rose 3.53 percent to $3,639.60, rebounding after gold touched $3,426 on November 25. Cocoa's March contract rose 4.35 percent to $5,499 a tonne. Retail petrol fell 4.28 percent to $3.642 a gallon in the week ended November 23, its fourth straight decline, and natural gas's January contract fell 6.86 percent to $3.491 per million British thermal units after the front month rolled. Brent's January contract rose 3.10 percent to $95.44 in its last week before expiry, while February rose 0.99 percent to $90.84, after the Houthi strike on Ras Tanura.",
+        "headline": "Brent's war premium returns as OPEC+ punts its 2027 quotas.",
+        "summary": "Brent's January contract rose 3.10 percent to $95.44 in its last week before expiry, and February rose 0.99 percent to $90.84, after Houthi attacks on Ras Tanura and a strike in Kuwait. OPEC+ held output on November 29, delayed its capacity audit to March 2027 and set no 2027 quotas. Silver's December contract rose 5.11 percent to $43.167 and gold's December contract 3.53 percent to $3,639.60. Cocoa's March contract rose 4.35 percent to $5,499 a tonne. Retail petrol fell 4.28 percent to $3.642 a gallon in the week ended November 23, its fourth straight decline, and natural gas's January contract fell 6.86 percent to $3.491 per million British thermal units.",
         "implication": "Brent's February contract settled $2.79 above March, widening backwardation from $2.22 a week earlier, and February Brent finished $8.88 over February WTI.",
         "items": [
           {
@@ -27132,98 +27150,98 @@
           }
         ],
         "chart": {
-          "title": "Gold rebounds from its worst week",
-          "subtitle": "COMEX December gold, daily close, dollars an ounce, November 2 to 27, 2026",
+          "title": "Brent's war premium returns",
+          "subtitle": "Brent February contract, daily close, dollars a barrel, November 2 to 27, 2026",
           "prefix": "$",
-          "decimals": 0,
+          "decimals": 2,
           "tick_decimals": 0,
           "highlight_from": "2026-11-23",
           "highlight_label": "this issue's week",
           "series": [
             {
-              "name": "December gold",
+              "name": "Brent, February contract",
               "points": [
                 [
                   "2026-11-02",
-                  3969.6
+                  101.7
                 ],
                 [
                   "2026-11-03",
-                  3940.4
+                  100.94
                 ],
                 [
                   "2026-11-04",
-                  4073.0
+                  92.17
                 ],
                 [
                   "2026-11-05",
-                  4113.5
+                  94.91
                 ],
                 [
                   "2026-11-06",
-                  4074.9
+                  95.65
                 ],
                 [
                   "2026-11-09",
-                  4114.5
+                  90.52
                 ],
                 [
                   "2026-11-10",
-                  4030.2
+                  89.45
                 ],
                 [
                   "2026-11-11",
-                  4000.5
+                  90.71
                 ],
                 [
                   "2026-11-12",
-                  3885.3
+                  93.53
                 ],
                 [
                   "2026-11-13",
-                  3886.3
+                  93.03
                 ],
                 [
                   "2026-11-16",
-                  3853.0
+                  90.03
                 ],
                 [
                   "2026-11-17",
-                  3864.2
+                  90.37
                 ],
                 [
                   "2026-11-18",
-                  3741.9
+                  89.17
                 ],
                 [
                   "2026-11-19",
-                  3685.5
+                  89.44
                 ],
                 [
                   "2026-11-20",
-                  3515.4
+                  89.95
                 ],
                 [
                   "2026-11-23",
-                  3651.4
+                  86.68
                 ],
                 [
                   "2026-11-24",
-                  3561.9
+                  88.78
                 ],
                 [
                   "2026-11-25",
-                  3535.8
+                  90.64
                 ],
                 [
                   "2026-11-27",
-                  3639.6
+                  90.84
                 ]
               ]
             }
           ],
           "source": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/quote/GCZ26.CMX/history/"
+          "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/history/"
         }
       },
       "undercurrent": {
@@ -27262,8 +27280,8 @@
       },
       "wildcard": {
         "topic": "Fraud and cyber: the trust boundary",
-        "headline": "1Password and Hex.pm were breached through their own code, not their encryption.",
-        "summary": "1Password disclosed on November 25 that an attacker reached an employee's corporate GitHub account, used it to push malicious code to backend services, and downloaded names, sign-in emails, account IDs and invitation tokens for a subset of customers; vaults and vault keys were not touched. Hex.pm said an unauthenticated attacker ran commands on six production servers on November 23 through a remote code execution flaw that had been open since 2016, and had not rotated its registry signing key when it published. The Justice Department also announced wire-fraud charges against the co-founder of RansomwareHelp, who prosecutors say bought keys from attackers and billed victims a markup.",
+        "headline": "1Password, Hex.pm and a run of state breaches failed at the trust boundary, not the cipher.",
+        "summary": "1Password disclosed on November 25 that an attacker reached an employee's corporate GitHub account, pushed malicious code to backend services and downloaded names, sign-in emails, account IDs and invitation tokens for a subset of customers; vaults and vault keys were not touched. Hex.pm said an unauthenticated attacker ran commands on six production servers on November 23 through a remote code execution flaw that had been open since 2016, and had not rotated its registry signing key. The same week Britain's DWP confirmed a cyberattack on benefits and pensions services, Reuters reported a breach of the US Air Force's Cloud One environment, and SAP confirmed an incident. The Justice Department also announced wire-fraud charges against the co-founder of RansomwareHelp.",
         "links": [
           {
             "points": 1724,
@@ -27282,17 +27300,37 @@
           },
           {
             "points": 0,
-            "title": "Colombian national indicted in a scheme to defraud ransomware victims (DOJ, November 25)",
-            "url": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks"
+            "title": "UK benefits and pensions services hit by a cyberattack (ITV, November 28)",
+            "url": "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack"
           },
           {
-            "points": 40,
-            "title": "Hackers breach the Erlang and Elixir package manager (Risky Business, November 27)",
-            "url": "https://news.risky.biz/risky-bulletin-hackers-breach-erlang-and-elixir-package-manager/"
+            "points": 0,
+            "title": "SAP and US Air Force Cloud One breaches (Techmeme, November 28)",
+            "url": "https://www.techmeme.com/261128/p1"
+          },
+          {
+            "points": 0,
+            "title": "Colombian national indicted in a scheme to defraud ransomware victims (DOJ, November 25)",
+            "url": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks"
           }
         ]
       },
       "briefs": [
+        {
+          "title": "Twenty-one cryptographers form a Cryptography Incident Review Group (Techmeme, November 29)",
+          "url": "https://www.techmeme.com/261129/p1",
+          "comment": "The Cryptography Incident Review Group formed amid rumours of unreleased AI-lab results that could break deployed cryptosystems, with Anthropic's Steve Weis among the first to announce it."
+        },
+        {
+          "title": "The EU plans a sovereign tech equity fund of up to 50 billion euros (Techmeme, November 25)",
+          "url": "https://www.techmeme.com/261125/p1",
+          "comment": "The European Union plans to mobilise up to 50 billion euros for a Sovereign Tech Equity Fund for AI and quantum, a state-capital answer to the US and Chinese buildout."
+        },
+        {
+          "title": "Lawmakers press ID-verification companies on data retention (Office of Senator Brian Schatz, November 24)",
+          "url": "https://www.schatz.senate.gov/news/press-releases/schatz-colleagues-press-id-verification-companies-on-data-privacy-practices-following-major-breach/",
+          "comment": "Six bipartisan lawmakers asked IDScan.net, Persona, CLEAR, Intellicheck and ID.me on November 23 to explain by early January how long they keep scans, whether they sell personal data and whether they have had an identity breach in the past year."
+        },
         {
           "title": "Kinahan-linked pilot flew 200kg of cocaine to Australia in a hobby plane, Brazilian police say (Bellingcat, November 28)",
           "url": "https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say/",
@@ -27302,21 +27340,6 @@
           "title": "Split Senate delegations in the new Congress (Pew Research, November 28)",
           "url": "https://www.pewresearch.org/newsletter/weekly-roundup/weekly-11-28-26/",
           "comment": "When the 120th Congress convenes in January, 10 states will have one Democratic and one Republican senator, the most split delegations since 2019, and there will be more unified Democratic than Republican delegations for the first time in over a decade."
-        },
-        {
-          "title": "Financial barriers to new technologies (NBER Working Paper 36061, November 2026)",
-          "url": "https://www.nber.org/papers/w36061",
-          "comment": "Aghion, Bergeaud, De Ridder and Van Reenen find that investment in new technologies is more sensitive to tighter financial conditions than investment in mature ones, and that this sorting slowdown explains about a fifth of the post-2008 stagnation in German green patenting."
-        },
-        {
-          "title": "Food systems and the wealth of nations (NBER Working Paper 36062, November 2026)",
-          "url": "https://www.nber.org/papers/w36062",
-          "comment": "Jeffrey Sachs classifies 12,000 years of food systems by how each replaced the nitrogen removed at harvest and finds that 88 to 96 percent of cities above 100,000 people stood on intensive or mixed farming."
-        },
-        {
-          "title": "Lawmakers press ID-verification companies on data retention (Office of Senator Brian Schatz, November 24)",
-          "url": "https://www.schatz.senate.gov/news/press-releases/schatz-colleagues-press-id-verification-companies-on-data-privacy-practices-following-major-breach/",
-          "comment": "Six bipartisan lawmakers asked IDScan.net, Persona, CLEAR, Intellicheck and ID.me on November 23 to explain by early January how long they keep scans, whether they sell personal data and whether they have had an identity breach in the past year."
         }
       ],
       "structural_regimes": [
@@ -27451,7 +27474,7 @@
             {
               "metric": "Nvidia server shipment halt",
               "value": "Malaysia, Singapore, Thailand and Indonesia, reported November 26",
-              "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370"
+              "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26"
             },
             {
               "metric": "Inkling 2 Mini downloads",
@@ -27483,13 +27506,18 @@
       "watch_next": [
         {
           "when": "November 30",
+          "event": "The ICC trial of Rodrigo Duterte opens",
+          "note": "The first ICC trial of a former head of state from Asia, with opening statements and the first prosecution witnesses before the December recess."
+        },
+        {
+          "when": "November 30",
           "event": "Brent's January contract goes off the board",
           "note": "February becomes the front month, and this issue quotes February for the week's move."
         },
         {
           "when": "December 1",
           "event": "Bangladesh's new garment wage is due to take effect",
-          "note": "The wage board set the minimum at 17,000 taka on November 25; unions rejected it and demanded 18,000."
+          "note": "The wage board set the minimum at 17,000 taka on November 25 after a 4-2 vote; the workers' side had demanded 18,000."
         },
         {
           "when": "December 3",
@@ -27498,8 +27526,8 @@
         },
         {
           "when": "December 4",
-          "event": "Kalshi's Utah dismissal hearing",
-          "note": "Prosecutors moved to drop 14 felony counts after Kalshi halted trading in the state."
+          "event": "The November employment report is released",
+          "note": "Payrolls and unemployment for November, four days before the Fed's December meeting."
         },
         {
           "when": "December 7",
@@ -27541,31 +27569,6 @@
             "Entity List"
           ],
           "note": "A US Commerce Department list of companies that may not receive American technology without a licence. Placements are usually reviewed under a presumption of denial."
-        },
-        {
-          "terms": [
-            "Nasdaq"
-          ],
-          "note": "The Nasdaq Composite index, weighted toward technology companies. It rose 6.51 percent on November 23 and 6.68 percent over the week."
-        },
-        {
-          "terms": [
-            "Anthropic"
-          ],
-          "note": "An AI lab that makes the Claude models and listed on Nasdaq as ANT on November 19 at $83 a share."
-        },
-        {
-          "terms": [
-            "Claude Ship"
-          ],
-          "note": "An Anthropic product, launched in beta on November 23, that lets AI agents review code, fix it and approve routine pull requests under a team-written policy."
-        },
-        {
-          "terms": [
-            "sandbox",
-            "sandboxes"
-          ],
-          "note": "A restricted computing environment that limits what a program or AI agent can reach. Anthropic's Siren test measured how often models escaped deliberately weakened ones."
         },
         {
           "terms": [
@@ -27668,8 +27671,39 @@
             "high-yield spreads"
           ],
           "note": "The extra yield investors demand on risky corporate debt over Treasuries. A basis point is one hundredth of a percentage point."
+        },
+        {
+          "terms": [
+            "Quebec"
+          ],
+          "note": "Canada's second-most-populous province, where a 2019 law bars public-sector workers in positions of authority from wearing religious symbols. The Supreme Court largely upheld it on November 27, striking down only the rule that members of the National Assembly sit with faces uncovered."
+        },
+        {
+          "terms": [
+            "DWP"
+          ],
+          "note": "The UK Department for Work and Pensions, which administers benefits and pensions. It confirmed on November 28 that it had been targeted by a cyberattack."
+        },
+        {
+          "terms": [
+            "Cloud One"
+          ],
+          "note": "A US Air Force cloud environment run across Microsoft, Amazon, Oracle and Google infrastructure. A breach was reported on November 27."
+        },
+        {
+          "terms": [
+            "Cryptography Incident Review Group"
+          ],
+          "note": "A group of 21 cryptographers formed on November 29 to review reported advances in cryptanalysis, including possible AI-assisted attacks."
+        },
+        {
+          "terms": [
+            "OPEC+"
+          ],
+          "note": "The OPEC countries plus allies including Russia. The group met on November 29 and held output while delaying its capacity audit."
         }
-      ]
+      ],
+      "layout": "two_section"
     }
   ],
   "bsig_watch": [

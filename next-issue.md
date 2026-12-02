@@ -1,6 +1,8 @@
 # Seed notes for Issue 25: week of November 30 - December 6, 2026
 
-Verify everything against primary reporting before publishing. Follow `.claude/skills/current-regime/PLAYBOOK.md` step by step. Issue 24 covered November 23-29.
+Verify everything against primary reporting before publishing. Follow `.claude/skills/current-regime/PLAYBOOK.md` step by step. Issue 24 covered November 23-29 and was revised into the new **two-section** format: **The big regime changes** (the four core lanes, or three to five stories when a fifth genuinely huge story earns the space) and **Smaller stories** (undercurrent, commodities, wildcard, briefs, and the tracking appendix). Set `"layout": "two_section"` on issue 25. The point is hierarchy: a big mover goes in the top section, texture goes in the bottom, and a story is not inflated to fill a lane.
+
+Issue 24's revision made Huawei the law lead, moved the Nvidia shipment halt and the Claude sabotage thread into the AI summary, moved SpaceX/Tesla into markets and OPEC+ into the commodities lead, and broadened the cyber wildcard to the state and enterprise breach wave. Carry those lessons into 25: put the biggest dated regime mover in the top section even if it is not the usual lane.
 
 ## Leads already in view
 - **Nvidia and Huang:** the Senate Banking Committee hearing is December 3, with Huang as the sole witness; the board's independent-director investigation into the foreign-intelligence reports continues, and the National Security and Export Control Committee is new. Do not re-lead with the reinstatement itself.
@@ -8,7 +10,7 @@ Verify everything against primary reporting before publishing. Follow `.claude/s
 - **Spain:** PP 132 and Vox 52 have a 184-seat majority; the lower house meets December 23. Watch the coalition talks and whether Vox takes a cabinet post. Do not re-lead Spain.
 - **FCC/ABC:** the FCC's compliance report was due December 2 and the joint status report is due December 9. Watch whether the agency appeals or narrows the early-renewal proceeding.
 - **Huawei:** convicted on 10 of 12 counts on November 24; sentencing is September 2027 and an appeal is promised. The commercial and diplomatic fallout is the next story, not the verdict.
-- **Kalshi:** the Utah dismissal hearing is December 4; the state says the charges return if Kalshi does.
+- **Kalshi:** Utah dismissed the criminal charges on November 24 and cancelled the December 4 initial appearance; the state says it can refile if Kalshi returns. Watch whether Kalshi comes back, not a hearing.
 - **Anthropic:** the first lock-up tranche is December 15 and Nasdaq 100 inclusion is expected December 21. Watch the stock around those dates, not another IPO recap.
 - **ECB:** EU leaders put Pablo Hernandez de Cos forward on November 26; the confirmation hearing is December 7 and Lagarde leaves February 7, 2027.
 - **India:** the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill were tabled on November 30, after the cabinet cleared them on November 27. The Mumbai protest was November 29.
@@ -20,7 +22,7 @@ Verify everything against primary reporting before publishing. Follow `.claude/s
 - **SpaceX/Tesla:** the $3.5 trillion all-stock merger talks were reported November 24; the Terafab joint venture surfaced December 2. The merger is the in-window story for issue 24, the JV is issue 25 context.
 
 ## Forward calendar
-Dec 1 ISM manufacturing, construction spending · Dec 3 Huang Senate Banking hearing · Dec 4 Kalshi Utah hearing and the November employment report · Dec 7 ECB confirmation hearing for de Cos · Dec 8-9 FOMC and Summary of Economic Projections · Dec 14-15 G20 at Doral · Dec 15 Anthropic lock-up tranche · Dec 21 Nasdaq 100 inclusion expected · Dec 23 Spain's new lower house meets · Jan 5 Schatz ID-verification answers due · Jan 10 China's rare-earth suspension expires · Feb 7 Lagarde leaves the ECB.
+Dec 1 ISM manufacturing, construction spending · Dec 3 Huang Senate Banking hearing · Dec 4 November employment report · Dec 7 ECB confirmation hearing for de Cos · Dec 8-9 FOMC and Summary of Economic Projections · Dec 14-15 G20 at Doral · Dec 15 Anthropic lock-up tranche · Dec 21 Nasdaq 100 inclusion expected · Dec 23 Spain's new lower house meets · Jan 5 Schatz ID-verification answers due · Jan 10 China's rare-earth suspension expires · Feb 7 Lagarde leaves the ECB.
 
 ## Lane rules for 25
 - Deep-dive rotation: **climate and disasters**. `python3 sources.py deepdive 25`. Candidate angles: the El Niño flooding in California and northern Mexico, the Papua unrest, a dated climate ruling or adaptation report, or the COP31 aftermath. Pick one with a dated event and hard numbers, not a seasonal preview. This pays the climate coverage debt.
@@ -44,7 +46,7 @@ The radar runs six regimes: Global monetary tightening (dollar, gold, real yield
 - The November 23 rebound and the November 27 half session are issue 24's. Issue 25 starts from November 30.
 
 ## Big-story sweep notes for 25
-Do not lose: the Huang Senate hearing, the Gulf refinery and Kuwait escalation, Spain's coalition talks, the FCC compliance report, Huawei's appeal, Kalshi's December 4 hearing, the ECB handover, India's delimitation bill, South Africa's 122 bodies, New Mexico v. X, the Duterte trial, Papua, the California floods, Buffett's death, the SpaceX/Tesla Terafab JV, and the FOMC. Check the theatre rule and the date window carefully: many of these broke on November 30-December 2 and were outside issue 24.
+Do not lose: the Huang Senate hearing, the Gulf refinery and Kuwait escalation, Spain's coalition talks, the FCC compliance report, Huawei's appeal, Kalshi's dismissal and possible return, the ECB handover, India's delimitation bill, South Africa's 122 bodies, New Mexico v. X, the Duterte trial, Papua, the California floods, Buffett's death, the SpaceX/Tesla Terafab JV, and the FOMC. Check the theatre rule and the date window carefully: many of these broke on November 30-December 2 and were outside issue 24.
 
 ## Visuals
 Issue 24 carried three charts: Nvidia, the S&P 500 and December gold. Issue 25 needs at least three. Good candidates: a climate series for the deep-dive (NOAA ONI, precipitation or a damage series), Brent February around OPEC+ and the refinery strikes, the ten-year or Fed odds into the December 8-9 meeting, and an event photo if an open-licence image exists. Do not use a stock photo to reach the number.

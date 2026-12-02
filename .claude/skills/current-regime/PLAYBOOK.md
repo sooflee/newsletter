@@ -83,6 +83,12 @@ Fill this in (in your scratch notes) before drafting any prose:
 
 ## 4. Write the issue object
 
+From issue 24 on the issue has **two sections**: the big regime changes (the four core lanes,
+or three to five stories when a fifth genuinely huge story earns the space) and the smaller
+stories (undercurrent, commodities, wildcard, briefs, tracking). Set `"layout": "two_section"`;
+the renderers use it. The point of the split is hierarchy: a big mover goes in the top section,
+texture goes in the bottom, and a story is not inflated to fill a lane.
+
 Copy the previous issue object, change `id`, `week`, `date` (the Sunday), `date_label`,
 then replace every field. Write it into `regime_state.json -> issues` with a small Python
 script (`json.load`, append, `json.dump(..., indent=2, ensure_ascii=False)`), never by hand
