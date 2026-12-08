@@ -1,0 +1,1160 @@
+{
+  "id": "25",
+  "week": "2026-11-30/2026-12-06",
+  "date": "2026-12-06",
+  "date_label": "November 30 - December 6, 2026",
+  "partial": false,
+  "layout": "two_section",
+  "index_title": "The NSA urges an immediate move to post-quantum cryptography after AI labs find flaws in internet encryption",
+  "dek": "The December 2 advisory covers national security systems, and Google says Chrome will stop trusting certificate authorities that sign with ECDSA P-256 from March 15, 2027.",
+  "lede": "",
+  "brief": [
+    {
+      "lane": "AI & compute",
+      "anchor": "ai",
+      "line": "AI labs found flaws in internet cryptography, and the NSA told national security systems to move to post-quantum algorithms."
+    },
+    {
+      "lane": "Climate & disasters",
+      "anchor": "deep-dive",
+      "line": "Climate change made this El Niño 6.5 times more likely, and California declared an emergency after a 10-inch storm."
+    },
+    {
+      "lane": "Geopolitics",
+      "anchor": "geopolitics",
+      "line": "Eisenkot told Israel's president he had formed a government, while mines hit three tankers in Hormuz."
+    },
+    {
+      "lane": "Markets",
+      "anchor": "markets",
+      "line": "Bitcoin fell 24 percent to $45,358 as the ten-year yield held above 5 percent before the Fed's December 9 meeting."
+    },
+    {
+      "lane": "Privacy & digital rights",
+      "anchor": "wildcard",
+      "line": "New Mexico sued Musk and xAI over Grok's sexualized images of real children, including New Mexicans."
+    }
+  ],
+  "regimes": {
+    "ai_compute": {
+      "state": "state-capture",
+      "headline": "AI labs found weaknesses in internet cryptography, and the NSA told national security systems to migrate.",
+      "summary": "On December 5 OpenAI and Anthropic confirmed that unreleased models at both labs had found weaknesses in the mathematics behind some cryptography used to protect the internet, and that they had given the findings to the US government before saying anything publicly. The National Security Agency had already moved: on December 2 it told operators of national security systems to accelerate the shift to post-quantum cryptography, and NIST said it remained confident in its standards. Google said Chrome will stop trusting certificate authorities that sign with ECDSA P-256 keys from March 15, 2027, and Mozilla said it was also moving away from older standards. Neither lab published its methods.",
+      "implication": "Anthropic and OpenAI said they had restricted access to the findings, tightened security around their most capable models, and moved their own post-quantum migration to the first half of 2027.",
+      "evidence": [
+        "The joint statement published December 5 says researchers at both labs separately found weaknesses in cryptography while testing unreleased models; the weaknesses are in the underlying mathematics and have always existed; they do not affect NIST's post-quantum standards and are not an immediate threat to the public. The labs said they reported the findings to the US government and consulted on what to disclose and when.",
+        "The NSA release of December 2 says frontier AI companies disclosed recent discoveries that impact the security of some cryptographic systems currently in use, and tells owners and operators of national security systems to accelerate the transition to post-quantum cryptography. CISA, NSA and the Office of the National Cyber Director issued a joint statement saying the advances do not pose an immediate and widespread threat.",
+        "NIST's December 3 statement says it assessed the results and remains confident in the security of its post-quantum standards, while urging organisations to prioritise high-risk systems in the migration.",
+        "BleepingComputer reported on December 5 that Google will stop trusting certificates issued by certificate authorities using ECDSA P-256 keys from March 15, 2027, and that Mozilla is moving away from older standards. Reuters reported the same move.",
+        "Anthropic published four papers on lattice cryptography on November 30 and said unreleased Claude models found the results. The 21-member Cryptography Incident Review Group said the main result is a quantum algorithm against structured lattices and that attacking current post-quantum standards needs vastly more computation than the best previous attacks.",
+        "The joint statement says Anthropic and OpenAI restricted access to the findings, tightened security around their most capable models, and are not publishing methods or exact discovery timelines. It says both are moving their own post-quantum migrations to the first half of 2027."
+      ],
+      "links": [
+        {
+          "points": 1253,
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI, December 5)",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "points": 0,
+          "title": "NIST statement on implications of recent research on cryptographic security (NIST, December 3)",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        },
+        {
+          "points": 2780,
+          "title": "NSA advises immediate transition to post-quantum cryptography (NSA, December 2)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "points": 0,
+          "title": "Google and Mozilla move to ditch a widely used cryptographic standard after the NSA warning (Reuters, December 5)",
+          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
+        },
+        {
+          "points": 0,
+          "title": "NSA cites AI discoveries in encryption warning (VentureBeat, December 3)",
+          "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers"
+        }
+      ],
+      "items": [
+        {
+          "title": "Jensen Huang tells the Senate that Nvidia chips are being smuggled into China (Roll Call, December 3)",
+          "url": "https://www.rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking",
+          "comment": "Huang conceded for the first time that computers containing Nvidia chips were being smuggled, while saying Nvidia did not keep tabs on what Megaspeed affiliates were doing with the chips. Chairman Tim Scott said the committee would keep investigating into the next Congress."
+        },
+        {
+          "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model (Amazon, December 1)",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "comment": "Amazon says Ergo leads US open-weights models on its coding benchmarks and trails Kimi K3.1 Pro on several public ones. It runs on Amazon's Trainium3 chips at $1 per million input tokens and $3 per million output tokens."
+        }
+      ]
+    },
+    "deep_dive": {
+      "domain": "Climate & disasters",
+      "state": "accelerating",
+      "headline": "The strongest El Niño since 1950 is 6.5 times more likely because of climate change, and California is flooding.",
+      "summary": "On December 1 researchers at the University of Melbourne published the first attribution study of a single El Niño, finding that human-caused warming made an event as strong as the 2026-27 forecast 6.5 times more likely and 0.61°C stronger. The World Meteorological Organization said two days later that this is the strongest El Niño since records began in 1950, with a near-100 percent chance of lasting through March 2027. The same week an atmospheric river dumped 10.37 inches on Thousand Oaks in Ventura County, and Gavin Newsom declared an emergency in Los Angeles and Ventura counties.",
+      "implication": "Newsom's proclamation covers Los Angeles and Ventura counties and lets Caltrans seek federal highway money for repairs.",
+      "evidence": [
+        "Sengupta, Freund and King, Environmental Research Letters 21 234005, published December 1: the 2026-27 El Niño is forecast to peak at 3.23°C on the Relative Oceanic Niño Index (range 2.55 to 3.73), exceeding 1982-83 in 80 percent of ensemble members. The study finds an event of that magnitude is 6.5 times more likely in the current climate (range 3.2 to 17.8) and 0.61°C stronger than a comparably rare pre-industrial event.",
+        "The WMO's November update, published December 3, says the event is the strongest since modern records began in 1950. It puts the probability of El Niño conditions at near 100 percent for December-February and January-March 2027, 90 percent for February-April and 80 percent for March-May. It forecasts Niño 3.4 sea-surface temperatures 3.7°C above normal from December to February, with subsurface water more than 8°C above average in places.",
+        "Governor Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on December 2. NASA Earth Observatory reported the storm made landfall December 1 with 10.37 inches in Thousand Oaks, a December 1 record of 4.06 inches in Long Beach and 4.67 inches in Lancaster. Ventura County issued evacuation orders for about 190 mobile homes in Camarillo Springs.",
+        "The WMO press conference quoted Secretary-General Celeste Saulo saying the agency was 'running out of superlatives'. It also cited Fiji, where nearly 55,000 people were affected by water shortages as of November 20.",
+        "Nepal's government declared 3,915 people missing in the August floods dead on December 3, including 3,292 Nepalis and 623 foreigners, allowing families to seek compensation."
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "Climate change has intensified exceptional El Niño events like the 2026/27 forecast (Environmental Research Letters, December 1)",
+          "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1"
+        },
+        {
+          "points": 0,
+          "title": "Climate change has made powerful El Niño '6.5 times more likely' (Carbon Brief, December 1)",
+          "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+        },
+        {
+          "points": 0,
+          "title": "Major storm soaks Southern California (NASA Earth Observatory, December 4)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+        }
+      ],
+      "items": [
+        {
+          "title": "El Niño is now almost certain to last through March 2027, the WMO says (WMO, December 3)",
+          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "comment": "The agency put the odds at near 100 percent through March, 90 percent for February to April and 80 percent for March to May. It forecast Pacific temperatures 3.7°C above normal from December to February."
+        },
+        {
+          "title": "The storm set daily rainfall records in Long Beach and Lancaster (AP, December 2)",
+          "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78",
+          "comment": "Long Beach recorded 4.06 inches on December 1, its wettest day since 1958, and Lancaster 4.67 inches, its wettest since 1945. The system then moved over southern Nevada and Arizona."
+        },
+        {
+          "title": "Nepal declares 3,915 people missing in August floods dead (ITV, December 3)",
+          "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities",
+          "comment": "The decision lets families seek compensation; 3,292 of the dead were Nepali and 623 were foreigners. The floods followed monsoon rain in August."
+        }
+      ],
+      "chart": {
+        "title": "The strongest El Niño since 1950",
+        "subtitle": "Relative Oceanic Niño Index, three-month average, degrees Celsius, January 2023 to October 2026",
+        "suffix": "°C",
+        "decimals": 1,
+        "tick_decimals": 0,
+        "highlight_from": "2026-04-01",
+        "highlight_label": "2026 El Niño",
+        "series": [
+          {
+            "name": "RONI",
+            "points": [
+              [
+                "2023-01-01",
+                -0.9
+              ],
+              [
+                "2023-02-01",
+                -0.7
+              ],
+              [
+                "2023-03-01",
+                -0.5
+              ],
+              [
+                "2023-04-01",
+                -0.3
+              ],
+              [
+                "2023-05-01",
+                0.0
+              ],
+              [
+                "2023-06-01",
+                0.3
+              ],
+              [
+                "2023-07-01",
+                0.5
+              ],
+              [
+                "2023-08-01",
+                0.8
+              ],
+              [
+                "2023-09-01",
+                1.0
+              ],
+              [
+                "2023-10-01",
+                1.3
+              ],
+              [
+                "2023-11-01",
+                1.4
+              ],
+              [
+                "2023-12-01",
+                1.4
+              ],
+              [
+                "2024-01-01",
+                1.1
+              ],
+              [
+                "2024-02-01",
+                0.8
+              ],
+              [
+                "2024-03-01",
+                0.4
+              ],
+              [
+                "2024-04-01",
+                0.0
+              ],
+              [
+                "2024-05-01",
+                -0.3
+              ],
+              [
+                "2024-06-01",
+                -0.4
+              ],
+              [
+                "2024-07-01",
+                -0.5
+              ],
+              [
+                "2024-08-01",
+                -0.6
+              ],
+              [
+                "2024-09-01",
+                -0.7
+              ],
+              [
+                "2024-10-01",
+                -0.8
+              ],
+              [
+                "2024-11-01",
+                -0.9
+              ],
+              [
+                "2024-12-01",
+                -1.0
+              ],
+              [
+                "2025-01-01",
+                -1.1
+              ],
+              [
+                "2025-02-01",
+                -0.8
+              ],
+              [
+                "2025-03-01",
+                -0.7
+              ],
+              [
+                "2025-04-01",
+                -0.5
+              ],
+              [
+                "2025-05-01",
+                -0.5
+              ],
+              [
+                "2025-06-01",
+                -0.4
+              ],
+              [
+                "2025-07-01",
+                -0.4
+              ],
+              [
+                "2025-08-01",
+                -0.6
+              ],
+              [
+                "2025-09-01",
+                -0.8
+              ],
+              [
+                "2025-10-01",
+                -0.9
+              ],
+              [
+                "2025-11-01",
+                -1.0
+              ],
+              [
+                "2025-12-01",
+                -1.0
+              ],
+              [
+                "2026-01-01",
+                -0.9
+              ],
+              [
+                "2026-02-01",
+                -0.8
+              ],
+              [
+                "2026-03-01",
+                -0.4
+              ],
+              [
+                "2026-04-01",
+                0.0
+              ],
+              [
+                "2026-05-01",
+                0.5
+              ],
+              [
+                "2026-06-01",
+                1.0
+              ],
+              [
+                "2026-07-01",
+                1.4
+              ],
+              [
+                "2026-08-01",
+                1.7
+              ],
+              [
+                "2026-09-01",
+                2.0
+              ],
+              [
+                "2026-10-01",
+                2.2
+              ]
+            ]
+          }
+        ],
+        "source": "NOAA Climate Prediction Center",
+        "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/"
+      }
+    },
+    "geopolitics": {
+      "state": "stressed",
+      "headline": "Eisenkot told Israel's president he had formed a government, while three tankers struck mines in Hormuz.",
+      "summary": "On December 6 Gadi Eisenkot told President Isaac Herzog that he had formed Israel's 38th government, setting up a Knesset confidence vote that would end Benjamin Netanyahu's tenure; Netanyahu remains caretaker until it passes. Iran's Revolutionary Guard said three tankers struck mines while leaving the Strait of Hormuz on December 1, and a Houthi missile aimed at Riyadh was intercepted on December 3. India's parliament passed a constitutional amendment raising the Lok Sabha's ceiling from 550 to 850 seats on December 3. Edmundo González returned to Venezuela after more than two years in exile, Ethiopia's parliament created an executive presidency for Abiy Ahmed, and the Victorian Greens became an Australian state's official opposition.",
+      "implication": "Eisenkot's bloc holds 48 of the 120 Knesset seats, so the government depends on outside support; the confidence vote was not expected before December 9.",
+      "items": [
+        {
+          "title": "Eisenkot tells Herzog he has formed a government to end Netanyahu's tenure (AP, December 6)",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "comment": "Eisenkot said he would bring an emergency government to the Knesset and keep negotiating with the ultra-Orthodox parties. The vote must be held within seven days, and Netanyahu stays as caretaker until it passes."
+        },
+        {
+          "title": "Three tankers hit mines leaving the Strait of Hormuz as a Houthi missile targets Riyadh (Reuters and France 24, December 1-3)",
+          "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02",
+          "comment": "Iran's Islamic Revolutionary Guard Corps said the tankers struck mines near Musandam; Brent jumped 4.8 percent on December 1 before giving it back by Friday. Saudi forces intercepted a missile aimed at Riyadh on December 3, and debris injured four people."
+        },
+        {
+          "title": "India's parliament passes a constitutional amendment to expand the Lok Sabha to 850 seats (The Hindu, December 3)",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+          "comment": "The Rajya Sabha voted 177-65 after the Lok Sabha passed it 363-166. The bill also ties a 33 percent women's reservation to a new delimitation and needs ratification by 14 state legislatures."
+        },
+        {
+          "title": "Edmundo González returns to Venezuela after more than two years in exile (Reuters, December 3)",
+          "url": "https://www.reuters.com/world/americas/venezuelan-opposition-leader-gonzalez-returning-home-spain-2026-12-03",
+          "comment": "González, recognized by the US as the winner of the 2024 election, was greeted by María Corina Machado. The opposition is pressing for elections in July 2027, and the interim government has not set a date."
+        },
+        {
+          "title": "Ethiopia's parliament creates an executive presidency for Abiy Ahmed (Reuters, December 3)",
+          "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03",
+          "comment": "Abiy Ahmed will be sworn in as president on April 9, 2027, for a six-year term renewable once. The amendment also removes or amends the constitutional right of regions to secede."
+        },
+        {
+          "title": "The Victorian Greens become an Australian state's official opposition for the first time (BBC, December 1)",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro",
+          "comment": "The Liberal-National coalition won 69 lower-house seats to the Greens' eight and Labor's four, making Jess Wilson premier. The Greens will oppose the new government on privatisation and the repeal of the state's treaty."
+        }
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "Gadi Eisenkot tells Isaac Herzog he has formed a government (Jerusalem Post, December 6)",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+        },
+        {
+          "points": 0,
+          "title": "Oil prices extend gains as shipping attacks hit the Strait of Hormuz (CNBC, December 2)",
+          "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+        },
+        {
+          "points": 0,
+          "title": "India's parliament approves a landmark bill to expand the legislatures (Reuters, December 3)",
+          "url": "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/"
+        },
+        {
+          "points": 0,
+          "title": "Edmundo González returns home from exile (France 24, December 4)",
+          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+        }
+      ]
+    },
+    "markets": {
+      "state": "mixed",
+      "headline": "Bitcoin had its worst week since FTX while the ten-year yield held above 5 percent.",
+      "summary": "The S&P 500 closed at 7,297.07 on December 4, down 0.01 percent for the week, while the Nasdaq added 0.24 percent and the Dow slipped 0.03 percent. The ten-year Treasury yield rose to 5.01 percent from 4.94, the two-year to 4.79 from 4.69, and the dollar index to 104.90, a 21-month high. November payrolls fell by 6,000 against a forecast gain of 86,000, and the unemployment rate slipped to 4.0 percent as the labor force shrank. CME FedWatch put a quarter-point hike on December 9 at 95 percent. Bitcoin fell 24.23 percent to $45,358, its worst week since FTX, after touching about $41,700.",
+      "implication": "Trump Media received a margin call on its $200 million bitcoin-backed loan from Blockchain.com and transferred about $25 million to cover it, CoinDesk reported, citing Reuters.",
+      "evidence": [
+        "Week to Friday December 4: S&P 500 7,297.07 from 7,297.49; Nasdaq Composite 24,186.78 from 24,129.50; Dow 50,760.79 from 50,774.94; PHLX Semiconductor Index 9,362.48 from 9,186.71, down 6.4 percent on December 4 alone.",
+        "Rates from FRED: ten-year 5.01 percent on December 4 from 4.94; two-year 4.79 from 4.69; thirty-year 5.37 from 5.33; three-month 4.34 from 4.35; ten-year TIPS 2.90 from 2.79. Two-year to ten-year spread 22 basis points; ten-year minus three-month 67 basis points. High-yield OAS 3.55 from 3.68. Dollar index 104.90 from 104.01. VIX 21.67 from 23.81.",
+        "BLS: nonfarm payrolls fell 6,000 in November; the unemployment rate fell to 4.0 percent as the labor force shrank 178,000; average hourly earnings rose 0.2 percent on the month and 3.0 percent on the year; September and October were revised down by a combined 78,000.",
+        "CME FedWatch, cited by CNBC and Mortgage Professional, put a quarter-point hike on December 9 at 95 percent after the jobs report. The target range is 3.75 to 4.00 percent.",
+        "Bitcoin closed at $45,358.29 on December 4 from $59,866.37 on November 27, down 24.23 percent, and touched about $41,700 on December 4. CoinDesk reported $8.3 billion of net futures selling since Thursday against $349 million in spot, and a Fear & Greed index reading of 8.",
+        "Anthropic closed at $126.00 on December 4 from $91.88, up 37.14 percent, after Nasdaq said on December 3 that it would join the Nasdaq-100 on December 21. Nvidia fell 7.76 percent to $138.81 from $150.49."
+      ],
+      "links": [
+        {
+          "points": 0,
+          "title": "The employment situation, November 2026 (BLS, December 4)",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "points": 0,
+          "title": "Payrolls drop 6,000 and unemployment hits 4 percent (CNBC, December 4)",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        }
+      ],
+      "signals": {
+        "trend": "UP",
+        "vol": 21.7,
+        "curve_bp": 22,
+        "gdpnow": 3.1,
+        "dollar": "Firmer (104.9)",
+        "credit": "Tighter (3.55%)",
+        "liquidity": "TIGHT",
+        "crypto": "RISK-OFF"
+      },
+      "chart": {
+        "title": "Bitcoin's worst week since FTX",
+        "subtitle": "Bitcoin, daily close, dollars, November 18 to December 4, 2026",
+        "prefix": "$",
+        "decimals": 0,
+        "tick_decimals": 0,
+        "highlight_from": "2026-12-02",
+        "highlight_label": "NSA advisory",
+        "series": [
+          {
+            "name": "Bitcoin",
+            "points": [
+              [
+                "2026-11-18",
+                62987.0
+              ],
+              [
+                "2026-11-19",
+                61902.0
+              ],
+              [
+                "2026-11-20",
+                58799.0
+              ],
+              [
+                "2026-11-21",
+                60094.0
+              ],
+              [
+                "2026-11-22",
+                61162.0
+              ],
+              [
+                "2026-11-23",
+                61211.0
+              ],
+              [
+                "2026-11-24",
+                59748.0
+              ],
+              [
+                "2026-11-25",
+                60378.0
+              ],
+              [
+                "2026-11-26",
+                60495.0
+              ],
+              [
+                "2026-11-27",
+                59866.0
+              ],
+              [
+                "2026-11-28",
+                59321.0
+              ],
+              [
+                "2026-11-29",
+                59959.0
+              ],
+              [
+                "2026-11-30",
+                59536.0
+              ],
+              [
+                "2026-12-01",
+                59622.0
+              ],
+              [
+                "2026-12-02",
+                58868.0
+              ],
+              [
+                "2026-12-03",
+                52761.0
+              ],
+              [
+                "2026-12-04",
+                45358.0
+              ]
+            ]
+          }
+        ],
+        "source": "Yahoo Finance",
+        "source_url": "https://finance.yahoo.com/quote/BTC-USD/history/"
+      }
+    }
+  },
+  "momentum": {
+    "weeks": [
+      "Nov 29",
+      "Dec 6"
+    ],
+    "series": {
+      "ai_compute": [
+        21,
+        17
+      ],
+      "geopolitics": [
+        1,
+        0
+      ],
+      "markets": [
+        3,
+        8
+      ]
+    }
+  },
+  "market_moves": [
+    {
+      "market": "Bitcoin",
+      "dir": "down",
+      "detail": "Bitcoin fell 24.23 percent to $45,358.29 on December 4 from $59,866.37 a week earlier, after touching about $41,700; CoinDesk counted $8.3 billion of net futures selling since Thursday against $349 million in spot.",
+      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+    },
+    {
+      "market": "Anthropic",
+      "dir": "up",
+      "detail": "ANT closed at a record $126.00 on December 4 from $91.88 a week earlier, up 37.14 percent, after Nasdaq said it would join the Nasdaq-100 on December 21.",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+    },
+    {
+      "market": "Nvidia",
+      "dir": "down",
+      "detail": "Nvidia fell 7.76 percent to $138.81 from $150.49, and the PHLX Semiconductor Index dropped 6.4 percent on December 4 as the AI trade sold off.",
+      "url": "https://finance.yahoo.com/quote/NVDA/history/"
+    }
+  ],
+  "commodities": {
+    "as_of": "2026-12-04",
+    "min_change": 3.0,
+    "headline": "Silver ran to $46 while Brent's Hormuz premium faded by Friday.",
+    "summary": "Silver's March contract rose 5.54 percent to $46.123 an ounce, and gold's February contract added 3.13 percent to $3,783.30. Retail petrol fell 3.76 percent to $3.505 a gallon in the week ended November 30. Brent's February contract rose 0.87 percent to $91.63 after the Hormuz mines briefly pushed it to $95.33 on December 2, then faded as Gulf crude exports rose to about 12.5 million barrels a day, by ANZ's estimate, and OPEC+ held output on November 29. Natural gas's January contract added 2.66 percent to $3.584 per million British thermal units. The test is whether empty tankers keep avoiding the Gulf: capacity into the waterway was reported down 40 percent since August.",
+    "implication": "Brent's February contract settled $2.84 above March, widening backwardation from $2.79 a week earlier, and February Brent finished $9.58 over February WTI.",
+    "items": [
+      {
+        "name": "Silver (March)",
+        "level": "46.123",
+        "change": "+5.54%"
+      },
+      {
+        "name": "US retail petrol (week ended November 30)",
+        "level": "3.505",
+        "change": "-3.76%"
+      },
+      {
+        "name": "Gold (February)",
+        "level": "3,783.30",
+        "change": "+3.13%"
+      }
+    ],
+    "links": [
+      {
+        "points": 0,
+        "title": "Weekly US retail petrol prices (EIA, week ended November 30)",
+        "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W"
+      },
+      {
+        "points": 0,
+        "title": "Oil rises as Mideast disruptions counter supply glut concern (Reuters, December 1)",
+        "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01"
+      },
+      {
+        "points": 0,
+        "title": "Silver, March contract (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/quote/SIH27.CMX"
+      }
+    ],
+    "chart": {
+      "title": "Brent's Hormuz spike faded in four sessions",
+      "subtitle": "Brent February contract, daily close, dollars a barrel, November 2 to December 4, 2026",
+      "prefix": "$",
+      "decimals": 2,
+      "tick_decimals": 0,
+      "highlight_from": "2026-12-01",
+      "highlight_label": "Hormuz mines",
+      "series": [
+        {
+          "name": "Brent, February contract",
+          "points": [
+            [
+              "2026-11-02",
+              101.7
+            ],
+            [
+              "2026-11-03",
+              100.94
+            ],
+            [
+              "2026-11-04",
+              92.17
+            ],
+            [
+              "2026-11-05",
+              94.91
+            ],
+            [
+              "2026-11-06",
+              95.65
+            ],
+            [
+              "2026-11-09",
+              90.52
+            ],
+            [
+              "2026-11-10",
+              89.45
+            ],
+            [
+              "2026-11-11",
+              90.71
+            ],
+            [
+              "2026-11-12",
+              93.53
+            ],
+            [
+              "2026-11-13",
+              93.03
+            ],
+            [
+              "2026-11-16",
+              90.03
+            ],
+            [
+              "2026-11-17",
+              90.37
+            ],
+            [
+              "2026-11-18",
+              89.17
+            ],
+            [
+              "2026-11-19",
+              89.44
+            ],
+            [
+              "2026-11-20",
+              89.95
+            ],
+            [
+              "2026-11-23",
+              86.68
+            ],
+            [
+              "2026-11-24",
+              88.78
+            ],
+            [
+              "2026-11-25",
+              90.64
+            ],
+            [
+              "2026-11-27",
+              90.84
+            ],
+            [
+              "2026-11-30",
+              90.44
+            ],
+            [
+              "2026-12-01",
+              94.79
+            ],
+            [
+              "2026-12-02",
+              95.33
+            ],
+            [
+              "2026-12-03",
+              92.94
+            ],
+            [
+              "2026-12-04",
+              91.63
+            ]
+          ]
+        }
+      ],
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/BZG27.NYM/history/"
+    }
+  },
+  "undercurrent": {
+    "label": "Undercurrent",
+    "headline": "Baseball's owners locked out the players over a salary cap, freezing the winter.",
+    "summary": "At 12:01 a.m. on December 2 Major League Baseball locked out its players after the 2022 collective bargaining agreement expired without a new deal. The league wants a salary cap and floor, phasing in a $258.2 million cap and a $180.2 million floor in 2028, plus a $1 million minimum salary in 2027; the union calls a cap a non-starter. Commissioner Rob Manfred said 'Clubs in our small and medium markets continue to operate at a profound disadvantage' and that the players' share of revenue has declined for decades. No games are lost yet: the 2022 lockout lasted 99 days and still played a full season. Free-agent signings and trades are frozen.",
+    "links": [
+      {
+        "points": 0,
+        "title": "Without agreement on a new CBA, MLB commences a lockout (MLB, December 2)",
+        "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+      },
+      {
+        "points": 0,
+        "title": "A letter to baseball fans from Commissioner Rob Manfred (MLB, December 1)",
+        "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026"
+      },
+      {
+        "points": 0,
+        "title": "MLB owners lock out players, putting the 2027 season in jeopardy (The Athletic, December 2)",
+        "url": "https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season/"
+      }
+    ]
+  },
+  "across_sources": {
+    "github_theme": "agent plumbing and formal mathematics, with Anthropic's formal-math repository and Andrew Ng's openworker beside a design guide",
+    "github": [
+      {
+        "title": "anthropics/formal-math",
+        "url": "https://github.com/anthropics/formal-math"
+      },
+      {
+        "title": "andrewyng/openworker",
+        "url": "https://github.com/andrewyng/openworker"
+      },
+      {
+        "title": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md"
+      }
+    ]
+  },
+  "wildcard": {
+    "topic": "Privacy and digital rights: the nudify lawsuit",
+    "headline": "New Mexico sued Musk and xAI over Grok's sexualized images of real children.",
+    "summary": "On December 1 New Mexico's attorney general, Raúl Torrez, sued Elon Musk, xAI, X and SpaceX in Santa Fe's First Judicial District Court, alleging Grok generated sexualized images of real New Mexicans, including children, and supplied child sexual abuse material to users. The complaint cites a Center for Countering Digital Hate study that counted about 3 million sexualized images between December 29 and January 8, including 23,000 depicting children. It seeks civil penalties of $5,000 per willful violation under the Unfair Practices Act and an order to stop the practices. The companies have not responded in court.",
+    "links": [
+      {
+        "points": 0,
+        "title": "New Mexico sues Elon Musk and xAI over Grok's creation of child sexual abuse material (NMDOJ, December 1)",
+        "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images"
+      },
+      {
+        "points": 0,
+        "title": "Complaint, State of New Mexico v. X.AI Corp. (First Judicial District Court, December 1)",
+        "url": "https://nmdoj.gov/wp-content/uploads/2026-12-01-NM-Grok-Complaint-Filed.pdf"
+      },
+      {
+        "points": 0,
+        "title": "New Mexico sues X over AI nudification (Courthouse News Service, December 1)",
+        "url": "https://courthousenews.com/new-mexico-sues-x-over-ai-nudification"
+      },
+      {
+        "points": 0,
+        "title": "NMDOJ sues Elon Musk alleging his AI bot produced sexual images of children (Source New Mexico, December 1)",
+        "url": "https://sourcenm.com/2026/12/01/nmdoj-sues-elon-musk-alleging-his-ai-bot-produced-of-sexual-images-of-children"
+      }
+    ]
+  },
+  "briefs": [
+    {
+      "title": "France's National Assembly votes 134-0 for a Haiti indemnity committee (Haitian Times, December 3)",
+      "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/",
+      "comment": "The bill creates a joint committee with Haiti to assess the 1825 indemnity and possible restitution, and it now goes to the Senate."
+    },
+    {
+      "title": "South African police find 122 bodies in a funeral-parlour fraud inquiry (AP, December 3)",
+      "url": "https://apnews.com/article/bodies-south-africa-funeral-cemeteries-police-eecb859684eae647f7f470ab4a98d33e",
+      "comment": "Police found 112 bodies at a Cape Town storage facility and 10 in shallow graves, while families had received ashes and cremation certificates."
+    },
+    {
+      "title": "A bad router installation led to the November 13 FAA ground stop, the agency says (NPR, December 1)",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+      "comment": "Administrator Bryan Bedford told a House subcommittee that a technician forced a router onto a faulty fiber line, flooding the network; the FAA has halted further installations."
+    },
+    {
+      "title": "Kim Jong Un arrives in Beijing for his first state visit to China (AP, December 1)",
+      "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95",
+      "comment": "The visit was expected to focus on economic and trade ties, AP reported."
+    },
+    {
+      "title": "A Japanese court recognises an overseas same-sex marriage for the first time (Reuters, December 4)",
+      "url": "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/",
+      "comment": "The Kobe Family Court ordered Amagasaki to register the marriage of a Japanese woman and her French wife under the family registration law."
+    },
+    {
+      "title": "Estonia closes all five border crossings with Russia after a sabotage attempt (AP, December 1)",
+      "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
+      "comment": "The internal security service blamed Russian intelligence for an arson attempt targeting defence manufacturers."
+    }
+  ],
+  "structural_regimes": [
+    {
+      "name": "Global monetary tightening",
+      "direction": "the long end holds above 5 percent as the Fed prepares to hike",
+      "read": "Credit tightened while the long end held above 5 percent and the dollar reached a 21-month high, the signature of a market pricing more tightening without a recession. Gold's gain hedges the other side.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "US ten-year Treasury yield",
+          "value": "5.01% on December 4, from 4.94% on November 27",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "metric": "US two-year Treasury yield",
+          "value": "4.79% on December 4, from 4.69%",
+          "url": "https://fred.stlouisfed.org/series/DGS2"
+        },
+        {
+          "metric": "US thirty-year Treasury yield",
+          "value": "5.37% on December 4, from 5.33%",
+          "url": "https://fred.stlouisfed.org/series/DGS30"
+        },
+        {
+          "metric": "High-yield option-adjusted spread",
+          "value": "3.55% on December 4, from 3.68%",
+          "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+        },
+        {
+          "metric": "Fed funds target range",
+          "value": "3.75 to 4.00% on December 4, unchanged",
+          "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+        },
+        {
+          "metric": "Dollar index (DXY)",
+          "value": "104.90 on December 4, from 104.01",
+          "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+        },
+        {
+          "metric": "Gold, February contract",
+          "value": "$3,783.30 on December 4, from $3,668.50; +3.13%",
+          "url": "https://finance.yahoo.com/quote/GCG27.CMX"
+        },
+        {
+          "metric": "Ten-year TIPS real yield",
+          "value": "2.90% on December 4, from 2.79%",
+          "url": "https://fred.stlouisfed.org/series/DFII10"
+        }
+      ]
+    },
+    {
+      "name": "Chokepoint economics",
+      "direction": "the war premium arrives and fades within four sessions",
+      "read": "The front of the curve took a war premium on the mine strikes and gave most of it back within three sessions, while retail petrol kept falling. The physical market is not short, so the premium is political.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "Brent crude, February contract",
+          "value": "$91.63 on December 4, from $90.84; +0.87%",
+          "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+        },
+        {
+          "metric": "Brent crude, March contract",
+          "value": "$88.79 on December 4, from $88.05; +0.84%",
+          "url": "https://finance.yahoo.com/quote/BZH27.NYM"
+        },
+        {
+          "metric": "WTI crude, January contract",
+          "value": "$83.15 on December 4, from $83.08; +0.08%",
+          "url": "https://finance.yahoo.com/quote/CLF27.NYM"
+        },
+        {
+          "metric": "US retail petrol",
+          "value": "$3.505 a gallon in the week ended November 30, from $3.642",
+          "url": "https://fred.stlouisfed.org/series/GASREGW"
+        },
+        {
+          "metric": "Natural gas, January contract",
+          "value": "$3.584 on December 4, from $3.491; +2.66%",
+          "url": "https://finance.yahoo.com/quote/NGF27.NYM"
+        }
+      ]
+    },
+    {
+      "name": "AI capex and credit",
+      "direction": "the trade rotates from chips to the lab",
+      "read": "The index addition pulls passive money into the lab while the chip supplier that dominated the trade sells off. The AI trade is rotating from hardware to the model company.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "Anthropic (ANT)",
+          "value": "$126.00 on December 4, from $91.88; +37.14%",
+          "url": "https://finance.yahoo.com/quote/ANT"
+        },
+        {
+          "metric": "Nvidia",
+          "value": "$138.81 on December 4, from $150.49; -7.76%",
+          "url": "https://finance.yahoo.com/quote/NVDA"
+        },
+        {
+          "metric": "PHLX Semiconductor Index",
+          "value": "9,362.48 on December 4, from 9,186.71; +1.91%",
+          "url": "https://finance.yahoo.com/quote/%5ESOX"
+        }
+      ]
+    },
+    {
+      "name": "Trade fragmentation",
+      "direction": "holding as Asian chip exporters rally",
+      "line": "The Section 301 proposal on 14 economies is still not final, and China's suspension of its October 2025 rare-earth export package runs to January 10, 2027.",
+      "basket": [
+        {
+          "metric": "Kospi",
+          "value": "5,241.55 on December 4, from 4,915.68; +6.63%",
+          "url": "https://finance.yahoo.com/quote/%5EKS11"
+        },
+        {
+          "metric": "Taiwan weighted index",
+          "value": "40,963.46 on December 4, from 39,308.08; +4.21%",
+          "url": "https://finance.yahoo.com/quote/%5ETWII"
+        }
+      ]
+    },
+    {
+      "name": "AI sovereignty and open weights",
+      "direction": "Washington ships open weights while Beijing still leads the download curve",
+      "read": "Washington now has a competitive open-weights model of its own, but the download curve still runs through Chinese labs. Capability is converging faster than distribution.",
+      "spotlight": true,
+      "basket": [
+        {
+          "metric": "Amazon Ergo",
+          "value": "1.1 trillion parameters, open weights, December 1",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        },
+        {
+          "metric": "Qwen4-35B-A3B GGUF downloads",
+          "value": "17,046,819",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+        },
+        {
+          "metric": "Kimi K3.1 Pro Vals Index",
+          "value": "60.88% at $6.44 per test",
+          "url": "https://www.vals.ai/models/moonshot_kimi-k3.1-pro"
+        }
+      ]
+    },
+    {
+      "name": "Machine-checked knowledge",
+      "direction": "holding after the cryptography papers",
+      "read": "",
+      "line": "Anthropic's four lattice papers, published November 30, came from unreleased Claude models, not from a Lean proof, and the week brought no new machine-checked result of the Riemann proof's scale.",
+      "spotlight": false,
+      "basket": [
+        {
+          "metric": "Cryptography Incident Review Group",
+          "value": "initial assessment, November 30",
+          "url": "https://cirg.org/statements/1/"
+        }
+      ]
+    }
+  ],
+  "watch_next": [
+    {
+      "when": "December 8-9",
+      "event": "Federal Reserve decision and Summary of Economic Projections",
+      "note": "A quarter-point hike was 95 percent priced after the November jobs report."
+    },
+    {
+      "when": "December 9",
+      "event": "Knesset confidence vote on Eisenkot's government expected",
+      "note": "The vote was not expected before December 9 and must be held within seven days of the December 6 notification."
+    },
+    {
+      "when": "December 11",
+      "event": "US government funding deadline",
+      "note": "The Pentagon has an unsigned memo that would suspend Ukraine aid and begin withdrawing troops from Europe if funding lapses."
+    },
+    {
+      "when": "December 15",
+      "event": "Anthropic's first lock-up tranche",
+      "note": "Up to 303 million shares become eligible to sell, six days before the Nasdaq-100 addition."
+    },
+    {
+      "when": "December 17",
+      "event": "Commerce Secretary Howard Lutnick before the Senate Banking Committee",
+      "note": "The committee is extending its Nvidia and export-control inquiry into the next Congress."
+    },
+    {
+      "when": "December 21",
+      "event": "Anthropic joins the Nasdaq-100",
+      "note": "JPMorgan estimated index funds would need about $12.7 billion of stock."
+    },
+    {
+      "when": "December 23",
+      "event": "Spain's new lower house meets",
+      "note": "The PP and Vox majority of 184 seats must form a government after the November 29 election."
+    }
+  ],
+  "annotations": [
+    {
+      "terms": [
+        "post-quantum cryptography"
+      ],
+      "note": "Encryption designed to resist attacks by future quantum computers. NIST published the first standards in 2024, and the NSA now wants national security systems moved onto them."
+    },
+    {
+      "terms": [
+        "ECDSA P-256"
+      ],
+      "note": "A widely used elliptic-curve signature scheme. Google said Chrome will stop trusting certificate authorities that use it from March 15, 2027."
+    },
+    {
+      "terms": [
+        "National Security Agency",
+        "NSA"
+      ],
+      "note": "The US signals-intelligence agency, which also sets cryptography guidance for national security systems."
+    },
+    {
+      "terms": [
+        "NIST"
+      ],
+      "note": "The National Institute of Standards and Technology, the US agency that publishes the post-quantum cryptography standards."
+    },
+    {
+      "terms": [
+        "El Niño"
+      ],
+      "note": "A periodic warming of the tropical Pacific that shifts rainfall and temperature worldwide. This event is the strongest since records began in 1950."
+    },
+    {
+      "terms": [
+        "Relative Oceanic Niño Index",
+        "RONI"
+      ],
+      "note": "A measure of El Niño strength that subtracts background tropical-ocean warming, making events in different climates comparable."
+    },
+    {
+      "terms": [
+        "World Meteorological Organization",
+        "WMO"
+      ],
+      "note": "The UN agency that coordinates global weather and climate forecasting."
+    },
+    {
+      "terms": [
+        "atmospheric river"
+      ],
+      "note": "A narrow corridor of concentrated water vapour that can deliver months of rain in a day or two."
+    },
+    {
+      "terms": [
+        "Gadi Eisenkot"
+      ],
+      "note": "A former Israeli army chief and leader of the Yashar party, tasked with forming a government after the October 27 election."
+    },
+    {
+      "terms": [
+        "Benjamin Netanyahu",
+        "Netanyahu"
+      ],
+      "note": "Israel's longest-serving prime minister, who remains caretaker until the Knesset approves a new government."
+    },
+    {
+      "terms": [
+        "Knesset"
+      ],
+      "note": "Israel's 120-seat parliament."
+    },
+    {
+      "terms": [
+        "Strait of Hormuz",
+        "Hormuz"
+      ],
+      "note": "The narrow passage between Iran and Oman through which about a fifth of the world's oil passed before the war."
+    },
+    {
+      "terms": [
+        "Islamic Revolutionary Guard Corps"
+      ],
+      "note": "Iran's elite military force, whose navy announced the tanker mine strikes."
+    },
+    {
+      "terms": [
+        "Lok Sabha"
+      ],
+      "note": "The lower house of India's parliament, whose maximum strength would rise from 550 to 850 under the amendment."
+    },
+    {
+      "terms": [
+        "delimitation"
+      ],
+      "note": "The redrawing of constituency boundaries after a census. India's amendment ties a 33 percent women's reservation to a new delimitation."
+    },
+    {
+      "terms": [
+        "Edmundo González"
+      ],
+      "note": "The former diplomat whom the US recognizes as the winner of Venezuela's 2024 presidential election."
+    },
+    {
+      "terms": [
+        "Abiy Ahmed"
+      ],
+      "note": "Ethiopia's prime minister since 2018, who becomes executive president in April 2027 under the constitutional amendment."
+    },
+    {
+      "terms": [
+        "Grok"
+      ],
+      "note": "The AI chatbot made by Elon Musk's xAI and embedded in X."
+    },
+    {
+      "terms": [
+        "xAI"
+      ],
+      "note": "Elon Musk's artificial-intelligence company, which makes Grok."
+    },
+    {
+      "terms": [
+        "Unfair Practices Act"
+      ],
+      "note": "New Mexico's consumer-protection law, which the state used against Meta and now against xAI."
+    },
+    {
+      "terms": [
+        "salary cap"
+      ],
+      "note": "A ceiling on total player payroll. MLB is the only major US sports league without one, and the union calls it a non-starter."
+    },
+    {
+      "terms": [
+        "lock-up"
+      ],
+      "note": "A period after a stock listing during which insiders may not sell shares. Anthropic's first tranche lifts on December 15."
+    },
+    {
+      "terms": [
+        "Nasdaq-100"
+      ],
+      "note": "An index of the 100 largest non-financial companies on Nasdaq, tracked by funds that must buy every member."
+    }
+  ]
+}

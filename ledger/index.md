@@ -29,3 +29,4 @@ The running record, split by issue. Start with the introduction for the format a
 | [Issue 22](22.md) | Issue 22: Week of 2026-11-02 → 2026-11-08 |
 | [Issue 23](23.md) | Issue 23: Week of 2026-11-16 → 2026-11-22 |
 | [Issue 24](24.md) | Issue 24: Week of 2026-11-23 → 2026-11-29 |
+| [Issue 25](25.md) | Issue 25: Week of 2026-11-30 → 2026-12-06 |

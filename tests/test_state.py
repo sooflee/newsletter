@@ -12,7 +12,7 @@ class StateTests(unittest.TestCase):
              "daily_counts", "glossary"},
         )
         self.assertGreaterEqual(len(doc["issues"]), 24)
-        self.assertEqual(doc["issues"][-1]["id"], "24")
+        self.assertEqual(doc["issues"][-1]["id"], "25")
 
     def test_issue_ids_are_unique_and_ordered(self):
         issues = state.load()["issues"]
@@ -22,7 +22,7 @@ class StateTests(unittest.TestCase):
 
     def test_last_issue_is_the_latest(self):
         issue = state.last_issue()
-        self.assertEqual(issue["id"], "24")
+        self.assertEqual(issue["id"], "25")
         self.assertEqual(issue["layout"], "two_section")
 
 
