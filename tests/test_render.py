@@ -32,6 +32,20 @@ class RenderTests(unittest.TestCase):
         for where, text in validate_issue.reader_text(self.issue):
             self.assertNotIn("\u2014", text, where)
 
+    def test_about_page_has_three_sentences_and_join_section(self):
+        about = build_site.render_about()
+        self.assertIn("<h2>About</h2>", about)
+        self.assertIn(build_site.esc(build_site.ABOUT_TEXT), about)
+        self.assertEqual(build_site.ABOUT_TEXT.count(". "), 2)
+        self.assertTrue(build_site.ABOUT_TEXT.endswith("."))
+        self.assertIn('<section class="join-section" id="join">', about)
+        self.assertIn("Join email list", about)
+        index = build_site.render_index(self.doc, [self.issue])
+        self.assertIn('href="about.html"', index)
+        self.assertIn('id="prevPosts"', index)
+        self.assertIn('id="nextPosts"', index)
+        self.assertIn('var per=5', index)
+
     def test_charts_are_single_series_with_sorted_points(self):
         sections = list(self.issue.get("regimes", {}).values())
         sections += [self.issue.get("commodities") or {}]

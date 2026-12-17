@@ -67,6 +67,14 @@ else:
         '</form>')
 WARN_STATES = {"state-capture", "risk-off", "contracting", "liability-reckoning",
                "stressed", "constrained"}
+ABOUT_TEXT = (
+    "The Current Regime exists to add clarity to what is going on in the world "
+    "by connecting the week's news to the deeper forces shaping it. Each weekly "
+    "issue reads the top stories across technology, geopolitics and markets, "
+    "separates what changed from what held steady, and checks its claims against "
+    "primary reporting. The goal is a calmer, more coherent picture of the moment "
+    "than a scrolling feed can give you."
+)
 
 CSS = f"""
 :root{{
@@ -94,6 +102,14 @@ header.mast .kicker{{font-size:var(--fs-meta);color:var(--accent);font-style:ita
 .post h2 a{{color:var(--fg);text-decoration:none}}
 .post h2 a:hover{{color:var(--accent)}}
 .post .dek{{font-size:var(--fs-detail);color:var(--muted);margin:0}}
+.post[hidden]{{display:none}}
+.pager{{display:flex;align-items:center;justify-content:center;gap:14px;margin:22px 0 0}}
+.pager button{{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;
+  background:var(--bg);color:var(--accent);font:20px/1 var(--serif);cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;padding:0}}
+.pager button:hover:not(:disabled){{border-color:var(--accent);background:var(--accent-bg)}}
+.pager button:disabled{{color:var(--faint);border-color:var(--line);cursor:default;opacity:.5}}
+.pager .pageinfo{{font-size:var(--fs-meta);color:var(--faint);min-width:92px;text-align:center}}
 .sec.wildcard{{border-left:2px solid var(--accent);padding-left:16px}}
 .sec.wildcard .sub{{letter-spacing:1px;text-transform:uppercase;font-size:var(--fs-meta)}}
 /* issue page sections */
@@ -154,6 +170,14 @@ a.subscribe,button.subscribe{{display:inline-block;background:transparent;color:
   padding:8px 20px;border-radius:4px;cursor:pointer;font-family:var(--serif)}}
 a.subscribe:hover,button.subscribe:hover{{background:var(--accent);color:#fff}}
 .subnote{{text-align:center;font-size:var(--fs-meta);color:var(--faint);margin:8px 0 0}}
+.tabs{{display:flex;gap:18px;margin:14px 0 0}}
+header.mast.home .tabs{{justify-content:center}}
+.tabs a{{font-size:var(--fs-meta);letter-spacing:.08em;text-transform:uppercase;
+  text-decoration:none;color:var(--muted);padding-bottom:2px;border-bottom:1.5px solid transparent}}
+.tabs a:hover{{color:var(--accent)}}
+.tabs a[aria-current="page"]{{color:var(--fg);border-bottom-color:var(--accent)}}
+.join-section{{margin-top:42px;padding-top:28px;border-top:1px solid var(--line)}}
+.join-section h2{{font-size:var(--fs-head);line-height:1.3;letter-spacing:-0.01em;margin:0 0 2px;font-weight:700}}
 """
 
 
@@ -916,6 +940,20 @@ def render_subhead(title: str) -> str:
     return (f'<p class="kick" style="margin-top:38px">{esc(title)}</p>')
 
 
+def render_tabs(active: str, root: str = "") -> str:
+    issues_href = root or "./"
+    about_href = f"{root}about.html"
+    cur = ' aria-current="page"'
+    issues_cur = cur if active == "issues" else ""
+    about_cur = cur if active == "about" else ""
+    return (
+        '<nav class="tabs" aria-label="Site">'
+        f'<a href="{issues_href}"{issues_cur}>Issues</a>'
+        f'<a href="{about_href}"{about_cur}>About</a>'
+        '</nav>'
+    )
+
+
 def render_issue_page(doc: dict, iss: dict) -> str:
     reg = iss.get("regimes", {})
     dek = f'<p class="dek">{esc(iss["index_title"])}</p>' if iss.get("index_title") else ""
@@ -971,11 +1009,15 @@ def render_issue_page(doc: dict, iss: dict) -> str:
     label = iss.get("date_label") or week_label(iss)
     inner = (
         f'<header class="mast"><h1><a href="../">The Current Regime</a></h1>'
-        f'<div class="kicker">Issue {esc(iss["id"])} &middot; {esc(label)}</div>{dek}</header>'
+        f'<div class="kicker">Issue {esc(iss["id"])} &middot; {esc(label)}</div>{dek}'
+        + render_tabs("issues", "../") + '</header>'
         f'<p class="back" style="margin-top:14px"><a href="../">&larr; all issues</a></p>'
         + body
     )
     return page(f"The Current Regime · Issue {iss['id']}", inner)
+
+
+INDEX_PAGE_SIZE = 5
 
 
 def render_index(doc: dict, issues: list) -> str:
@@ -987,12 +1029,47 @@ def render_index(doc: dict, issues: list) -> str:
             f'<h2><a href="issues/{esc(iss["id"])}.html">{esc(lead_headline(iss))}</a></h2>'
             f'<p class="dek">{esc(first_sentence(_lead_summary(iss)))}</p>'
             f'</div>')
+    pager = (
+        '<nav class="pager" id="pager" aria-label="Issue pages">'
+        '<button type="button" id="prevPosts" aria-label="Newer issues">&larr;</button>'
+        '<span class="pageinfo" id="pageInfo"></span>'
+        '<button type="button" id="nextPosts" aria-label="Older issues">&rarr;</button>'
+        '</nav>'
+    )
+    pager_js = (
+        "<script>(function(){"
+        "var posts=[].slice.call(document.querySelectorAll('#posts .post'));"
+        "var per=" + str(INDEX_PAGE_SIZE) + ",page=0,pages=Math.ceil(posts.length/per);"
+        "var prev=document.getElementById('prevPosts'),next=document.getElementById('nextPosts'),"
+        "info=document.getElementById('pageInfo');"
+        "function draw(){posts.forEach(function(p,i){p.hidden=Math.floor(i/per)!==page;});"
+        "prev.disabled=page===0;next.disabled=page>=pages-1;"
+        "var a=page*per+1,b=Math.min(posts.length,(page+1)*per);"
+        "info.textContent=a+'\u2013'+b+' of '+posts.length;}"
+        "prev.addEventListener('click',function(){if(page>0){page--;draw();}});"
+        "next.addEventListener('click',function(){if(page<pages-1){page++;draw();}});"
+        "draw();})();</script>"
+    )
     inner = (
-        '<header class="mast home"><h1>The Current Regime</h1></header>'
-        + "".join(posts)
+        '<header class="mast home"><h1>The Current Regime</h1>'
+        + render_tabs("issues") + '</header>'
+        + '<div id="posts">' + "".join(posts) + '</div>'
+        + pager + pager_js
         + '<div id="join">' + SUBSCRIBE_FORM + '</div>'
     )
     return page("The Current Regime", inner)
+
+
+def render_about() -> str:
+    inner = (
+        '<header class="mast home"><h1><a href="./">The Current Regime</a></h1>'
+        + render_tabs("about") + '</header>'
+        '<div class="sec"><h2>About</h2>'
+        f'<p>{esc(ABOUT_TEXT)}</p></div>'
+        '<section class="join-section" id="join"><h2>Join email list</h2>'
+        + SUBSCRIBE_FORM + '</section>'
+    )
+    return page("About · The Current Regime", inner)
 
 
 def _lead_summary(iss: dict) -> str:
@@ -1015,6 +1092,7 @@ def build():
     issues.sort(key=lambda i: i["id"], reverse=True)
     (DOCS / "issues").mkdir(parents=True, exist_ok=True)
     (DOCS / "index.html").write_text(render_index(doc, issues))
+    (DOCS / "about.html").write_text(render_about())
     for iss in issues:
         (DOCS / "issues" / f"{iss['id']}.html").write_text(render_issue_page(doc, iss))
     source_images = SOURCE_DOCS / "img"
@@ -1025,7 +1103,7 @@ def build():
 
 def main() -> int:
     issues = build()
-    print(f"wrote {DOCS}/index.html + {len(issues)} issue page(s)")
+    print(f"wrote {DOCS}/index.html, {DOCS}/about.html + {len(issues)} issue page(s)")
     return 0
 
 
